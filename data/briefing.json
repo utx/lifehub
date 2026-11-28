@@ -1,30 +1,11 @@
 {
-  "generated_at": "2026-11-28T08:25:34+11:00",
+  "generated_at": "2026-11-29T07:14:01+11:00",
   "teams": [
     {
       "id": "man-utd",
       "name": "Manchester United",
       "featured": true,
       "fixtures": [
-        {
-          "opponent": "Brentford",
-          "home": true,
-          "competition": "Premier League",
-          "kickoff": "2026-11-28T15:00:00+00:00",
-          "time_confirmed": true,
-          "venue": "Old Trafford",
-          "broadcast": [
-            "Stan Sport"
-          ],
-          "preview": "Pochettino's first home game, 3pm UK time Sat 28 Nov (2am Sun in Sydney), after the 4-0 loss at Liverpool and a 2-2 Champions League draw with Sporting.",
-          "talking_points": [
-            "Khel Now has United in the relegation zone with one league win from 11, one of their worst Premier League starts.",
-            "Brentford are sixth, beat Everton 4-0 on Monday and have scored in each of their last six meetings with United (United lead the head-to-head 10 wins to 5).",
-            "United are without Baleba, Rashford, Sesko and Ugarte, and Amad Diallo is a doubt after a knock against Sporting, per Centre Devils.",
-            "Leny Yoro's red card against Liverpool was overturned so he is available, while Brentford are missing suspended striker Igor Thiago and several defenders."
-          ],
-          "url": "https://centredevils.co.uk/news/12-players-miss-manchester-united-brentford-clash/"
-        },
         {
           "opponent": "Newcastle United",
           "home": false,
@@ -35,7 +16,13 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "A Wednesday-night trip to Newcastle at 8pm UK time (7am Thursday in Sydney); Sky notes fixtures are subject to change.",
+          "preview": "Pochettino's side travel to Newcastle at 8pm UK time on Wed 2 Dec (7am Thursday in Sydney), looking for a first win under him.",
+          "talking_points": [
+            "United lost 4-0 at home to Brentford on 28 Nov, Brentford's first win at Old Trafford, a week after a 4-0 defeat at Liverpool (Sky Sports).",
+            "Pochettino is winless after three games in charge, and United remain in the relegation zone after losing half of their 12 league games.",
+            "After the Brentford game Pochettino said 'sometimes we have to feel pain' and agreed the job is tougher than expected.",
+            "Team news for Newcastle isn't confirmed; check the pre-match press conference."
+          ],
           "url": "https://www.skysports.com/football/news/12040/13555679/man-utd-premier-league-2026-27-fixtures-and-schedule"
         },
         {
@@ -73,6 +60,17 @@
           "venue": "Emirates Stadium",
           "broadcast": [],
           "preview": "A Saturday 3pm trip to north London (2am Sunday in Sydney); I couldn't confirm the Australian broadcaster.",
+          "url": "https://www.skysports.com/football/news/12040/13555679/man-utd-premier-league-2026-27-fixtures-and-schedule"
+        },
+        {
+          "opponent": "Nottingham Forest",
+          "home": true,
+          "competition": "Premier League",
+          "kickoff": "2026-12-26T15:00:00+00:00",
+          "time_confirmed": true,
+          "venue": "Old Trafford",
+          "broadcast": [],
+          "preview": "A Boxing Day 3pm home game (2am Sunday 27 Dec in Sydney), per Sky's schedule; I couldn't confirm the Australian broadcaster.",
           "url": "https://www.skysports.com/football/news/12040/13555679/man-utd-premier-league-2026-27-fixtures-and-schedule"
         }
       ]
@@ -156,18 +154,6 @@
   ],
   "big_matches": [
     {
-      "title": "England v New Zealand (Nations Championship third-place final)",
-      "sport": "Rugby union",
-      "competition": "Nations Championship",
-      "kickoff": "2026-11-28T16:40:00+00:00",
-      "time_confirmed": true,
-      "broadcast": [
-        "Stan Sport"
-      ],
-      "why": "An England v All Blacks rematch at Twickenham; 3:40am Sunday 29 Nov in Sydney.",
-      "url": "https://en.wikipedia.org/wiki/2026_Nations_Championship_Finals"
-    },
-    {
       "title": "Everton v Liverpool",
       "sport": "Football",
       "competition": "Premier League (Merseyside derby)",
@@ -209,8 +195,8 @@
       "title": "Carriageworks Farmers Market",
       "kind": "event",
       "category": "Markets",
-      "start": "2026-11-28T08:00:00+11:00",
-      "end": "2026-11-28T13:00:00+11:00",
+      "start": "2026-12-05T08:00:00+11:00",
+      "end": "2026-12-05T13:00:00+11:00",
       "when": "Every Saturday, 8am–1pm",
       "venue": "Carriageworks, 245 Wilson Street",
       "suburb": "Eveleigh",
@@ -674,7 +660,7 @@
       "title": "St Peters parkrun",
       "kind": "event",
       "category": "Running",
-      "start": "2026-11-28",
+      "start": "2026-12-05",
       "end": null,
       "when": "Every Saturday morning (check the start time on the parkrun site)",
       "venue": "Sydney Park",
@@ -788,9 +774,9 @@
       "title": "Martin Place Christmas Markets: free craft workshops",
       "kind": "event",
       "category": "Arts and crafts",
-      "start": "2026-11-28T11:00:00+11:00",
+      "start": "2026-12-05T11:00:00+11:00",
       "end": "2026-12-24T21:15:00+11:00",
-      "when": "Markets 11am–9:15pm, Wed–Sat then daily in the final week; free workshops Sat 28 Nov (wreaths, book ahead), Sat 5 Dec (T-shirts, drop-in), Sat 12 Dec (latch-hook, book ahead)",
+      "when": "Markets 11am–9:15pm, Wed–Sat then daily in the final week; free workshops Sat 5 Dec (T-shirts, drop-in) and Sat 12 Dec (latch-hook, book ahead)",
       "venue": "Martin Place",
       "suburb": "Sydney CBD",
       "transport": "train",
@@ -850,22 +836,6 @@
     }
   ],
   "family_fun": [
-    {
-      "title": "Glebe Christmas Fair",
-      "kind": "event",
-      "category": "Festival",
-      "start": "2026-11-28T12:00:00+11:00",
-      "end": "2026-11-28T20:00:00+11:00",
-      "when": "Sat 28 Nov, 12–8pm; Santa's sleigh parade 2pm",
-      "venue": "Glebe Point Road",
-      "suburb": "Glebe",
-      "transport": "light rail",
-      "nearest_station": "Glebe",
-      "trip": "about 25 min from home via Central (estimate)",
-      "cost": "Free",
-      "summary": "Traffic-free street fair with live music, market stalls and games; Santa photos are a $5 donation to Variety.",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/glebe-christmas-fair"
-    },
     {
       "title": "Powerhouse Parramatta opening festival",
       "kind": "event",
@@ -982,9 +952,9 @@
       "title": "Entertainment Quarter Markets",
       "kind": "event",
       "category": "Markets",
-      "start": "2026-11-28T08:00:00+11:00",
-      "end": "2026-11-28T14:00:00+11:00",
-      "when": "Every Wed and Sat; Sat 28 Nov 8am–2pm",
+      "start": "2026-12-02T08:00:00+11:00",
+      "end": "2026-12-02T14:00:00+11:00",
+      "when": "Every Wed and Sat; next Wed 2 Dec 8am–2pm",
       "venue": "Entertainment Quarter",
       "suburb": "Moore Park",
       "transport": "light rail",
@@ -1396,7 +1366,7 @@
         },
         {
           "date": "2026-11-27",
-          "label": "General on-sale today, Fri 27 Nov, 10am (Ticketek)"
+          "label": "General on-sale opened Fri 27 Nov, 10am (Ticketek)"
         },
         {
           "date": "2027-09-17",
@@ -1660,11 +1630,10 @@
     }
   ],
   "notes": [
-    "Searches were thin again this run: WebSearch returned mostly stale pages and several official sites (Stan, BBC, Rebel, Nike, Coles, Woolworths) were blocked or empty, so most sections carry over from the previous run. Re-checked: Time Out and Ellaslist weekend guides, City of Sydney What's On, Opera House listings, OzBargain's Black Friday tag and the school pages.",
-    "Changes this run: the finished Ireland v Australia match and the ended Krispy Kreme deal were removed; two Black Friday sports deals and three school dates (Year 6 Luna Park day, stage assemblies) were added. No new team news could be opened, so previews are from 26–27 Nov and line-ups are unconfirmed. No grocery list for the week from 2 Dec was available yet.",
-    "Man Utd: Brentford talking points come from Khel Now and Centre Devils (26–27 Nov); Amad Diallo is described as a doubt, and line-ups aren't confirmed. Arsenal away (19 Dec, 3pm UK) is on Sky's schedule but the Australian broadcaster wasn't confirmed.",
-    "Sydney FC: the A-Leagues fixture guide confirms Victory (6 Dec) and Auckland away (12 Dec, 5pm NZ). The Perth, Macarthur and Brisbane dates and the Big Blue talking points come from earlier club sources and weren't re-opened; the 2 Jan kick-off time is a 12:00 placeholder.",
-    "Big matches: the Nations Championship, Everton v Liverpool and Arsenal v Man City entries were not re-checked, and Stan Sport's rights couldn't be confirmed from Stan's own site. Champions League matchday 6 is 8–9 Dec, but sources disagreed on pairings, so none were added.",
+    "Searches were thin again this run: WebSearch returned mostly old pages and BBC, manutd.com and the supermarket sites were blocked, so most sections carry over from the previous run with finished items removed or re-dated.",
+    "Man Utd: Brentford (28 Nov) finished 0-4 per Sky Sports and was removed. The Newcastle talking points use that report; Newcastle team news isn't confirmed, and the Arsenal and Forest broadcasters weren't confirmed.",
+    "Sydney FC: home fixtures and times were re-checked on the club's ticket page. The Big Blue talking points come from an earlier club article, and the 2 Jan Brisbane kick-off is still a 12:00 placeholder.",
+    "Big matches: England v New Zealand has finished and was removed. Everton v Liverpool, Arsenal v Man City and the Nations Championship final weren't re-checked, and Stan Sport's rights couldn't be confirmed. Champions League matchday 6 pairings weren't confirmed, so none were added.",
     "Live sport: no Sydney tennis, rugby union or Matildas/Socceroos home games were found in the next four weeks. The Kings v Wildcats time is from a third-party listing.",
     "Local: school dates come from the Term 4 primary and high school calendars and the Week 7 Principal Updates and may change. Nothing was found for the second school. Rosina's Hot Table (19 Nov) is older than 7 days and was dropped, and no dated local news from the last week was found. The Alexandria Christmas Concert (13 Dec) is carried over from last run. Trials listed last run aren't in the Week 7 updates, so they were removed.",
     "Groceries: Woolworths and Coles half-price items for 25 Nov–1 Dec come from an OzBargain catalogue roundup (reopened this run). No Aldi prices were found, and no half-price fresh fruit, veg, eggs, nuts or matcha appeared.",
