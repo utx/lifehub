@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:14:01+11:00",
+  "generated_at": "2026-11-30T07:40:53+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -19,7 +19,7 @@
           "preview": "Pochettino's side travel to Newcastle at 8pm UK time on Wed 2 Dec (7am Thursday in Sydney), looking for a first win under him.",
           "talking_points": [
             "United lost 4-0 at home to Brentford on 28 Nov, Brentford's first win at Old Trafford, a week after a 4-0 defeat at Liverpool (Sky Sports).",
-            "Pochettino is winless after three games in charge, and United remain in the relegation zone after losing half of their 12 league games.",
+            "Pochettino is winless after three games in charge, and United are 19th with 8 points from 12 games, one place above bottom club Crystal Palace (Sky Sports table).",
             "After the Brentford game Pochettino said 'sometimes we have to feel pain' and agreed the job is tougher than expected.",
             "Team news for Newcastle isn't confirmed; check the pre-match press conference."
           ],
@@ -37,6 +37,19 @@
           ],
           "preview": "A Saturday 3pm home game (2am Sunday in Sydney), the second of three league games in eight days.",
           "url": "https://www.skysports.com/football/news/12040/13555679/man-utd-premier-league-2026-27-fixtures-and-schedule"
+        },
+        {
+          "opponent": "RB Leipzig",
+          "home": true,
+          "competition": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "time_confirmed": true,
+          "venue": "Old Trafford",
+          "broadcast": [
+            "Stan Sport"
+          ],
+          "preview": "Matchday 6 of the Champions League league phase at Old Trafford, 7am Wednesday 9 Dec in Sydney; kick-off is as listed on the Bundesliga.com matchday page.",
+          "url": "https://www.uefa.com/uefachampionsleague/clubs/52682--man/matches/"
         },
         {
           "opponent": "Crystal Palace",
@@ -60,17 +73,6 @@
           "venue": "Emirates Stadium",
           "broadcast": [],
           "preview": "A Saturday 3pm trip to north London (2am Sunday in Sydney); I couldn't confirm the Australian broadcaster.",
-          "url": "https://www.skysports.com/football/news/12040/13555679/man-utd-premier-league-2026-27-fixtures-and-schedule"
-        },
-        {
-          "opponent": "Nottingham Forest",
-          "home": true,
-          "competition": "Premier League",
-          "kickoff": "2026-12-26T15:00:00+00:00",
-          "time_confirmed": true,
-          "venue": "Old Trafford",
-          "broadcast": [],
-          "preview": "A Boxing Day 3pm home game (2am Sunday 27 Dec in Sydney), per Sky's schedule; I couldn't confirm the Australian broadcaster.",
           "url": "https://www.skysports.com/football/news/12040/13555679/man-utd-premier-league-2026-27-fixtures-and-schedule"
         }
       ]
@@ -154,40 +156,83 @@
   ],
   "big_matches": [
     {
-      "title": "Everton v Liverpool",
+      "title": "Barcelona v Manchester City",
       "sport": "Football",
-      "competition": "Premier League (Merseyside derby)",
-      "kickoff": "2026-11-29T12:00:00+00:00",
+      "competition": "Champions League (matchday 6)",
+      "kickoff": "2026-12-08T20:00:00+00:00",
       "time_confirmed": true,
       "broadcast": [
         "Stan Sport"
       ],
-      "why": "The Merseyside derby, 11pm Sunday 29 Nov in Sydney, a week after Liverpool beat Man United 4-0.",
-      "url": "https://www.skysports.com/premier-league-fixtures"
+      "why": "Two heavyweights meet at Camp Nou; 7am Wed 9 Dec in Sydney.",
+      "talking_points": [
+        "City are second in the Premier League on 23 points, six behind Arsenal (Sky Sports table).",
+        "Team news for both sides isn't confirmed yet."
+      ],
+      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
     },
     {
-      "title": "Arsenal v Manchester City",
+      "title": "Aston Villa v Paris Saint-Germain",
       "sport": "Football",
-      "competition": "Premier League",
-      "kickoff": "2026-11-29T16:30:00+00:00",
+      "competition": "Champions League (matchday 6)",
+      "kickoff": "2026-12-08T20:00:00+00:00",
       "time_confirmed": true,
       "broadcast": [
         "Stan Sport"
       ],
-      "why": "Two of the league's heavyweights meet at the Emirates; 3:30am Monday 30 Nov in Sydney.",
-      "url": "https://www.skysports.com/premier-league-fixtures"
+      "why": "Villa host PSG at Villa Park; 7am Wed 9 Dec in Sydney.",
+      "talking_points": [
+        "Villa are 13th in the Premier League on 15 points (Sky Sports table).",
+        "Team news isn't confirmed yet."
+      ],
+      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
     },
     {
-      "title": "Nations Championship final: France v South Africa",
-      "sport": "Rugby union",
-      "competition": "Nations Championship",
-      "kickoff": "2026-11-29T16:40:00+00:00",
+      "title": "Arsenal v Real Madrid",
+      "sport": "Football",
+      "competition": "Champions League (matchday 6)",
+      "kickoff": "2026-12-09T20:00:00+00:00",
       "time_confirmed": true,
       "broadcast": [
         "Stan Sport"
       ],
-      "why": "The inaugural final at Twickenham between the top-ranked northern and southern sides; 3:40am Monday 30 Nov in Sydney.",
-      "url": "https://en.wikipedia.org/wiki/2026_Nations_Championship_Finals"
+      "why": "Premier League leaders host the record European champions; 7am Thu 10 Dec in Sydney.",
+      "talking_points": [
+        "Arsenal lead the Premier League with 29 points from 12 games (Sky Sports table).",
+        "Team news isn't confirmed yet."
+      ],
+      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
+    },
+    {
+      "title": "Liverpool v Porto",
+      "sport": "Football",
+      "competition": "Champions League (matchday 6)",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "time_confirmed": true,
+      "broadcast": [
+        "Stan Sport"
+      ],
+      "why": "An Anfield night; 7am Thu 10 Dec in Sydney.",
+      "talking_points": [
+        "Liverpool are fourth in the Premier League on 22 points, after beating Man United 4-0 on 22 Nov.",
+        "Team news isn't confirmed yet."
+      ],
+      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
+    },
+    {
+      "title": "Borussia Dortmund v Inter Milan",
+      "sport": "Football",
+      "competition": "Champions League (matchday 6)",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "time_confirmed": true,
+      "broadcast": [
+        "Stan Sport"
+      ],
+      "why": "A heavyweight tie at Signal Iduna Park; 7am Thu 10 Dec in Sydney.",
+      "talking_points": [
+        "Team news and league-phase standings weren't checked this run."
+      ],
+      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
     }
   ],
   "local": [
@@ -206,22 +251,6 @@
       "cost": "Free entry",
       "summary": "Weekly farmers market on the Carriageworks site, per the venue's website.",
       "url": "https://www.carriageworks.com.au/whats-on/"
-    },
-    {
-      "title": "Southeast Aboriginal Arts Market",
-      "kind": "event",
-      "category": "Markets",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "when": "Sat 28 and Sun 29 Nov",
-      "venue": "Carriageworks, 245 Wilson Street",
-      "suburb": "Eveleigh",
-      "transport": "train",
-      "nearest_station": "Redfern",
-      "trip": "about 15 min from home",
-      "cost": "Free entry; $20 weaving workshop",
-      "summary": "Two-day market with 27 independent Aboriginal artists and collectives, plus a ticketed weaving workshop.",
-      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "Sports Presentation Assembly",
@@ -527,20 +556,36 @@
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
-      "title": "Pub Choir",
+      "title": "James Blake: On The Steps",
       "kind": "event",
       "category": "Gig",
-      "start": "2026-11-29T18:00:00+11:00",
+      "start": "2026-12-02",
       "end": null,
-      "when": "Sun 29 Nov; 6pm per a third-party listing",
+      "when": "Wed 2 Dec; set times not listed",
       "venue": "Sydney Opera House Forecourt",
       "suburb": "Sydney CBD",
       "transport": "train",
       "nearest_station": "Circular Quay",
       "trip": "about 25 min from Redfern, plus a walk",
       "cost": null,
-      "summary": "Sing-along show led by Choirmaster Astrid Jorgensen, listed as 'Pub Choir's Ultimate PDA'; confirm time and tickets with the Opera House.",
-      "url": "https://www.sydneyoperahouse.com/whats-on"
+      "summary": "Outdoor Forecourt show with Xmunashe supporting, per Time Out's lineup; prices not listed.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+    },
+    {
+      "title": "DMA'S: On The Steps",
+      "kind": "event",
+      "category": "Gig",
+      "start": "2026-12-03",
+      "end": null,
+      "when": "Thu 3 Dec; set times not listed",
+      "venue": "Sydney Opera House Forecourt",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "Circular Quay",
+      "trip": "about 25 min from Redfern, plus a walk",
+      "cost": null,
+      "summary": "Outdoor Forecourt show in the On The Steps series; prices not listed.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "A Beautiful Noise: The Neil Diamond Musical",
@@ -837,22 +882,6 @@
   ],
   "family_fun": [
     {
-      "title": "Powerhouse Parramatta opening festival",
-      "kind": "event",
-      "category": "Museum",
-      "start": "2026-11-25",
-      "end": "2026-11-29",
-      "when": "Until Sun 29 Nov; open until 9pm on weekends",
-      "venue": "Powerhouse Parramatta, 34 Phillip Street",
-      "suburb": "Parramatta",
-      "transport": "train",
-      "nearest_station": "Parramatta",
-      "trip": "about 35 min from Redfern (estimate), then a short walk",
-      "cost": "Museum entry free; some events ticketed",
-      "summary": "Opening festival with about 170 events, most of them free; exhibitions are free for under-16s.",
-      "url": "https://www.ellaslist.com.au/sydney/events/things-to-do-in-sydney-this-weekend"
-    },
-    {
       "title": "Prehistoric Planet: Discovering Dinosaurs",
       "kind": "event",
       "category": "Family show",
@@ -1031,20 +1060,36 @@
       "url": "https://www.ozbargain.com.au/node/985523"
     },
     {
-      "title": "Nintendo eShop: LEGO Star Wars Skywalker Saga Deluxe and Hogwarts Legacy Deluxe, $9.99 each",
+      "title": "Win an Australian Open Men's Final trip for two",
       "kind": "event",
-      "category": "Gaming",
-      "start": "2026-11-25",
-      "end": "2026-11-29",
-      "when": "Until 29 Nov",
+      "category": "Freebies",
+      "start": "2026-11-30",
+      "end": "2026-12-24",
+      "when": "Entries close 24 Dec; draw 28 Dec",
       "venue": "Online",
       "suburb": null,
       "transport": null,
       "nearest_station": null,
       "trip": null,
-      "cost": "$9.99 each",
-      "summary": "Switch digital deluxe editions on the Nintendo eShop, per OzBargain.",
-      "url": "https://www.ozbargain.com.au/node/984548"
+      "cost": "Free to enter",
+      "summary": "Prize worth about $10,000: flights, 3 nights, Men's Final tickets on 31 Jan and a $500 gift card. Entry needs an email subscription.",
+      "url": "https://www.ozbargain.com.au/node/986249"
+    },
+    {
+      "title": "Booktopia free shipping, no minimum spend",
+      "kind": "event",
+      "category": "Books",
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "when": "Ends today, 30 Nov",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "Free shipping",
+      "summary": "Cyber Monday free delivery on any order, per OzBargain.",
+      "url": "https://www.ozbargain.com.au/node/986385"
     },
     {
       "title": "Switch 2 + Mario Kart World bundle $629 (Kmart)",
@@ -1175,20 +1220,20 @@
       "url": "https://www.ozbargain.com.au/node/985872"
     },
     {
-      "title": "Coles Black Friday online offer: up to $30 off, code SANTA",
+      "title": "Mountain Designs 1L titanium drink bottle, 2 for $50",
       "kind": "event",
-      "category": "Freebies",
-      "start": "2026-11-25",
-      "end": "2026-11-29",
-      "when": "Use by 29 Nov; second-order code usable to 8 Dec",
+      "category": "Sports gear",
+      "start": "2026-11-30",
+      "end": null,
+      "when": "No expiry listed",
       "venue": "Online",
       "suburb": null,
       "transport": null,
       "nearest_station": null,
       "trip": null,
-      "cost": "$15 off $200, $20 off $250, $30 off $350",
-      "summary": "Online orders only; a matching second code arrives by 1 Dec for an order of $100 or more. Check the terms at checkout, as the listing's title and body differ.",
-      "url": "https://www.ozbargain.com.au/node/984823"
+      "cost": "2 for $50",
+      "summary": "RRP is $139.99 each per OzBargain; click and collect or in store.",
+      "url": "https://www.ozbargain.com.au/node/986433"
     }
   ],
   "groceries": [
@@ -1631,15 +1676,15 @@
   ],
   "notes": [
     "Searches were thin again this run: WebSearch returned mostly old pages and BBC, manutd.com and the supermarket sites were blocked, so most sections carry over from the previous run with finished items removed or re-dated.",
-    "Man Utd: Brentford (28 Nov) finished 0-4 per Sky Sports and was removed. The Newcastle talking points use that report; Newcastle team news isn't confirmed, and the Arsenal and Forest broadcasters weren't confirmed.",
+    "Man Utd: the Champions League home game v RB Leipzig (8 Dec) was missing before and is now added, which pushed the Boxing Day Forest game out of the next five. Its 20:00 UK kick-off comes from Bundesliga.com's matchday page, as UEFA's page showed no times. Newcastle team news isn't confirmed, and the Arsenal broadcaster wasn't confirmed.",
     "Sydney FC: home fixtures and times were re-checked on the club's ticket page. The Big Blue talking points come from an earlier club article, and the 2 Jan Brisbane kick-off is still a 12:00 placeholder.",
-    "Big matches: England v New Zealand has finished and was removed. Everton v Liverpool, Arsenal v Man City and the Nations Championship final weren't re-checked, and Stan Sport's rights couldn't be confirmed. Champions League matchday 6 pairings weren't confirmed, so none were added.",
+    "Big matches: last week's games have finished and were removed. Champions League matchday 6 (8-9 Dec) pairings and times come from Bundesliga.com. Press reports say Stan Sport holds Australian rights through 2026-27, but I didn't see this week's Stan schedule. Team news is unconfirmed.",
     "Live sport: no Sydney tennis, rugby union or Matildas/Socceroos home games were found in the next four weeks. The Kings v Wildcats time is from a third-party listing.",
     "Local: school dates come from the Term 4 primary and high school calendars and the Week 7 Principal Updates and may change. Nothing was found for the second school. Rosina's Hot Table (19 Nov) is older than 7 days and was dropped, and no dated local news from the last week was found. The Alexandria Christmas Concert (13 Dec) is carried over from last run. Trials listed last run aren't in the Week 7 updates, so they were removed.",
-    "Groceries: Woolworths and Coles half-price items for 25 Nov–1 Dec come from an OzBargain catalogue roundup (reopened this run). No Aldi prices were found, and no half-price fresh fruit, veg, eggs, nuts or matcha appeared.",
+    "Groceries: Woolworths and Coles half-price items run to Tue 1 Dec and come from an OzBargain catalogue roundup. A new catalogue starts Wed 2 Dec and wasn't visible yet. No Aldi prices were found, and no half-price fresh fruit, veg, eggs, nuts or matcha appeared.",
     "Deals: Rebel's and Nike's Black Friday pages were blocked, so no football-boot discounts are listed. Many links go to OzBargain posts, so check the retailer before buying. Most deals carry over from last run and weren't individually re-checked.",
-    "Arts: Pub Choir's 6pm start comes from a third-party listing, and prices weren't confirmed for several Opera House and Frontier shows. Whispering Jack was removed because I couldn't confirm its dates.",
+    "Arts: Pub Choir (29 Nov) has finished and was removed. Prices weren't confirmed for several Opera House and Frontier shows, and Harry Styles' show times are still TBC.",
     "Son and daughter: no junior parkrun, Roblox, Pokémon event or children's author event was confirmed. Noa Matcha's listing gives conflicting dates and venues, so check the booking page.",
-    "Horizon: Pitbull's general sale opens today. Items marked 'Not re-checked' still carry older details."
+    "Horizon: Pitbull's general sale has opened. Items marked 'Not re-checked' still carry older details, and the Australian Open early-bird Ground Pass price ends today."
   ]
 }
