@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:40:53+11:00",
+  "generated_at": "2026-12-01T13:24:09+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -253,20 +253,20 @@
       "url": "https://www.carriageworks.com.au/whats-on/"
     },
     {
-      "title": "Sports Presentation Assembly",
+      "title": "Carriageworks Twilight Christmas Market",
       "kind": "event",
-      "category": "School",
-      "start": "2026-11-30",
-      "end": null,
-      "when": "Mon 30 Nov; time not stated",
-      "venue": "Alexandria Park Community School",
-      "suburb": "Alexandria",
-      "transport": null,
-      "nearest_station": null,
-      "trip": "about 10–15 min walk",
-      "cost": null,
-      "summary": "Listed on the high school calendar and in the Term 4 Week 7 high school update; dates may change.",
-      "url": "https://alexparkcs-c.schools.nsw.gov.au/school-life/newsletters"
+      "category": "Markets",
+      "start": "2026-12-22T16:00:00+11:00",
+      "end": "2026-12-22T21:00:00+11:00",
+      "when": "Tue 22 Dec, 4–9pm",
+      "venue": "Carriageworks, 245 Wilson Street",
+      "suburb": "Eveleigh",
+      "transport": "train",
+      "nearest_station": "Redfern",
+      "trip": "about 15 min from home",
+      "cost": "Free",
+      "summary": "Free evening Christmas market at Carriageworks, per City of Sydney What's On.",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/"
     },
     {
       "title": "Year 7 Orientation Day",
@@ -493,9 +493,9 @@
     {
       "title": "Sydney Kings v Perth Wildcats",
       "category": "Basketball",
-      "start": "2026-12-06",
+      "start": "2026-12-06T17:00:00+11:00",
       "end": null,
-      "when": "Sun 6 Dec; listings say 5pm, confirm on Ticketek",
+      "when": "Sun 6 Dec, 5pm (time per the Kings site)",
       "venue": "Afterpay Arena",
       "suburb": "Sydney Olympic Park",
       "transport": "train",
@@ -588,20 +588,20 @@
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
-      "title": "A Beautiful Noise: The Neil Diamond Musical",
+      "title": "Harry Potter and the Philosopher's Stone in Concert",
       "kind": "event",
-      "category": "Musical",
-      "start": "2026-11-25",
-      "end": "2027-02-14",
-      "when": "Until 14 Feb 2027; session times on the venue page",
-      "venue": "Sydney Lyric, The Star",
-      "suburb": "Pyrmont",
-      "transport": "light rail",
-      "nearest_station": "The Star",
-      "trip": "about 30 min from home via Central (estimate)",
+      "category": "Family show",
+      "start": "2026-12-02",
+      "end": "2026-12-05",
+      "when": "2–5 Dec; session times on the venue page",
+      "venue": "Concert Hall, Sydney Opera House",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "Circular Quay",
+      "trip": "about 25 min from Redfern, plus a walk",
       "cost": null,
-      "summary": "Neil Diamond jukebox musical, listed as playing now in Time Out's weekend guide.",
-      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+      "summary": "Film screening with live orchestra, listed on the Opera House's what's-on page; prices not shown.",
+      "url": "https://www.sydneyoperahouse.com/whats-on"
     },
     {
       "title": "The Nutcracker (The Australian Ballet)",
@@ -617,22 +617,6 @@
       "trip": "about 25 min from Redfern, plus a walk",
       "cost": null,
       "summary": "The Australian Ballet's festive classic; prices weren't shown on the listing.",
-      "url": "https://www.sydneyoperahouse.com/whats-on"
-    },
-    {
-      "title": "Rise Against",
-      "kind": "event",
-      "category": "Gig",
-      "start": "2026-12-01",
-      "end": null,
-      "when": "Tue 1 Dec; set times not listed",
-      "venue": "Sydney Opera House Forecourt",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "Circular Quay",
-      "trip": "about 25 min from Redfern, plus a walk",
-      "cost": null,
-      "summary": "Punk-rock headliners on the Forecourt; I didn't confirm ticket availability or prices.",
       "url": "https://www.sydneyoperahouse.com/whats-on"
     },
     {
@@ -811,15 +795,15 @@
       "transport": "train",
       "nearest_station": "Kings Cross",
       "trip": "about 25 min from home (estimate, plus a walk)",
-      "cost": "Second ticket 50% off if booked by 30 Nov",
-      "summary": "Whisk matcha and paint a cup or bowl; no experience needed. Base price isn't listed, and matcha has caffeine.",
+      "cost": null,
+      "summary": "Whisk matcha and paint a cup or bowl; no experience needed. The two-for-one offer has ended, the base price isn't listed, and matcha has caffeine.",
       "url": "https://www.sydney.com/destinations/sydney/sydney-city/potts-point-and-woolloomooloo/events/matcha-and-ceramic-painting-workshop-noa-matcha-sydney-woolloomooloo"
     },
     {
       "title": "Martin Place Christmas Markets: free craft workshops",
       "kind": "event",
       "category": "Arts and crafts",
-      "start": "2026-12-05T11:00:00+11:00",
+      "start": "2026-12-02T11:00:00+11:00",
       "end": "2026-12-24T21:15:00+11:00",
       "when": "Markets 11am–9:15pm, Wed–Sat then daily in the final week; free workshops Sat 5 Dec (T-shirts, drop-in) and Sat 12 Dec (latch-hook, book ahead)",
       "venue": "Martin Place",
@@ -1008,6 +992,38 @@
       "cost": "Free",
       "summary": "Animated Christmas windows, free to view.",
       "url": "https://www.ellaslist.com.au/sydney/events/things-to-do-in-sydney-this-weekend"
+    },
+    {
+      "title": "Kids Music Playtime",
+      "kind": "event",
+      "category": "Family show",
+      "start": "2026-12-04",
+      "end": null,
+      "when": "Fri 4 Dec; session times on the venue page",
+      "venue": "Joan Sutherland Theatre Northern Foyer, Sydney Opera House",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "Circular Quay",
+      "trip": "about 25 min from Redfern, plus a walk",
+      "cost": null,
+      "summary": "Music session for young children in the Opera House foyer; price not shown on the listing.",
+      "url": "https://www.sydneyoperahouse.com/whats-on"
+    },
+    {
+      "title": "Le Marché French market",
+      "kind": "event",
+      "category": "Markets",
+      "start": "2026-12-06T09:30:00+11:00",
+      "end": "2026-12-06T14:00:00+11:00",
+      "when": "Sun 6 Dec, 9:30am–2pm",
+      "venue": "Entertainment Quarter",
+      "suburb": "Moore Park",
+      "transport": "light rail",
+      "nearest_station": "Moore Park",
+      "trip": "about 30 min from home via Central (estimate)",
+      "cost": "Free",
+      "summary": "French food and produce market, per City of Sydney What's On.",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/"
     }
   ],
   "deals": [
@@ -1076,20 +1092,52 @@
       "url": "https://www.ozbargain.com.au/node/986249"
     },
     {
-      "title": "Booktopia free shipping, no minimum spend",
+      "title": "HOKA Clifton 11 running shoes 25% off, $209.93 delivered",
       "kind": "event",
-      "category": "Books",
-      "start": "2026-11-30",
-      "end": "2026-11-30",
-      "when": "Ends today, 30 Nov",
+      "category": "Sports gear",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "when": "Until 6 Dec",
       "venue": "Online",
       "suburb": null,
       "transport": null,
       "nearest_station": null,
       "trip": null,
-      "cost": "Free shipping",
-      "summary": "Cyber Monday free delivery on any order, per OzBargain.",
-      "url": "https://www.ozbargain.com.au/node/986385"
+      "cost": "$209.93 (RRP $279.90)",
+      "summary": "At Wildfire Sports, per OzBargain; check the retailer before buying.",
+      "url": "https://www.ozbargain.com.au/node/986804"
+    },
+    {
+      "title": "Baker's Delight: 200 free festive tarts at MetCentre",
+      "kind": "event",
+      "category": "Freebies",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "when": "Wed 2 Dec, 7:30am to 7pm, while the 200 last",
+      "venue": "MetCentre, Margaret Street, Sydney CBD",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "Wynyard",
+      "trip": "about 25 min from home (estimate)",
+      "cost": "Free",
+      "summary": "Free fruit mince and lemon tarts at the MetCentre store, per OzBargain.",
+      "url": "https://www.ozbargain.com.au/node/986777"
+    },
+    {
+      "title": "Silent Hill f 72% off on Steam, $27.98",
+      "kind": "event",
+      "category": "Gaming",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "when": "Until 10 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$27.98",
+      "summary": "PC game, a mature-rated horror so not for kids; the Silent Hill f + Silent Hill 2 pack is $50.73.",
+      "url": "https://www.ozbargain.com.au/node/986747"
     },
     {
       "title": "Switch 2 + Mario Kart World bundle $629 (Kmart)",
@@ -1124,38 +1172,6 @@
       "url": "https://www.ozbargain.com.au/node/985283"
     },
     {
-      "title": "New Balance 880 V15 wide-fit running shoes $114.99 (Rebel)",
-      "kind": "event",
-      "category": "Sports gear",
-      "start": "2026-11-25",
-      "end": "2026-11-30",
-      "when": "Listing says to 30 Nov",
-      "venue": "Online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "$114.99 (RRP $230)",
-      "summary": "Men's 2E wide-fit running shoe, delivered or click and collect; sizes vary by store.",
-      "url": "https://www.ozbargain.com.au/node/984059"
-    },
-    {
-      "title": "Paramount+ from $3.24 a month for 2 months",
-      "kind": "event",
-      "category": "Ticket deals",
-      "start": "2026-11-25",
-      "end": "2026-12-01",
-      "when": "Ends 1 Dec; new and returning customers",
-      "venue": "Online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "Standard $3.24/mo, Premium $4.49/mo",
-      "summary": "About 75% off for two months on monthly plans, then the regular price; Paramount+ shows A-League matches.",
-      "url": "https://www.ozbargain.com.au/node/984032"
-    },
-    {
       "title": "Sydney FC 'Blackout Friday': up to 50% off memberships",
       "kind": "event",
       "category": "Ticket deals",
@@ -1188,22 +1204,6 @@
       "url": "https://www.ozbargain.com.au/node/984022"
     },
     {
-      "title": "Final Fantasy VII Remake Intergrade and Rebirth on Xbox",
-      "kind": "event",
-      "category": "Gaming",
-      "start": "2026-11-25",
-      "end": "2026-12-03",
-      "when": "Until 3 Dec",
-      "venue": "Online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "$13.99 and $12.74",
-      "summary": "Digital Xbox Series X and PC deals on the Xbox store, per OzBargain.",
-      "url": "https://www.ozbargain.com.au/node/984745"
-    },
-    {
       "title": "PlayStation 5 DualSense controllers $69 (The Good Guys)",
       "kind": "event",
       "category": "Gaming",
@@ -1218,22 +1218,6 @@
       "cost": "$69",
       "summary": "Price shown via the 'price check' button on the listing; check the retailer before buying.",
       "url": "https://www.ozbargain.com.au/node/985872"
-    },
-    {
-      "title": "Mountain Designs 1L titanium drink bottle, 2 for $50",
-      "kind": "event",
-      "category": "Sports gear",
-      "start": "2026-11-30",
-      "end": null,
-      "when": "No expiry listed",
-      "venue": "Online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "2 for $50",
-      "summary": "RRP is $139.99 each per OzBargain; click and collect or in store.",
-      "url": "https://www.ozbargain.com.au/node/986433"
     }
   ],
   "groceries": [
@@ -1511,11 +1495,11 @@
       "start": "2027-01-11",
       "end": "2027-01-31",
       "location": "Melbourne Park",
-      "status": "unchanged",
+      "status": "updated",
       "key_dates": [
         {
           "date": "2026-11-30",
-          "label": "Early-bird Ground Pass pricing ends (12:59pm)"
+          "label": "Early-bird Ground Pass pricing ended"
         },
         {
           "date": "2027-01-11",
@@ -1675,16 +1659,16 @@
     }
   ],
   "notes": [
-    "Searches were thin again this run: WebSearch returned mostly old pages and BBC, manutd.com and the supermarket sites were blocked, so most sections carry over from the previous run with finished items removed or re-dated.",
-    "Man Utd: the Champions League home game v RB Leipzig (8 Dec) was missing before and is now added, which pushed the Boxing Day Forest game out of the next five. Its 20:00 UK kick-off comes from Bundesliga.com's matchday page, as UEFA's page showed no times. Newcastle team news isn't confirmed, and the Arsenal broadcaster wasn't confirmed.",
-    "Sydney FC: home fixtures and times were re-checked on the club's ticket page. The Big Blue talking points come from an earlier club article, and the 2 Jan Brisbane kick-off is still a 12:00 placeholder.",
-    "Big matches: last week's games have finished and were removed. Champions League matchday 6 (8-9 Dec) pairings and times come from Bundesliga.com. Press reports say Stan Sport holds Australian rights through 2026-27, but I didn't see this week's Stan schedule. Team news is unconfirmed.",
-    "Live sport: no Sydney tennis, rugby union or Matildas/Socceroos home games were found in the next four weeks. The Kings v Wildcats time is from a third-party listing.",
+    "Searches were thin again this run: WebSearch returned mostly old pages and the Guardian, BBC and supermarket sites were blocked, so several sections carry over from the previous run with finished items removed or re-dated.",
+    "Man Utd: fixture dates and times were re-checked against Sky's schedule, but I found no new team news. The Newcastle talking points are from the 28 Nov reporting used last run, so check the pre-match press conference. Broadcasters weren't re-checked and the Arsenal broadcaster is still unconfirmed.",
+    "Sydney FC: the Big Blue and Auckland fixtures were re-checked on the A-Leagues fixture guide, which gives no Big Blue kick-off time or broadcaster. The Big Blue talking points come from the club's Brisbane draw article, and the 2 Jan Brisbane kick-off is still a 12:00 placeholder.",
+    "Big matches: Champions League matchday 6 (8-9 Dec) pairings and times were re-checked on Bundesliga.com, which lists no time zone; the times match the usual UK slots. Stan Sport rights and team news weren't re-confirmed.",
+    "Live sport: no Sydney tennis, rugby union or Matildas/Socceroos home games were found in the next four weeks. The Kings v Wildcats time is from the club site.",
     "Local: school dates come from the Term 4 primary and high school calendars and the Week 7 Principal Updates and may change. Nothing was found for the second school. Rosina's Hot Table (19 Nov) is older than 7 days and was dropped, and no dated local news from the last week was found. The Alexandria Christmas Concert (13 Dec) is carried over from last run. Trials listed last run aren't in the Week 7 updates, so they were removed.",
-    "Groceries: Woolworths and Coles half-price items run to Tue 1 Dec and come from an OzBargain catalogue roundup. A new catalogue starts Wed 2 Dec and wasn't visible yet. No Aldi prices were found, and no half-price fresh fruit, veg, eggs, nuts or matcha appeared.",
-    "Deals: Rebel's and Nike's Black Friday pages were blocked, so no football-boot discounts are listed. Many links go to OzBargain posts, so check the retailer before buying. Most deals carry over from last run and weren't individually re-checked.",
-    "Arts: Pub Choir (29 Nov) has finished and was removed. Prices weren't confirmed for several Opera House and Frontier shows, and Harry Styles' show times are still TBC.",
+    "Groceries: the Woolworths and Coles half-price items run to Tue 1 Dec, so they expire today. The 2 Dec catalogues weren't posted yet and Aldi's page showed no prices, so check the new week's specials.",
+    "Deals: Rebel's and Nike's Black Friday pages were blocked, so no football-boot discounts are listed. Many links go to OzBargain posts, so check the retailer before buying. Older deals weren't individually re-checked.",
+    "Arts: prices weren't confirmed for several Opera House and Frontier shows, and Harry Styles' show times are still TBC.",
     "Son and daughter: no junior parkrun, Roblox, Pokémon event or children's author event was confirmed. Noa Matcha's listing gives conflicting dates and venues, so check the booking page.",
-    "Horizon: Pitbull's general sale has opened. Items marked 'Not re-checked' still carry older details, and the Australian Open early-bird Ground Pass price ends today."
+    "Horizon: Pitbull's general sale has opened. Items marked 'Not re-checked' still carry older details, and the Australian Open early-bird Ground Pass price ended on 30 Nov."
   ]
 }
