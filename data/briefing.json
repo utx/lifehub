@@ -1,30 +1,11 @@
 {
-  "generated_at": "2026-12-02T22:08:06+11:00",
+  "generated_at": "2026-12-04T02:11:14+11:00",
   "teams": [
     {
       "id": "man-utd",
       "name": "Manchester United",
       "featured": true,
       "fixtures": [
-        {
-          "opponent": "Newcastle United",
-          "home": false,
-          "competition": "Premier League",
-          "kickoff": "2026-12-02T20:15:00+00:00",
-          "time_confirmed": true,
-          "venue": "St James' Park",
-          "broadcast": [
-            "Stan Sport"
-          ],
-          "preview": "Pochettino's side are still looking for a first win in charge when they visit Newcastle at 8:15pm UK time (7:15am Thursday in Sydney).",
-          "talking_points": [
-            "United lost 4-0 to Liverpool and 4-0 at home to Brentford in the league under Pochettino, with a 2-2 Champions League draw against Sporting in between.",
-            "Sky Sports has United one place off the bottom of the table after 12 games, their worst Premier League start.",
-            "Maguire is suspended, and Rashford, Baleba, Šeško and Ugarte are ruled out; Mazraoui is doubtful with illness (GiveMeSport).",
-            "Director of football Jason Wilcox left this week after an internal review, and Newcastle won their last four home games against United (Sky Sports)."
-          ],
-          "url": "https://givemesport.com/man-utd-injury-news-pochettino-mazraoui-newcastle"
-        },
         {
           "opponent": "Coventry City",
           "home": true,
@@ -35,8 +16,14 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "A Saturday 3pm home game (2am Sunday in Sydney) against a Coventry side reported to be six points clear of the relegation zone.",
-          "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+          "preview": "Pochettino's side, 19th with one win in 13 league games, host Coventry at 3pm UK time (2am Sunday in Sydney) after a third straight league defeat.",
+          "talking_points": [
+            "United lost 2-1 at Newcastle on Wednesday, Pochettino's third league defeat from three; Luke Shaw scored late and United sit 19th (Sky Sports).",
+            "Harry Maguire was suspended at Newcastle and De Ligt started beside Martinez; whether Maguire returns is not confirmed.",
+            "Coventry have lost 8 of their first 12 league games per Squawka's preview, though sources differ on their league position.",
+            "United have beaten Coventry in seven straight home league meetings, per Kickoff's preview."
+          ],
+          "url": "https://www.skysports.com/football/news/13618389/newcastle-2-1-man-utd-mauricio-pochettino-loses-third-league-game-as-harvey-barnes-strikes-twice"
         },
         {
           "opponent": "RB Leipzig",
@@ -96,12 +83,12 @@
           ],
           "preview": "The first men's Big Blue of the season, at Allianz Stadium on Sunday at 5pm.",
           "talking_points": [
-            "Sydney drew 0-0 away to Brisbane Roar and were third on the ladder after five rounds (club report).",
-            "Kisnorbo praised the second-half reaction in Brisbane but said Sydney's depth 'has been a bit low', forcing debuts for young players.",
-            "Jacob Farrell made his debut in Brisbane after a long injury layoff.",
-            "Big Blue meetings last season were a 4-0 Victory win, a 2-2 draw and a 1-0 Sydney win (ESPN results)."
+            "Sydney drew 0-0 away to Brisbane Roar last round, and Kisnorbo praised the second-half response (club report).",
+            "Kisnorbo has named an extended squad for the Big Blue, with Akon back from the World Cup, per the club's news page.",
+            "No men's injuries were listed on the club's news page this week.",
+            "Off the pitch, sporting director Alex Baumjohann is leaving and Michael Petrillo has been appointed CEO."
           ],
-          "url": "https://sydneyfc.com/news/kisnorbo-proud-of-sky-blues-response-in-brisbane-draw/"
+          "url": "https://sydneyfc.com/news"
         },
         {
           "opponent": "Auckland FC",
@@ -171,7 +158,7 @@
         "City were second in the Premier League, six points behind Arsenal, in Sky's table at the weekend.",
         "Team news for both sides isn't confirmed yet."
       ],
-      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
+      "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027"
     },
     {
       "title": "Aston Villa v Paris Saint-Germain",
@@ -251,24 +238,24 @@
       "nearest_station": "Redfern",
       "trip": "about 15 min from home",
       "cost": "Free entry",
-      "summary": "Weekly farmers market on the Carriageworks site, per the venue's website.",
+      "summary": "Weekly farmers market at Carriageworks; the venue's own page was blocked this run, so check times before going.",
       "url": "https://www.carriageworks.com.au/whats-on/"
     },
     {
-      "title": "Primary Presentation Assembly",
+      "title": "City of Sydney pools open day (free entry)",
       "kind": "event",
-      "category": "School",
-      "start": "2026-12-03",
+      "category": "Community",
+      "start": "2026-12-05",
       "end": null,
-      "when": "Thu 3 Dec; time not stated",
-      "venue": "Alexandria Park Community School",
-      "suburb": "Alexandria",
-      "transport": null,
-      "nearest_station": null,
-      "trip": "about 10–15 min walk",
-      "cost": null,
-      "summary": "Listed as Primary Presentation Day in the Term 4 Week 8 Principal Update; dates may change.",
-      "url": "https://alexparkcs-c.schools.nsw.gov.au/school-life/newsletters"
+      "when": "Sat 5 Dec, 6am–8pm",
+      "venue": "Gunyama Park Aquatic and Recreation Centre",
+      "suburb": "Zetland",
+      "transport": "train",
+      "nearest_station": "Green Square",
+      "trip": "about 10 min from home (estimate)",
+      "cost": "Free",
+      "summary": "Free entry to the City's pools with free health checks, entertainment and family activities; Gunyama Park is the closest pool.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "Sydney FC football trial (Years 4–9 boys)",
@@ -467,7 +454,7 @@
       "category": "Basketball",
       "start": "2026-12-06T17:00:00+11:00",
       "end": null,
-      "when": "Sun 6 Dec, 5pm (time per Austadiums listing)",
+      "when": "Sun 6 Dec, 5pm (unconfirmed; Sydney.com lists no start time)",
       "venue": "Afterpay Arena",
       "suburb": "Sydney Olympic Park",
       "transport": "train",
@@ -567,7 +554,7 @@
       "nearest_station": "Circular Quay",
       "trip": "about 25 min from Redfern, plus a walk",
       "cost": null,
-      "summary": "Outdoor Forecourt show by the UK rock band; tickets via Ticketmaster, price and availability not listed.",
+      "summary": "Outdoor Forecourt show by the UK rock band with Folk Bitch Trio and Swapmeet; starts 6pm per sydneymusic.net, price not listed.",
       "url": "https://www.frontiertouring.com/wolfalice"
     },
     {
@@ -617,6 +604,22 @@
       "cost": null,
       "summary": "Major Murakami exhibition opening this weekend; the gallery says charges apply, but the price isn't listed.",
       "url": "https://www.artgallery.nsw.gov.au/whats-on/"
+    },
+    {
+      "title": "Macbeth (Bell Shakespeare)",
+      "kind": "event",
+      "category": "Theatre",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "when": "Until Sun 6 Dec; session times on the venue page",
+      "venue": "The Playhouse, Sydney Opera House",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "Circular Quay",
+      "trip": "about 25 min from Redfern, plus a walk",
+      "cost": "From $45 (excl. booking fee)",
+      "summary": "Bell Shakespeare's Macbeth, in its final weekend.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "Spacey Jane: On The Steps",
@@ -1171,6 +1174,22 @@
       "url": "https://www.ozbargain.com.au/node/986057"
     },
     {
+      "title": "Valet block party (free drinks, food trucks, DJs)",
+      "kind": "event",
+      "category": "Freebies",
+      "start": "2026-12-06",
+      "end": null,
+      "when": "Sun 6 Dec from 11am",
+      "venue": "Valet",
+      "suburb": "Newtown",
+      "transport": "train",
+      "nearest_station": "Newtown",
+      "trip": "about 10 min from home (estimate)",
+      "cost": "Free drinks",
+      "summary": "End-of-year block party at the Newtown cafe, per Broadsheet; entry cost isn't stated.",
+      "url": "https://www.broadsheet.com.au/sydney/food-and-drink/article/christmas-markets-local-food-news-november-2026"
+    },
+    {
       "title": "Free Hungry Jack's cheeseburger (NBL27 Round 11)",
       "kind": "event",
       "category": "Freebies",
@@ -1674,9 +1693,9 @@
     }
   ],
   "notes": [
-    "WebSearch returned many stale or last-year pages again (several City of Sydney December items were 2025 listings and were dropped), and the BBC, Stan, Carriageworks and some supermarket pages were blocked, so some sections lean on items carried over from last run and re-dated.",
-    "Man Utd: fixtures and kick-offs were checked against the Premier League's December amendments (Palace moved to Sun 13 Dec 7pm UK, Arsenal to Sun 20 Dec 4:30pm, Newcastle 8:15pm). Team news comes from GiveMeSport and Sky Sports reporting this week; nothing is confirmed until the line-up. Stan Sport's Premier League and Champions League coverage was confirmed only through guide sites, not Stan's own page.",
-    "Sydney FC: the Big Blue (Sun 6 Dec, 5pm) is confirmed on the club's ticketing page. The Big Blue talking points use the club's report from two weeks ago, so the ladder may have changed. The 2 Jan Brisbane Roar kick-off is still a 12:00 placeholder, and A-League broadcaster details weren't re-checked.",
+    "WebSearch returned many stale or last-year pages, and the BBC, Man Utd, Carriageworks, Grocerize and supermarket sites were blocked, so some sections lean on listings re-opened this run and items carried forward from last run.",
+    "Man Utd lost 2-1 at Newcastle on 2 Dec (Sky Sports), so that fixture is removed. Only four further fixtures were confirmed (Coventry, Leipzig, Palace, Arsenal); later December fixtures weren't confirmed from an official source. Team news isn't confirmed until the line-up. Stan Sport's rights were confirmed only through guide sites.",
+    "Sydney FC: the Big Blue (Sun 6 Dec, 5pm) comes from the club's ticketing page checked last run; Auckland on 12 Dec was re-confirmed on aleagues.com.au. The 2 Jan Brisbane Roar kick-off is still a 12:00 placeholder, and A-League broadcaster details weren't re-checked.",
     "Big matches: Champions League matchday 6 pairings are from Bundesliga.com and UEFA's note that kick-offs are 21:00 CET unless stated; the standings in the talking points are from Sky's table at the weekend and may have moved after this week's games.",
     "Live sport: no Sydney tennis, rugby union or Matildas/Socceroos games were found before 30 Dec (the United Cup in Sydney starts 1 Jan 2027). A Kings v Hawks game on 25 Dec turned up in one search but conflicts with Sydney.com calling 29 Dec the Kings' last home game of 2026, so it was left out.",
     "Local: school dates come from the Term 4 calendars and the Week 8 Principal Updates and may change; the PBL Carnival has moved to 11 Dec because of forecast heat. No local news from the last 7 days could be confirmed, and nothing was found for the second school.",
