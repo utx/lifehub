@@ -1,30 +1,11 @@
 {
-  "generated_at": "2026-12-08T13:15:55+11:00",
+  "generated_at": "2026-12-09T10:42:35+11:00",
   "teams": [
     {
       "id": "man-utd",
       "name": "Manchester United",
       "featured": true,
       "fixtures": [
-        {
-          "opponent": "RB Leipzig",
-          "home": true,
-          "competition": "Champions League",
-          "kickoff": "2026-12-08T20:00:00+00:00",
-          "time_confirmed": true,
-          "venue": "Old Trafford",
-          "broadcast": [
-            "Stan Sport"
-          ],
-          "preview": "League-phase matchday 6 at Old Trafford (8pm UK, 7am Wed 9 Dec Sydney): United have 7 points from five and Leipzig 6, so both are chasing a playoff place.",
-          "talking_points": [
-            "Only the top eight go straight to the last 16; 9th to 24th enter the playoffs, so both sides need points.",
-            "United are 19th in the Premier League but beat Coventry 3-1 on Saturday for Pochettino's first win, after a fan protest delayed the game.",
-            "Leny Yoro (hamstring) and Lisandro Martinez are out per Pochettino, Harry Maguire is a doubt, and Tielemans is suspended after his red card against Sporting.",
-            "Baleba, Sesko, Ugarte and Rashford (hip) are also out; Leipzig lost 1-3 at home to Mainz on the weekend and will want a reaction."
-          ],
-          "url": "https://sports.yahoo.com/soccer/articles/manchester-united-vs-rb-leipzig-140300552.html"
-        },
         {
           "opponent": "Crystal Palace",
           "home": false,
@@ -35,7 +16,13 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "A Sunday 7pm UK trip (6am Mon 14 Dec Sydney) to bottom-placed Palace on 8 points, with United 19th on 11.",
+          "preview": "A Sunday 7pm UK trip (6am Mon 14 Dec Sydney) to bottom-placed Palace, days after a 1-1 Champions League draw with Leipzig.",
+          "talking_points": [
+            "United drew 1-1 with RB Leipzig on Tuesday (Mason Mount scored, Ridle Baku equalised) and faced 28 shots, their most in a home Champions League match.",
+            "Pochettino won for the first time as United boss against Coventry on Saturday; before Leipzig he listed Leny Yoro (muscle injury) and Lisandro Martinez as out.",
+            "Palace were reported 20th on 8 points from 14 games and winless since a managerial change in mid-November; treat that as indicative.",
+            "Harry Maguire was only fit for the bench before Leipzig; team news for Palace isn't confirmed."
+          ],
           "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
         },
         {
@@ -74,7 +61,20 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "A Wednesday 7:30pm UK home game (6:30am Thu 31 Dec Sydney) against 18th-placed Sunderland, one place above United on 12 points.",
+          "preview": "A Wednesday 7:30pm UK home game (6:30am Thu 31 Dec Sydney) against Sunderland, who were 18th on 12 points in an earlier table.",
+          "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+        },
+        {
+          "opponent": "Brighton",
+          "home": false,
+          "competition": "Premier League",
+          "kickoff": "2027-01-02T12:30:00+00:00",
+          "time_confirmed": true,
+          "venue": "Amex Stadium",
+          "broadcast": [
+            "Stan Sport"
+          ],
+          "preview": "A Saturday 12:30pm UK trip (11:30pm Sat 2 Jan Sydney) to the south coast.",
           "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
         }
       ]
@@ -143,55 +143,52 @@
           "url": "https://sydneyfc.com/news/sydney-fcs-mouth-watering-2026-27-mens-fixtures-revealed/"
         },
         {
-          "opponent": "Newcastle Jets",
-          "home": true,
+          "opponent": "Adelaide United",
+          "home": false,
           "competition": "A-League Men",
-          "kickoff": "2027-01-16T12:00:00+11:00",
+          "kickoff": "2027-01-09T12:00:00+10:30",
           "time_confirmed": false,
-          "venue": "Allianz Stadium",
+          "venue": "Adelaide",
           "broadcast": [
             "Paramount+"
           ],
-          "preview": "A home game on Sat 16 Jan; the kick-off time hasn't been announced.",
-          "url": "https://sydneyfc.com/news/sydney-fcs-mouth-watering-2026-27-mens-fixtures-revealed/"
+          "preview": "An away game on Sat 9 Jan per Goal.com's fixture list; the kick-off time isn't confirmed, so 12:00 local is a placeholder.",
+          "url": "https://www.goal.com/en-au/team/sydney-fc/fixtures-results/38ui5tfi8anjuh533emny2tz1"
         }
       ]
     }
   ],
   "big_matches": [
     {
-      "title": "Barcelona v Manchester City",
+      "title": "PSV Eindhoven v Atlético de Madrid",
       "sport": "Football",
       "competition": "Champions League (matchday 6)",
-      "kickoff": "2026-12-08T20:00:00+00:00",
+      "kickoff": "2026-12-09T21:00:00+01:00",
       "time_confirmed": true,
       "broadcast": [
         "Stan Sport"
       ],
-      "why": "Two heavyweights meet at Camp Nou; 7am Wed 9 Dec in Sydney.",
+      "why": "Atlético travel to the Netherlands in the final stretch of the league phase; 7am Thu 10 Dec in Sydney.",
       "talking_points": [
-        "Barcelona's five games have produced 25 goals, and Hansi Flick coaches his 50th Champions League match.",
-        "City were 8th on 10 points in Sky's table of 25 Nov, near the cut-off for a direct last-16 place.",
-        "Team news isn't confirmed."
+        "Atlético have won five of seven meetings and are unbeaten in nine against Dutch clubs.",
+        "They have won only one of their last seven away Champions League games."
       ],
       "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
     },
     {
-      "title": "Aston Villa v Paris Saint-Germain",
+      "title": "Liverpool v Tottenham",
       "sport": "Football",
-      "competition": "Champions League (matchday 6)",
-      "kickoff": "2026-12-08T20:00:00+00:00",
+      "competition": "Premier League",
+      "kickoff": "2026-12-19T17:30:00+00:00",
       "time_confirmed": true,
       "broadcast": [
         "Stan Sport"
       ],
-      "why": "Villa host a PSG side in second place; 7am Wed 9 Dec in Sydney.",
+      "why": "Saturday-evening UK slot at Anfield; 4:30am Sun 20 Dec in Sydney.",
       "talking_points": [
-        "PSG are unbeaten in 15 Champions League matches and Villa in 15 home UEFA games, so one run ends.",
-        "PSG were 2nd on 13 points and Villa 11th on 9 in Sky's table of 25 Nov.",
         "Team news isn't confirmed."
       ],
-      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+      "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
     },
     {
       "title": "Arsenal v Real Madrid",
@@ -261,12 +258,12 @@
   ],
   "local": [
     {
-      "title": "Academic Presentation Day and Stage Assembly presentations",
+      "title": "High school Stage Assembly presentations",
       "kind": "event",
       "category": "School",
-      "start": "2026-12-08",
+      "start": "2026-12-09",
       "end": "2026-12-10",
-      "when": "Academic Presentation Day Tue 8 Dec; Years 9–11 Wed 9 Dec; Years 7 and 8 Thu 10 Dec; times not stated",
+      "when": "Years 9–11 Wed 9 Dec; Years 7 and 8 Thu 10 Dec; times not stated",
       "venue": "Alexandria Park Community School",
       "suburb": "Alexandria",
       "transport": null,
@@ -423,22 +420,6 @@
       "url": "https://www.sydneyoperahouse.com/whats-on"
     },
     {
-      "title": "The Very Cranky Bear",
-      "kind": "event",
-      "category": "Family show",
-      "start": "2026-12-15",
-      "end": "2026-12-23",
-      "when": "15–23 Dec; session times on the Opera House site",
-      "venue": "Playhouse, Sydney Opera House",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "Circular Quay",
-      "trip": "about 25 min from Redfern, plus a walk",
-      "cost": null,
-      "summary": "Children's show; prices weren't shown on the Opera House listing.",
-      "url": "https://www.sydneyoperahouse.com/whats-on"
-    },
-    {
       "title": "A Beautiful Noise: The Neil Diamond Musical",
       "kind": "event",
       "category": "Musical",
@@ -455,20 +436,36 @@
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
-      "title": "Suki Waterhouse: On The Steps",
+      "title": "A Perfect Circle",
       "kind": "event",
       "category": "Gig",
-      "start": "2026-12-08T18:00:00+11:00",
+      "start": "2026-12-10",
       "end": null,
-      "when": "Tonight, Tue 8 Dec, 6pm (with Pamela.)",
-      "venue": "Sydney Opera House Forecourt",
-      "suburb": "Sydney CBD",
+      "when": "Thu 10 Dec; set times not listed",
+      "venue": "Carriageworks, 245 Wilson Street",
+      "suburb": "Eveleigh",
       "transport": "train",
-      "nearest_station": "Circular Quay",
-      "trip": "about 25 min from Redfern, plus a walk",
+      "nearest_station": "Redfern",
+      "trip": "about 15 min from home",
       "cost": null,
-      "summary": "Outdoor Forecourt show; prices weren't shown.",
-      "url": "https://sydneymusic.net/"
+      "summary": "Added second Sydney show for the US alt-rock band; check Live Nation for ticket availability.",
+      "url": "https://www.livenation.com.au/"
+    },
+    {
+      "title": "Remi Wolf",
+      "kind": "event",
+      "category": "Gig",
+      "start": "2026-12-15",
+      "end": null,
+      "when": "Tue 15 Dec; time not confirmed",
+      "venue": "Enmore Theatre",
+      "suburb": "Enmore",
+      "transport": "train",
+      "nearest_station": "Erskineville",
+      "trip": "about 15–20 min from home (estimate)",
+      "cost": null,
+      "summary": "Frontier lists her tour for 15–17 Dec; the Sydney venue is from search listings and tickets are reported as scarce.",
+      "url": "https://www.frontiertouring.com/"
     },
     {
       "title": "Spacey Jane: On The Steps",
@@ -549,22 +546,6 @@
       "cost": null,
       "summary": "Pub-set sing-along musical opening at the Opera House; prices weren't shown.",
       "url": "https://www.sydneyoperahouse.com/whats-on"
-    },
-    {
-      "title": "Takashi Murakami: When the Mountain Is High, the Moon Rises Higher",
-      "kind": "event",
-      "category": "Exhibition",
-      "start": "2026-12-07",
-      "end": "2027-07-18",
-      "when": "Daily 10am–5pm (Wednesdays to 10pm) to 18 Jul 2027",
-      "venue": "Art Gallery of NSW",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "St James",
-      "trip": "about 20 min from Redfern (estimate)",
-      "cost": "Adults $40–42; youth $15; under 12s free",
-      "summary": "Major Murakami exhibition that opened on 5 Dec.",
-      "url": "https://www.ellaslist.com.au/sydney/events/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "The Coconut Children (Belvoir)",
@@ -1065,6 +1046,38 @@
   ],
   "deals": [
     {
+      "title": "Aldi Special Buys: kids' books, pyjamas and headphones",
+      "kind": "event",
+      "category": "Books",
+      "start": "2026-12-09",
+      "end": null,
+      "when": "On sale Wed 9 Dec while stocks last",
+      "venue": "Aldi stores",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "Bluey books $7.99; Read and Doodle books $12.99",
+      "summary": "Wednesday Special Buys include Bluey picture books and Read and Doodle books; stock varies by store.",
+      "url": "https://www.aldi.com.au/"
+    },
+    {
+      "title": "Borderlands 4 $17.10 at JB Hi-Fi",
+      "kind": "event",
+      "category": "Gaming",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "when": "Expires today, 9 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$17.10",
+      "summary": "Click and collect is free, per OzBargain; check the age rating before buying.",
+      "url": "https://www.ozbargain.com.au/node/988038"
+    },
+    {
       "title": "Free Coles smoked leg ham with a $175 minimum (first online order)",
       "kind": "event",
       "category": "Freebies",
@@ -1163,54 +1176,44 @@
   ],
   "groceries": [
     {
-      "item": "Just Caught Fish Portions 450g",
-      "store": "Woolworths",
-      "price": "$6.50",
-      "was": "$13.00",
-      "saving": "Half price",
-      "note": "Frozen",
-      "ends": "2026-12-08",
-      "url": "https://www.ozbargain.com.au/node/986633"
-    },
-    {
-      "item": "Just Caught Raw Prawns Medium or Large 500g",
-      "store": "Woolworths",
-      "price": "$12.00",
-      "was": "$24.00",
-      "saving": "Half price",
-      "note": "Seafood freezer",
-      "ends": "2026-12-08",
-      "url": "https://www.ozbargain.com.au/node/986633"
-    },
-    {
-      "item": "John West Salmon 95g",
+      "item": "Tassal Frozen Salmon Portions 500g",
       "store": "Coles",
-      "price": "$1.75",
-      "was": "$3.50",
-      "saving": "Half price",
-      "note": "Lunchbox protein",
-      "ends": "2026-12-08",
-      "url": "https://www.ozbargain.com.au/node/986633"
+      "price": "$16.00",
+      "was": "$22.00",
+      "saving": "Save $6",
+      "note": "Frozen fish",
+      "ends": "2026-12-15",
+      "url": "https://pantrypartner.com.au/coles-catalogue-next-week"
     },
     {
-      "item": "Cobram Estate Extra Virgin Olive Oil 750mL",
+      "item": "Cobram Estate Light Extra Virgin Olive Oil 750mL",
       "store": "Coles",
       "price": "$12.50",
       "was": "$25.00",
       "saving": "Half price",
       "note": "Pantry staple",
-      "ends": "2026-12-08",
-      "url": "https://www.ozbargain.com.au/node/986633"
+      "ends": "2026-12-15",
+      "url": "https://pantrypartner.com.au/coles-catalogue-next-week"
     },
     {
-      "item": "Tegel Chicken Tenders 500g",
+      "item": "Birds Eye Air Baked Crumbed Barramundi 250g",
       "store": "Woolworths",
-      "price": "$8.40",
-      "was": null,
-      "saving": "40% off",
-      "note": "Lean protein",
-      "ends": "2026-12-08",
-      "url": "https://www.ozbargain.com.au/node/987654"
+      "price": "$5.50",
+      "was": "$11.00",
+      "saving": "Half price",
+      "note": "Crumbed, oven-baked fish; frozen",
+      "ends": "2026-12-15",
+      "url": "https://pantrypartner.com.au/woolworths-catalogue-next-week"
+    },
+    {
+      "item": "Moro Frutal Extra Virgin Olive Oil 1L",
+      "store": "Woolworths",
+      "price": "$16.00",
+      "was": "$27.00",
+      "saving": "Save $11",
+      "note": "Pantry staple",
+      "ends": "2026-12-15",
+      "url": "https://pantrypartner.com.au/woolworths-catalogue-next-week"
     }
   ],
   "horizon": [
@@ -1224,7 +1227,7 @@
       "key_dates": [
         {
           "date": "2026-12-08",
-          "label": "Ticket sales Phase 1 (first-come, first-served) closes"
+          "label": "Ticket sales Phase 1 (first-come, first-served) closed"
         },
         {
           "date": "2026-12-10",
@@ -1517,14 +1520,14 @@
   ],
   "notes": [
     "Search and fetch results were thin: Woolworths, Coles, OzBargain item pages, Rebel, manutd.com and the Premier League table page blocked access or returned nothing usable, so several sections carry details from earlier runs.",
-    "Man Utd: Leipzig team news is from Yahoo Sports and search summaries of Pochettino's press conference (Yoro and Martinez out, Maguire and Mainoo doubtful, Tielemans suspended) and may change before kick-off. League positions and points are from Sky's earlier tables and weren't refreshed.",
-    "Sydney FC: the Auckland kick-off is from Sofascore's 04:00 UTC listing, and sources disagree on the stadium name (GO Media vs Mount Smart). The Newcastle Jets game on 16 Jan has no announced kick-off, so 12:00 is a placeholder.",
+    "Man Utd drew 1-1 with Leipzig on Tuesday (per ESPN, The Analyst and The42). Injury details for the Palace game come from pre-Leipzig reports and may change; Palace's league position and manager change come from one aggregator and are indicative.",
+    "Sydney FC: the Auckland kick-off (5pm NZ) is from match-data sites, and sources disagree on the stadium name (GO Media vs Mount Smart). The 9 Jan Adelaide game comes from Goal.com only, so its time is a placeholder; Newcastle on 16 Jan has dropped out of the next five.",
     "Broadcasters: Stan Sport (Premier League, Champions League) and Paramount+ (A-League Men) are carried from earlier runs and weren't checked per match. No big non-football event on Stan, beIN or Paramount+ was found.",
     "Live sport: the Wanderers fixtures and the 29 Dec Kings double-header were re-checked. No Matildas or Socceroos games in Sydney were found, and ticket prices weren't listed on most pages.",
     "Local: school dates come from the Term 4 Week 8 Principal Updates and may change. No local news from the last 7 days was found, and nothing was found for the second school's events.",
-    "Groceries: the 9–15 Dec specials start tomorrow, but no item list could be opened, so only healthy items from the 2–8 Dec specials (which end today, and weren't re-opened this run) are shown. Check the stores on Wednesday.",
+    "Groceries: the 9–15 Dec Coles and Woolworths items come from a catalogue site's partial sample, with no fresh produce, eggs or yoghurt found. Aldi's grocery specials start Sat 12 Dec, so none are listed. Check the stores for full lists.",
     "Deals: Red Dead Redemption II and Agent of Strange have ended and were dropped. No verifiable football-boot, running-shoe, matcha or pop-up food deals were found, and Rebel's Boxing Day terms aren't out yet. Remaining deals weren't re-checked.",
-    "Arts, son and daughter: most Opera House listings show no prices, and Harry Styles' show times are TBC. No Roblox, Pokémon, junior running or author events were confirmed for the next 4 weeks.",
+    "Arts, son and daughter: Remi Wolf's venue is from search listings only. Most Opera House listings show no prices, and Harry Styles' show times are TBC. No Roblox, Pokémon, junior running or author events were confirmed for the next 4 weeks.",
     "Horizon: entries carry details from earlier runs (Macklemore and the Women's World Cup were last re-checked on 7 Dec). Frontier lists a David Kushner presale from 10 Dec, but no Sydney date was confirmed."
   ]
 }
