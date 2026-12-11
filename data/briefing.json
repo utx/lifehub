@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:22:22+11:00",
+  "generated_at": "2026-12-11T17:01:04+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -99,7 +99,7 @@
             "Auckland beat Sydney 1-0 in the 23 May Grand Final; the two drew 1-1 in February and 2-2 in April.",
             "Sydney rescued a 2-2 draw with Victory last Sunday from 2-0 down; Auckland won 3-2 at the Mariners last round.",
             "Al Hassan Touré leads Sydney's scoring with four goals; Lachlan Bayliss has three for Auckland.",
-            "No injury or line-up news for this game has been published yet; sporting director Alex Baumjohann is leaving the club."
+            "Sydney's club site says Nat Tobin and Dos Santos are among four players back in its 'Ins and Outs' update; no injury list was published, and sporting director Alex Baumjohann is leaving the club."
           ],
           "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-8/"
         },
@@ -113,8 +113,8 @@
           "broadcast": [
             "Paramount+"
           ],
-          "preview": "A Friday-night home game; gates 6:30pm, kick-off 7:40pm per Transport for NSW (not re-checked this run).",
-          "url": "https://transportnsw.info/events/2026/12/league-men-sydney-fc-v-perth-glory"
+          "preview": "A Friday-night home game; the club confirms the 7:40pm kick-off at Allianz Stadium on Fri 18 Dec.",
+          "url": "https://sydneyfc.com/"
         },
         {
           "opponent": "Macarthur FC",
@@ -218,22 +218,6 @@
     }
   ],
   "local": [
-    {
-      "title": "K-6 PBL Carnival",
-      "kind": "event",
-      "category": "School",
-      "start": "2026-12-11",
-      "end": null,
-      "when": "Fri 11 Dec; time not stated",
-      "venue": "Alexandria Park Community School",
-      "suburb": "Alexandria",
-      "transport": null,
-      "nearest_station": null,
-      "trip": "about 10–15 min walk",
-      "cost": null,
-      "summary": "End-of-year carnival, postponed from 4 Dec; listed as a reminder in the Term 4 Week 9 Primary Principal Update.",
-      "url": "https://alexparkcs-c.schools.nsw.gov.au/school-life/newsletters"
-    },
     {
       "title": "Alexandria Christmas Concert",
       "kind": "event",
@@ -445,20 +429,20 @@
       "url": "https://www.sydneyoperahouse.com/whats-on"
     },
     {
-      "title": "Spacey Jane: On The Steps",
+      "title": "The Coconut Children",
       "kind": "event",
-      "category": "Gig",
-      "start": "2026-12-10",
-      "end": "2026-12-11",
-      "when": "Thu 10 and Fri 11 Dec; set times not listed",
-      "venue": "Sydney Opera House Forecourt",
-      "suburb": "Sydney CBD",
+      "category": "Theatre",
+      "start": "2026-12-11",
+      "end": "2026-12-23",
+      "when": "To 23 Dec; session times on Belvoir's site",
+      "venue": "Belvoir St Theatre, Surry Hills",
+      "suburb": "Surry Hills",
       "transport": "train",
-      "nearest_station": "Circular Quay",
-      "trip": "about 25 min from Redfern, plus a walk",
+      "nearest_station": "Central",
+      "trip": "about 15 min from home (estimate), plus a walk",
       "cost": null,
-      "summary": "Two outdoor Forecourt shows from the Perth indie band; the series ends Sat 12 Dec with The Amity Affliction.",
-      "url": "https://www.sydneyoperahouse.com/whats-on"
+      "summary": "Four-star Time Out review; prices not shown.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "Dijon",
@@ -512,16 +496,16 @@
       "title": "Harry Styles: Together, Together Tour",
       "kind": "event",
       "category": "Gig",
-      "start": "2026-12-12T17:00:00+11:00",
-      "end": "2026-12-13T17:00:00+11:00",
-      "when": "Sat 12 and Sun 13 Dec; 5pm listed but show times TBC",
+      "start": "2026-12-12T18:00:00+11:00",
+      "end": "2026-12-13T18:00:00+11:00",
+      "when": "Sat 12 Dec (gates 5pm, start 6pm) and Sun 13 Dec (start 6pm)",
       "venue": "Accor Stadium",
       "suburb": "Sydney Olympic Park",
       "transport": "train",
       "nearest_station": "Stadium (Olympic Park)",
       "trip": "about 40 min from Redfern (estimate, change at Lidcombe)",
       "cost": null,
-      "summary": "Two stadium shows; confirmed on the venue page in an earlier run, and tickets may be hard to get.",
+      "summary": "Two stadium shows billed as his final shows of 2026; on sale via Ticketmaster, with Skye Newman and Baby J as guests.",
       "url": "https://www.accorstadium.com.au/events/harry_styles_together_together_tour_2026"
     }
   ],
@@ -529,17 +513,17 @@
     {
       "title": "Western Sydney Wanderers v Wellington Phoenix",
       "category": "Football",
-      "start": "2026-12-13T17:00:00+11:00",
+      "start": "2026-12-13T19:00:00+11:00",
       "end": null,
-      "when": "Sun 13 Dec, 5pm",
+      "when": "Sun 13 Dec, 7pm",
       "venue": "CommBank Stadium",
       "suburb": "Parramatta",
       "transport": "train",
       "nearest_station": "Parramatta",
       "trip": "about 35 min from Redfern (estimate)",
       "cost": null,
-      "summary": "A-League Men home game; the club's fixture list says 5pm, but a Transport for NSW page shows 7pm, so check before travelling.",
-      "url": "https://wswanderersfc.com.au/news/wanderers-confirm-2026-27-isuzu-ute-a-league-home-fixtures/"
+      "summary": "A-League Men home game; the A-Leagues matchweek preview lists 7pm AEDT. Wanderers are 2nd on the ladder.",
+      "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-8/"
     },
     {
       "title": "Sydney FC v Perth Glory",
@@ -1039,22 +1023,6 @@
       "url": "https://www.ozbargain.com.au/node/988185"
     },
     {
-      "title": "Krispy Kreme: dozen Original Glazed for $12",
-      "kind": "event",
-      "category": "Food",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "when": "Today only, Thu 10 Dec, in store opening hours",
-      "venue": "Krispy Kreme stores and online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "$12 a dozen",
-      "summary": "Original Glazed only, limit six dozen; excludes airport shops and delivery apps.",
-      "url": "https://www.ozbargain.com.au/node/987791"
-    },
-    {
       "title": "Free Coles smoked leg ham plus $20 off a first online shop of $175+",
       "kind": "event",
       "category": "Freebies",
@@ -1261,12 +1229,8 @@
           "label": "Ticket sales Phase 1 (packages only) closed"
         },
         {
-          "date": "2026-12-10",
-          "label": "Play-off draw in Rio"
-        },
-        {
-          "date": "2026-12-11",
-          "label": "Final draw at the Museum of Modern Art, Rio"
+          "date": "2026-12-12",
+          "label": "Final draw, 3:30am AEDT (Rio, Fri 11 Dec local)"
         },
         {
           "date": "2026-12",
@@ -1281,7 +1245,7 @@
           "label": "Final at the Maracanã"
         }
       ],
-      "notes": "The Matildas' group will be known after the 11 Dec draw. Register at FIFA.com/tickets; I couldn't confirm Australia's broadcaster.",
+      "notes": "The final draw is at 3:30am AEDT Sat 12 Dec and the Matildas' group wasn't known when I checked; Australia is in Pot 2. Football Australia lists the draw on 10 and Paramount+. Register at FIFA.com/tickets.",
       "url": "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-ticket-sales-1-december"
     },
     {
@@ -1546,15 +1510,16 @@
     }
   ],
   "notes": [
-    "Many sources blocked access (manutd.com, BBC, Woolworths, Coles, Grocerize, the Stan Sport guide), so some details come from search summaries or earlier runs; items marked 'not re-checked' weren't opened this run.",
+    "This run was limited: manutd.com, BBC and the supermarket sites were blocked and many searches returned only older pages, so sections were only partly re-verified. Items marked 'not re-checked' weren't opened this run.",
+    "Re-confirmed this run: Man Utd's Palace (7pm UK, Sun 13 Dec) and Arsenal (4:30pm UK, 20 Dec) kick-offs; Sydney FC's Perth Glory 7:40pm kick-off and Tobin/Dos Santos returning; Wanderers v Wellington at 7pm; Harry Styles starting at 6pm on both nights.",
     "Man Utd: injury news for Palace is from reports dated 9–10 Dec; Rashford, Mainoo and Martínez are only 'possible' returns. I dropped last run's claims about Palace's league position because I couldn't re-verify them.",
     "Sydney FC v Auckland: kick-off and ladder positions (Sydney 4th, Auckland 5th) are from the A-Leagues preview; no team news was published. Perth, Macarthur and Brisbane kick-off times are carried from earlier runs, and the 9 Jan Adelaide game comes from Goal.com only.",
     "Big matches: only the 12 and 19 Dec Premier League games had Stan Sport confirmed; the Boxing Day and 3 Jan games have no confirmed Australian broadcaster. The Champions League is off until 19 Jan. UFC 335 (13 Dec) has only its prelims on Paramount+; the main card is pay-per-view on Kayo.",
-    "Live sport: the Wanderers v Wellington time conflicts (club says 5pm, a Transport for NSW page says 7pm). No Matildas or Socceroos games in Sydney were found.",
-    "Local: school dates come from the Term 4 Week 9 Principal Updates and may change; the 10 Dec Stage 4 assembly is today and is left out. I found no local news from the last 7 days and no events for one of the schools.",
+    "Live sport: the Wanderers' own list said 5pm for Wellington but the A-Leagues preview says 7pm, which I used. No Matildas or Socceroos games in Sydney were found.",
+    "Local: school dates come from the Term 4 Week 9 Principal Updates and may change; today's PBL Carnival is left out. I found no local news from the last 7 days and no events for one of the schools.",
     "Groceries: Woolworths and Coles specials come from a half-price tracker's partial list, and their end dates are assumed from the 9–15 Dec catalogue week; Aldi items are Super Savers. No fresh fruit, eggs or yoghurt specials could be confirmed. Last night's Woolworths items were removed because that page held only predictions.",
     "Deals: no football-boot, running-shoe, matcha pop-up or Ticketek deals could be verified, and Rebel's Boxing Day sale isn't out yet. Aldi's Special Buys page lists categories only, with no items or prices.",
-    "Arts: Harry Styles was last confirmed in an earlier run, and most Opera House listings show no prices. I dropped Remi Wolf and A Perfect Circle because their details couldn't be re-confirmed.",
+    "Arts: most Opera House listings show no prices. I dropped Remi Wolf and A Perfect Circle because their details couldn't be re-confirmed.",
     "Son and daughter: no Roblox, EB Games, junior running or author events were confirmed. The South Eveleigh 'A World Away' details come from Ellaslist only."
   ]
 }
