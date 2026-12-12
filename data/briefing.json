@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:01:04+11:00",
+  "generated_at": "2026-12-12T16:57:25+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -85,25 +85,6 @@
       "featured": false,
       "fixtures": [
         {
-          "opponent": "Auckland FC",
-          "home": false,
-          "competition": "A-League Men",
-          "kickoff": "2026-12-12T17:00:00+13:00",
-          "time_confirmed": true,
-          "venue": "Go Media Stadium",
-          "broadcast": [
-            "Paramount+"
-          ],
-          "preview": "A Grand Final rematch in Auckland at 5pm NZ time (3pm Sydney), with Sydney 4th and Auckland 5th on the ladder.",
-          "talking_points": [
-            "Auckland beat Sydney 1-0 in the 23 May Grand Final; the two drew 1-1 in February and 2-2 in April.",
-            "Sydney rescued a 2-2 draw with Victory last Sunday from 2-0 down; Auckland won 3-2 at the Mariners last round.",
-            "Al Hassan Touré leads Sydney's scoring with four goals; Lachlan Bayliss has three for Auckland.",
-            "Sydney's club site says Nat Tobin and Dos Santos are among four players back in its 'Ins and Outs' update; no injury list was published, and sporting director Alex Baumjohann is leaving the club."
-          ],
-          "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-8/"
-        },
-        {
           "opponent": "Perth Glory",
           "home": true,
           "competition": "A-League Men",
@@ -113,8 +94,13 @@
           "broadcast": [
             "Paramount+"
           ],
-          "preview": "A Friday-night home game; the club confirms the 7:40pm kick-off at Allianz Stadium on Fri 18 Dec.",
-          "url": "https://sydneyfc.com/"
+          "preview": "A Friday-night home game at Allianz Stadium; Perth lost 1-0 away to Melbourne City in the latest round.",
+          "talking_points": [
+            "Perth Glory went down 1-0 at Melbourne City, per the A-Leagues site.",
+            "Sydney's result at Auckland (3pm Sydney time today) wasn't available when I checked.",
+            "Sydney's club site listed Nat Tobin and Dos Santos among players back in its latest 'Ins and Outs' update; no full injury list was published."
+          ],
+          "url": "https://transportnsw.info/events/2026/12/league-men-sydney-fc-v-perth-glory"
         },
         {
           "opponent": "Macarthur FC",
@@ -154,6 +140,19 @@
           ],
           "preview": "An away game on Sat 9 Jan per Goal.com's fixture list; the kick-off time isn't confirmed, so 12:00 local is a placeholder.",
           "url": "https://www.goal.com/en-au/team/sydney-fc/fixtures-results/38ui5tfi8anjuh533emny2tz1"
+        },
+        {
+          "opponent": "Newcastle Jets",
+          "home": true,
+          "competition": "A-League Men",
+          "kickoff": "2027-01-16T12:00:00+11:00",
+          "time_confirmed": false,
+          "venue": "Allianz Stadium",
+          "broadcast": [
+            "Paramount+"
+          ],
+          "preview": "A Saturday home game on 16 Jan per the club's fixture release; kick-off time isn't announced, so 12:00 is a placeholder.",
+          "url": "https://sydneyfc.com/news/sydney-fcs-mouth-watering-2026-27-mens-fixtures-revealed/"
         }
       ]
     }
@@ -636,7 +635,7 @@
       "title": "St Peters parkrun",
       "kind": "event",
       "category": "Running",
-      "start": "2026-12-12",
+      "start": "2026-12-19",
       "end": null,
       "when": "Every Saturday morning (check the start time on the parkrun site)",
       "venue": "Sydney Park",
@@ -663,22 +662,6 @@
       "cost": "From $49",
       "summary": "A one-hour Minecraft-themed scavenger hunt; no Minecraft knowledge needed. Sources give the end date as 24 or 25 Apr 2027.",
       "url": "https://www.timeout.com/sydney/things-to-do/minecraft-experience-villager-rescue"
-    },
-    {
-      "title": "The Card Vault: Pokémon Card Swap Party",
-      "kind": "event",
-      "category": "Gaming",
-      "start": "2026-12-12",
-      "end": null,
-      "when": "Sat 12 Dec; sessions 10am–1pm and 2pm–5pm",
-      "venue": "Blacktown (street address not given)",
-      "suburb": "Blacktown",
-      "transport": "train",
-      "nearest_station": "Blacktown",
-      "trip": "about 45 min from Redfern (estimate)",
-      "cost": "From $29.95",
-      "summary": "Card trading and 'rip and win' party for Pokémon fans of all ages; $29.95 early bird, $39.95 general, $59.95 VIP. The venue wasn't named in the release.",
-      "url": "https://newshub.medianet.com.au/2026/10/pokemon-fans-invited-to-trade-rip-and-win-at-new-interactive-collector-party-launching-in-sydneys-west-this-december/178242/"
     },
     {
       "title": "LEGO Christmas Workshop",
@@ -735,8 +718,8 @@
       "kind": "event",
       "category": "Arts and crafts",
       "start": "2026-12-12",
-      "end": null,
-      "when": "Sat 12 Dec (latch-hook with The Social Outfit, bookings essential); markets 11am–9:15pm to 24 Dec",
+      "end": "2026-12-24",
+      "when": "Markets 11am–9:15pm, Wed–Sat to 19 Dec then daily 20–24 Dec; free latch-hook workshop on Sat 12 Dec",
       "venue": "Martin Place",
       "suburb": "Sydney CBD",
       "transport": "train",
@@ -843,38 +826,6 @@
       "cost": "From $25.90",
       "summary": "Immersive dinosaur experience for dinosaur fans of all ages; opens Fri 11 Dec.",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/prehistoric-planet-discovering-dinosaurs"
-    },
-    {
-      "title": "EQ Markets",
-      "kind": "event",
-      "category": "Markets",
-      "start": "2026-12-12T08:00:00+11:00",
-      "end": "2026-12-12T14:00:00+11:00",
-      "when": "Sat 12 Dec, 8am–2pm",
-      "venue": "Entertainment Quarter",
-      "suburb": "Moore Park",
-      "transport": "light rail",
-      "nearest_station": "Moore Park",
-      "trip": "about 30 min from home via Central (estimate)",
-      "cost": "Free",
-      "summary": "Seasonal produce markets at the Entertainment Quarter.",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/"
-    },
-    {
-      "title": "Surry Hills Christmas Fair (Santa Paws Dog Parade 12–1pm)",
-      "kind": "event",
-      "category": "Festival",
-      "start": "2026-12-12T12:00:00+11:00",
-      "end": "2026-12-12T22:00:00+11:00",
-      "when": "Sat 12 Dec, noon–10pm",
-      "venue": "Crown Street",
-      "suburb": "Surry Hills",
-      "transport": "train",
-      "nearest_station": "Central",
-      "trip": "about 15 min from home (estimate), plus a walk",
-      "cost": "Free",
-      "summary": "Street fair with live entertainment, plus a Santa Paws dog parade (12–1pm).",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/"
     },
     {
       "title": "Gingerbread Lane at Darling Quarter",
@@ -990,22 +941,6 @@
     }
   ],
   "deals": [
-    {
-      "title": "Free large pepperoni pizza at Pizza Hut (first 100 per store)",
-      "kind": "event",
-      "category": "Freebies",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "when": "Sat 12 Dec only, while stock lasts; start time unconfirmed (one store said 11am)",
-      "venue": "Participating Pizza Hut stores",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "Free; large pizza $7",
-      "summary": "One free Pepperoni Lovers pan pizza per person for the first 100 in-store customers; large pizzas are also $7 that day.",
-      "url": "https://www.ozbargain.com.au/node/988194"
-    },
     {
       "title": "Free Hungry Jack's cheeseburger (NBL Round 12 promo)",
       "kind": "event",
@@ -1222,7 +1157,7 @@
       "start": "2027-06-24",
       "end": "2027-07-25",
       "location": "Brazil",
-      "status": "unchanged",
+      "status": "updated",
       "key_dates": [
         {
           "date": "2026-12-08",
@@ -1230,7 +1165,7 @@
         },
         {
           "date": "2026-12-12",
-          "label": "Final draw, 3:30am AEDT (Rio, Fri 11 Dec local)"
+          "label": "Final draw held (Rio, 11 Dec local): Matildas in Group C with Spain, Malawi and Argentina"
         },
         {
           "date": "2026-12",
@@ -1245,8 +1180,8 @@
           "label": "Final at the Maracanã"
         }
       ],
-      "notes": "The final draw is at 3:30am AEDT Sat 12 Dec and the Matildas' group wasn't known when I checked; Australia is in Pot 2. Football Australia lists the draw on 10 and Paramount+. Register at FIFA.com/tickets.",
-      "url": "https://inside.fifa.com/en/news/womens-world-cup-brazil-2027-ticket-sales-1-december"
+      "notes": "Matildas drawn with Spain, Malawi and Argentina, per ABC, ESPN and beIN reports. Register at FIFA.com/tickets for further sales phases.",
+      "url": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214"
     },
     {
       "title": "Macklemore: Sydney (Afterpay Arena)",
@@ -1510,7 +1445,9 @@
     }
   ],
   "notes": [
-    "This run was limited: manutd.com, BBC and the supermarket sites were blocked and many searches returned only older pages, so sections were only partly re-verified. Items marked 'not re-checked' weren't opened this run.",
+    "This run was limited: manutd.com, BBC, Grocerize and the supermarket sites were blocked and many searches returned only older pages, so sections were only partly re-verified. Items marked 'not re-checked' weren't opened this run.",
+    "Dropped as finished or ending today: Sydney FC v Auckland (3pm Sydney today; result not found), the Pizza Hut freebie, the Card Vault swap party, EQ Markets and the Surry Hills fair. Sydney FC's Newcastle game on 16 Jan was added from the club's fixture release, with no kick-off time yet.",
+    "Groceries: no new weekly specials were found. The list is carried over from the 9–15 Dec catalogue week, and new specials start Wed 16 Dec.",
     "Re-confirmed this run: Man Utd's Palace (7pm UK, Sun 13 Dec) and Arsenal (4:30pm UK, 20 Dec) kick-offs; Sydney FC's Perth Glory 7:40pm kick-off and Tobin/Dos Santos returning; Wanderers v Wellington at 7pm; Harry Styles starting at 6pm on both nights.",
     "Man Utd: injury news for Palace is from reports dated 9–10 Dec; Rashford, Mainoo and Martínez are only 'possible' returns. I dropped last run's claims about Palace's league position because I couldn't re-verify them.",
     "Sydney FC v Auckland: kick-off and ladder positions (Sydney 4th, Auckland 5th) are from the A-Leagues preview; no team news was published. Perth, Macarthur and Brisbane kick-off times are carried from earlier runs, and the 9 Jan Adelaide game comes from Goal.com only.",
