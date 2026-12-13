@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:57:25+11:00",
+  "generated_at": "2026-12-13T15:36:43+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -16,14 +16,14 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "A Sunday 7pm UK trip (6am Mon 14 Dec Sydney) five days after a 1-1 Champions League draw with Leipzig left United 20th in the league phase.",
+          "preview": "A Sunday 7pm UK trip (6am Mon 14 Dec Sydney) between two sides near the bottom, after a 1-1 Champions League draw with Leipzig.",
           "talking_points": [
-            "Pochettino has won one of his six matches in charge, though reports say performances have improved; fans also delayed the Coventry kick-off by 95 minutes by blocking the team bus.",
-            "Leny Yoro is out until mid-January, with Carlos Baleba and Benjamin Sesko also out long-term.",
-            "Marcus Rashford, Kobbie Mainoo and Lisandro Martínez are all reported as possible returns, but none is confirmed.",
-            "Andrey Santos impressed against Leipzig (13 defensive contributions), giving Pochettino a midfield selection question alongside Mason Mount."
+            "United sit 19th on 11 points, and Pochettino's first Premier League win, 3-1 at Coventry, was followed by the Leipzig draw.",
+            "Ugarte (cruciate), Sesko (shin), Baleba (thigh) and Yoro (hamstring) are out, with concern over Lisandro Martínez.",
+            "Palace are without Riad, Mitchell and Sarr, and drew 2-2 with Aston Villa having trouble holding leads.",
+            "Previews suggest Rashford may return to the squad and Mainoo is a doubt, but neither is confirmed."
           ],
-          "url": "https://britbrief.co.uk/sports/football/man-utd-injury-news-yoro-out-until-january-rashford-nears-return.html"
+          "url": "https://thehardtackle.com/round-up/2026/12/13/crystal-palace-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats"
         },
         {
           "opponent": "Arsenal",
@@ -812,6 +812,22 @@
   ],
   "family_fun": [
     {
+      "title": "Wundrful World of Christmas",
+      "kind": "event",
+      "category": "Festival",
+      "start": "2026-12-13",
+      "end": "2026-12-24",
+      "when": "To 24 Dec; session times on the Wundr site",
+      "venue": "Wundr Store, Market Street",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "St James",
+      "trip": "about 20 min from Redfern (estimate), plus a walk",
+      "cost": "Adults from $37.50; kids 3–16 from $27.50",
+      "summary": "Christmas-themed immersive experience in the CBD, per Ellaslist.",
+      "url": "https://www.ellaslist.com.au/sydney/events/things-to-do-in-sydney-this-weekend"
+    },
+    {
       "title": "Prehistoric Planet: Discovering Dinosaurs",
       "kind": "event",
       "category": "Family show",
@@ -941,6 +957,54 @@
     }
   ],
   "deals": [
+    {
+      "title": "Balatro $8.99 on mobile",
+      "kind": "event",
+      "category": "Gaming",
+      "start": "2026-12-13",
+      "end": "2026-12-27",
+      "when": "Until about 10:59am Sun 27 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$8.99",
+      "summary": "Card-game hit on Android and iOS at a discounted price, per OzBargain.",
+      "url": "https://www.ozbargain.com.au/node/988706"
+    },
+    {
+      "title": "4 Event Cinemas eVouchers for $45",
+      "kind": "event",
+      "category": "Ticket deals",
+      "start": "2026-12-13",
+      "end": "2026-12-14",
+      "when": "Offer ends Mon 14 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$45 for 4 (about $11.25 each)",
+      "summary": "Needs a free Cinebuzz membership; not valid 5pm Thu to Sat or public holidays. Vouchers last to 30 June 2027.",
+      "url": "https://www.ozbargain.com.au/node/988657"
+    },
+    {
+      "title": "PlayStation DualSense controller $79 delivered",
+      "kind": "event",
+      "category": "Gaming",
+      "start": "2026-12-13",
+      "end": null,
+      "when": "No expiry listed",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$79",
+      "summary": "Cosmic Red DualSense at Amazon AU, per OzBargain.",
+      "url": "https://www.ozbargain.com.au/node/988708"
+    },
     {
       "title": "Free Hungry Jack's cheeseburger (NBL Round 12 promo)",
       "kind": "event",
@@ -1445,7 +1509,10 @@
     }
   ],
   "notes": [
-    "This run was limited: manutd.com, BBC, Grocerize and the supermarket sites were blocked and many searches returned only older pages, so sections were only partly re-verified. Items marked 'not re-checked' weren't opened this run.",
+    "Refreshed Sun 13 Dec, 3:50pm: this was a partial refresh, not a full overnight run. Many searches returned only old pages, and the A-Leagues, Grocerize, Sky Sports and South Eveleigh pages were blocked or missing.",
+    "Added: Man Utd v Palace team news (The Hard Tackle; kick-off still 7pm UK per last run), new OzBargain deals (Balatro, Event Cinemas vouchers, DualSense) and the Wundr Christmas show. Sydney FC's Auckland result (12 Dec) couldn't be found. Groceries are still the 9–15 Dec list; new specials start Wed 16 Dec.",
+    "Several items end today (13 Dec): Alexandria Christmas Concert, A World Away, Dijon, Harry Styles and the Hungry Jack's voucher.",
+    "Previous run's notes follow. This run was limited:manutd.com, BBC, Grocerize and the supermarket sites were blocked and many searches returned only older pages, so sections were only partly re-verified. Items marked 'not re-checked' weren't opened this run.",
     "Dropped as finished or ending today: Sydney FC v Auckland (3pm Sydney today; result not found), the Pizza Hut freebie, the Card Vault swap party, EQ Markets and the Surry Hills fair. Sydney FC's Newcastle game on 16 Jan was added from the club's fixture release, with no kick-off time yet.",
     "Groceries: no new weekly specials were found. The list is carried over from the 9–15 Dec catalogue week, and new specials start Wed 16 Dec.",
     "Re-confirmed this run: Man Utd's Palace (7pm UK, Sun 13 Dec) and Arsenal (4:30pm UK, 20 Dec) kick-offs; Sydney FC's Perth Glory 7:40pm kick-off and Tobin/Dos Santos returning; Wanderers v Wellington at 7pm; Harry Styles starting at 6pm on both nights.",
