@@ -31,6 +31,7 @@ OUT = ROOT / "_site"
 SYDNEY = ZoneInfo("Australia/Sydney")
 
 EVENT_SECTIONS = [
+    ("holidays", "School holidays", "Summer holiday plans", "Holiday programs, camps, workshops and big days out for the kids. Book early: the good ones fill up."),
     ("local", "Around the neighbourhood", "Local news and events", "What's happening around Alexandria, Erskineville, Eveleigh, Redfern and Waterloo, plus school community events."),
     ("live_sport", "Get out to a game", "Live sport near you", "Football first, then tennis, rugby union and basketball."),
     ("arts", "On stage", "Music, theatre and shows", "Gigs, theatre, comedy, exhibitions and family shows around Sydney."),
@@ -43,6 +44,8 @@ SHORT_NAMES = {"man-utd": "Man Utd", "sydney-fc": "Sydney FC"}
 TEAM_THEME = {"man-utd": "united", "sydney-fc": "sky"}
 TRANSPORT = {"train": "Train", "metro": "Metro", "light rail": "Light rail"}
 HORIZON_STATUS = {"new": "New", "updated": "Updated"}
+# Sections that are left off the page (and the menu) when they have nothing in them.
+HIDE_WHEN_EMPTY = {"holidays"}
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 PARTIAL_RE = re.compile(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?")
 
@@ -222,6 +225,7 @@ def clean_event(raw, today: date, report: Report, where: str) -> dict | None:
         "transport": transport,
         "nearest_station": text(raw.get("nearest_station"), 60),
         "trip": text(raw.get("trip"), 80),
+        "book_by": parse_moment(raw.get("book_by"))[0] if parse_moment(raw.get("book_by")) else None,
         "cost": text(raw.get("cost"), 60),
         "summary": text(raw.get("summary")),
         "url": url,
@@ -588,6 +592,8 @@ def render_event(ev: dict, today: date) -> str:
         stamps.append('<span class="stamp">This weekend</span>')
     if ev["cost"].lower().startswith("free"):
         stamps.append('<span class="stamp stamp--free">Free</span>')
+    if ev["book_by"] and ev["book_by"] >= today:
+        stamps.append(f'<span class="stamp stamp--book">Book by {e(fmt_date(ev["book_by"], today))}</span>')
 
     place = ", ".join(filter(None, [ev["venue"], ev["suburb"]]))
     travel = ""
@@ -710,6 +716,8 @@ def render_page(briefing: dict, now: datetime) -> str:
     sections = [render_team(t, today) for t in briefing["teams"]]
     sections.append(render_big_matches(briefing["big_matches"], today))
     for key, kicker, title, lede in EVENT_SECTIONS:
+        if key in HIDE_WHEN_EMPTY and not briefing[key]:
+            continue
         sections.append(render_event_section(key, kicker, title, lede, briefing[key], today))
     sections.append(render_groceries(briefing["groceries"], today))
     sections.append(render_horizon(briefing["horizon"], today))
@@ -727,6 +735,7 @@ def render_page(briefing: dict, now: datetime) -> str:
         for anchor, label in [
             *[(t["id"], SHORT_NAMES.get(t["id"], t["name"])) for t in briefing["teams"]],
             ("big-matches", "On TV"),
+            *([("holidays", "Holidays")] if briefing["holidays"] else []),
             ("local", "Local"),
             ("live-sport", "Live sport"),
             ("arts", "Shows"),

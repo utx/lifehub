@@ -13,6 +13,26 @@ Claude reads it at the start of every run.
   Name the nearest station or stop, and roughly how long the trip is from home.
   Rank closer and easier trips higher when everything else is equal.
 
+## Summer school holidays (Fri 18 Dec 2026 – Tue 2 Feb 2027)
+
+NSW public schools finish on Thu 17 Dec and go back on Wed 3 Feb 2027. One of the kids'
+schools is private and its dates may differ slightly.
+
+From three weeks before the holidays until they end, find the best things for the
+kids to do over the break:
+
+- **Holiday programs and camps**: day camps and clinics for football, tennis,
+  basketball, cricket, swimming and running; coding, Minecraft, Roblox and robotics
+  camps; art, craft, ceramics, comics, jewellery and book workshops.
+- **Big holiday days out**: museum and gallery holiday programs, kids' shows, Sydney
+  Festival (7–25 Jan 2027), BBL cricket at the SCG, United Cup tennis, Australia Day,
+  the family fireworks on New Year's Eve, pools and water parks.
+- **Free and cheap things**: library and council holiday programs, free gallery and
+  museum activities, parks and pools.
+
+Both kids together is a bonus; separate things for the 9-year-old and the 12-year-old
+are fine too. Show when to book, because holiday programs fill up fast.
+
 ## Around the neighbourhood
 
 Local news and events around Alexandria, Erskineville, Eveleigh, Redfern and Waterloo:

@@ -24,7 +24,7 @@ sensible calls and note anything uncertain in `notes`.
      "free", and so on) before deciding what to include.
    - Good places to discover Sydney events: City of Sydney What's On, Sydney.com,
      NSW Government events, Time Out Sydney, Concrete Playground, Broadsheet,
-     Eventbrite, ellaslist, Kidtown, the State Library and City of Sydney libraries,
+     Eventbrite, ellaslist, the State Library and City of Sydney libraries,
      Carriageworks, the Powerhouse, the Australian Museum, Westfield centre events,
      and major stores' event pages (EB Games, JB Hi-Fi, Kinokuniya, Dymocks).
    - Good places to find deals: OzBargain (Sydney and online deals), Rebel Sport,
@@ -78,6 +78,48 @@ sensible calls and note anything uncertain in `notes`.
   shown in Australia on Stan Sport, beIN Sports or Paramount+. Say in one line why
   each one matters. For football matches, also add 2–3 short `talking_points`
   (same rules as the match previews above).
+- `holidays`: school holiday plans (see "Summer school holidays" in `interests.md`).
+  Only fill this from three weeks before the holidays start until they end; at any
+  other time leave it as an empty list (the page hides it). When it applies, aim for
+  10–16 items, mixing holiday programs and camps (with ages that suit a 9- and a
+  12-year-old), big holiday days out, and free things.
+  - Set `book_by` (YYYY-MM-DD) whenever a program needs booking, using the booking
+    deadline if given, or the day before it starts if not. Programs that are already
+    sold out should be left out.
+  - For multi-day camps, use `start` and `end` for the full run and put the daily
+    hours and ages in `when` (e.g. "Mon–Wed 9am–3pm, ages 8–12").
+  - Sources you can open directly:
+    - City of Sydney What's On (https://whatson.cityofsydney.nsw.gov.au/), searching
+      for "school holidays", plus its libraries (Green Square, Waterloo, Newtown,
+      Darling Square), the Pine Street Creative Arts Centre and the City's vacation
+      programs page (https://www.cityofsydney.nsw.gov.au/talks-courses-workshops/vacation-care-programs).
+    - Inner West Council's school holiday program (https://www.innerwest.nsw.gov.au/).
+    - Roundups: ellaslist (https://www.ellaslist.com.au/sydney/events/school-holiday-programs-in-sydney
+      and its "best school holiday activities" article), The Inner West Mums
+      (https://theinnerwestmums.com.au/), Sydney.com
+      (https://www.sydney.com/things-to-do/family-holidays/school-holidays), Time Out
+      Sydney kids (https://www.timeout.com/sydney/kids), Concrete Playground and
+      Eventbrite's Sydney school holiday programs.
+    - Museums and galleries: the Australian National Maritime Museum
+      (https://www.sea.museum/), Australian Museum, Powerhouse (coding and Minecraft
+      workshops), Art Gallery of NSW (Kids on Sundays), MCA, State Library, Museums of
+      History NSW (https://mhnsw.au/) and the Sydney Opera House kids' program.
+    - Parks and precincts: Royal Botanic Garden, Centennial Parklands, Darling Harbour,
+      Barangaroo, The Rocks, Sydney Olympic Park (https://www.sydneyolympicpark.nsw.gov.au/things-to-see-and-do)
+      and Carriageworks.
+    - Sport: Sport NSW school holiday programs
+      (https://www.sport.nsw.gov.au/sport-and-recreation-centres/school-holiday-programs),
+      Sydney FC and Football NSW holiday clinics, tennis and basketball camps, Sydney
+      Sixers games at the SCG (https://www.sydneysixers.com.au/) and the United Cup
+      (https://www.unitedcup.com/).
+    - Tech: Code Camp (https://codecamp.com.au/), library coding sessions and the
+      Powerhouse.
+    - Kids' theatre: Monkey Baa (https://www.monkeybaa.com.au/) and the Sydney Festival
+      family program (https://www.sydneyfestival.org.au/).
+  - Sitchu and the Sydney Olympic Park Authority's programs page block automated
+    access, so use them only through search results.
+  - Don't repeat an item that belongs in `son`, `daughter` or `family_fun`; during the
+    holidays, holiday programs and camps go here.
 - `local`: aim for 6–12 items of local news and events around the home suburb (see
   "Around the neighbourhood" in `interests.md`, and the private local context below if
   there is one).
@@ -224,6 +266,7 @@ Don't repeat an item across sections. Put it where it fits best.
       "url": "https://..."
     }
   ],
+  "holidays": [],
   "local": [
     {
       "title": "Sydney Park playground reopens",
@@ -287,6 +330,8 @@ Field rules:
   date range and describe the hours in `when` (e.g. "Weekends 10am–4pm").
 - `transport`: one of `"train"`, `"metro"`, `"light rail"`, or `null` for walking distance.
 - `kind`: optional. Use `"news"` for local news items (see `local`).
+- `book_by`: optional, `YYYY-MM-DD`. The date to book by, for anything that needs
+  booking ahead (see `holidays`).
 - `cost`: short text like `"Free"`, `"From $25"` or `"$10 kids"`. Use `null` if unknown.
 - Horizon `start`, `end` and key-date `date`: `YYYY`, `YYYY-MM` or `YYYY-MM-DD`,
   whichever is as precise as is actually known.

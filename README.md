@@ -6,6 +6,8 @@ It covers:
 
 - **Manchester United** (featured) and **Sydney FC** fixtures, in Sydney time.
 - **Big matches to watch** on Stan Sport, beIN Sports and Paramount+.
+- **School holidays** (only around the holidays): holiday programs, camps and big days
+  out, with book-by dates.
 - **Around the neighbourhood**: local news and events near home, plus school community
   events.
 - **Live sport near you**: football first, then tennis, rugby union and basketball.

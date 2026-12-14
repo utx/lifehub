@@ -407,6 +407,7 @@ a.stub:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
 
 /* Event cards -------------------------------------------------------------- */
 
+.events--holidays { --accent: #0e8f6e; }
 .events--local { --accent: #b45309; }
 .events--live-sport { --accent: var(--sport); }
 .events--arts { --accent: #6d3fc0; }
@@ -451,6 +452,7 @@ a.stub:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
 .stamp--free { color: var(--sport); transform: rotate(1.5deg); }
 .stamp--now { color: var(--accent); }
 .stamp--soon { color: var(--deals); transform: rotate(-1.5deg); }
+.stamp--book { color: #b45309; transform: rotate(1deg); }
 
 .travel { display: flex; align-items: flex-start; gap: 8px; font-size: 0.875rem; color: var(--muted); }
 .line-dot { flex: none; width: 12px; height: 12px; margin-top: 4px; border-radius: 50%; background: var(--line, var(--muted)); box-shadow: 0 0 0 2px var(--card), 0 0 0 3px var(--line, var(--muted)); }

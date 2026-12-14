@@ -208,6 +208,23 @@ class RenderTests(unittest.TestCase):
         self.assertIn('href="#local"', page)
         self.assertIn('href="#arts"', page)
 
+    def test_holidays_hidden_when_empty_and_book_by(self):
+        briefing, _ = build.normalize(sample(), NOW)
+        page = build.render_page(briefing, NOW)
+        self.assertNotIn('id="holidays"', page)
+        self.assertNotIn('href="#holidays"', page)
+
+        data = sample()
+        data["holidays"] = [
+            {"title": "Coding camp", "start": "2026-10-20", "end": "2026-10-22",
+             "book_by": "2026-10-18", "url": "https://example.com/camp"},
+        ]
+        briefing, _ = build.normalize(data, NOW)
+        page = build.render_page(briefing, NOW)
+        self.assertIn('id="holidays"', page)
+        self.assertIn('href="#holidays"', page)
+        self.assertIn("Book by Sun 18 Oct", page)
+
     def test_seed_briefing_builds(self):
         with tempfile.TemporaryDirectory() as tmp:
             seed = self.write_seed(tmp)
