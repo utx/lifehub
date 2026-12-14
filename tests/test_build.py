@@ -243,6 +243,9 @@ class RenderTests(unittest.TestCase):
         self.assertEqual([p["title"] for p in build.auto_picks(briefing, NOW.date().replace(day=17))], ["Craft <b>fair</b>"])
         self.assertEqual(page.count('class="day"'), 4)
 
+        briefing["weather"] = {"2026-10-16": "Showers, 22°, 60% chance of rain"}
+        self.assertIn("Showers, 22°", build.render_page(briefing, NOW))
+
     def test_seed_briefing_builds(self):
         with tempfile.TemporaryDirectory() as tmp:
             seed = self.write_seed(tmp)
@@ -289,6 +292,19 @@ class RenderTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WeatherTests(unittest.TestCase):
+    def test_summarise(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import weather
+
+        daily = {"time": ["2026-12-14", "2026-12-15"], "weather_code": [51, 0],
+                 "temperature_2m_max": [34.2, 27.6], "precipitation_probability_max": [67, 5]}
+        self.assertEqual(weather.summarise(daily), {
+            "2026-12-14": "Drizzle, 34°, 67% chance of rain",
+            "2026-12-15": "Clear, 28°",
+        })
 
 
 class FetchPrivateTests(unittest.TestCase):

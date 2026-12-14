@@ -79,9 +79,9 @@ sensible calls and note anything uncertain in `notes`.
   each one matters. For football matches, also add 2–3 short `talking_points`
   (same rules as the match previews above).
 - `days`: suggestions for today and the next three days (four entries, starting with
-  today's Sydney date). Each has `date` (YYYY-MM-DD), `weather` (a short forecast such
-  as "Sunny, 29°", from the Bureau of Meteorology or Weatherzone; leave it out if you
-  can't find one) and 2–4 `picks`.
+  today's Sydney date). Each has `date` (YYYY-MM-DD) and 2–4 `picks`. A forecast is
+  given at the end of these instructions when one is available; plan around it (the
+  page shows the forecast itself, so you don't need to write a `weather` field).
   - Write this last, once the rest of the briefing is done. Most picks should come
     from items elsewhere in the briefing (use the same `url`), but you can add
     something that fits a particular day.
@@ -120,7 +120,8 @@ sensible calls and note anything uncertain in `notes`.
       workshops), Art Gallery of NSW (Kids on Sundays), MCA, State Library, Museums of
       History NSW (https://mhnsw.au/) and the Sydney Opera House kids' program.
     - Parks and precincts: Royal Botanic Garden, Centennial Parklands, Darling Harbour,
-      Barangaroo, The Rocks, Sydney Olympic Park (https://www.sydneyolympicpark.nsw.gov.au/things-to-see-and-do)
+      Barangaroo, The Rocks, Taronga Zoo, Manly and Watsons Bay (by ferry), Sydney
+      Olympic Park (https://www.sydneyolympicpark.nsw.gov.au/things-to-see-and-do)
       and Carriageworks.
     - Sport: Sport NSW school holiday programs
       (https://www.sport.nsw.gov.au/sport-and-recreation-centres/school-holiday-programs),

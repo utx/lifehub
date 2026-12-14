@@ -761,6 +761,7 @@ def render_days(briefing: dict, today: date) -> str:
     for offset in range(PLAN_DAYS):
         day = today + timedelta(days=offset)
         planned = briefing["days"].get(day, {"weather": "", "picks": []})
+        weather = briefing.get("weather", {}).get(day.isoformat()) or planned["weather"]
         picks = planned["picks"] or auto_picks(briefing, day)
         if picks:
             items = "".join(
@@ -781,7 +782,7 @@ def render_days(briefing: dict, today: date) -> str:
         <article class="day" data-date="{day.isoformat()}">
           <p class="day-label">{e(f"{day:%A}")}</p>
           <p class="day-date">{e(fmt_date(day, today))}</p>
-          {f'<p class="day-weather">{e(planned["weather"])}</p>' if planned['weather'] else ''}
+          {f'<p class="day-weather">{e(weather)}</p>' if weather else ''}
           {body}
         </article>""")
     return f"""
@@ -941,6 +942,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.check:
         return 0
+
+    # Forecast from scripts/weather.py, if there is one.
+    weather_file = args.data.with_name("weather.json")
+    try:
+        briefing["weather"] = json.loads(weather_file.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        briefing["weather"] = {}
 
     if args.out.exists():
         shutil.rmtree(args.out)
