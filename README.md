@@ -4,6 +4,7 @@ A personal "what's coming up" page for Sydney, refreshed every night by Claude.
 
 It covers:
 
+- **Next few days**: the best picks for today and the next three days, at the top.
 - **Manchester United** (featured) and **Sydney FC** fixtures, in Sydney time.
 - **Big matches to watch** on Stan Sport, beIN Sports and Paramount+.
 - **School holidays** (only around the holidays): holiday programs, camps and big days
@@ -13,7 +14,7 @@ It covers:
 - **Live sport near you**: football first, then tennis, rugby union and basketball.
 - **Music, theatre and shows**: gigs, theatre, comedy, exhibitions and family shows.
 - Things to do **for your son**, **for your daughter**, and **for everyone**, all
-  reachable by train, metro or light rail.
+  reachable by train, metro, light rail or ferry.
 - **Deals, sales and pop-ups**: sports gear, fun food, gaming, books and ticket deals,
   plus pop-up food stores, freebies and competitions.
 - **Healthy specials this week** at Woolworths, Coles and Aldi.

@@ -30,6 +30,18 @@
   tick();
   setInterval(tick, 30 * 1000);
 
+  // Label the planner's days relative to the viewer's today, so it stays right even
+  // if the page is a day or two old.
+  const sydneyToday = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney" }).format(new Date());
+  const dayMs = (iso) => Date.parse(`${iso}T00:00:00Z`);
+  document.querySelectorAll(".day[data-date]").forEach((el) => {
+    const diff = Math.round((dayMs(el.dataset.date) - dayMs(sydneyToday)) / DAY);
+    const label = el.querySelector(".day-label");
+    if (diff < 0) el.classList.add("is-past");
+    if (diff === 0) { el.classList.add("is-today"); label.textContent = "Today"; }
+    if (diff === 1) label.textContent = "Tomorrow";
+  });
+
   const generated = Date.parse(document.body.dataset.generated || "");
   if (!Number.isNaN(generated) && Date.now() - generated > 30 * HOUR) {
     document.getElementById("stale").hidden = false;

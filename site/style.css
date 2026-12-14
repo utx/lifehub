@@ -24,6 +24,7 @@
   --train: #f6891f;
   --metro: #168388;
   --light-rail: #e4022d;
+  --ferry: #00774b;
 
   --stan: #2b7de9;
   --bein: #8a4bd1;
@@ -459,6 +460,7 @@ a.stub:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
 .travel--train { --line: var(--train); }
 .travel--metro { --line: var(--metro); }
 .travel--light-rail { --line: var(--light-rail); }
+.travel--ferry { --line: var(--ferry); }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .tag {
@@ -471,6 +473,33 @@ a.stub:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
   letter-spacing: 0.06em;
 }
 .tag--cost { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--rule); }
+
+/* Next few days planner ---------------------------------------------------- */
+
+.planner { --accent: var(--united); }
+.days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.day {
+  padding: 14px 16px 16px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-top: 5px solid var(--ink);
+  border-radius: 4px;
+}
+.day.is-today { border-top-color: var(--united); }
+.day.is-past { display: none; }
+.day-label { font: 400 1.75rem/1 var(--display); text-transform: uppercase; }
+.day-date { font: 600 0.875rem/1.3 var(--condensed); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.day-weather { margin-top: 6px; font-size: 0.875rem; }
+.picks { margin: 10px 0 0; padding: 0; list-style: none; }
+.picks li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-top: 1px dashed var(--rule); }
+.pick-time { font: 700 0.8125rem/1.2 var(--condensed); text-transform: uppercase; letter-spacing: 0.06em; color: var(--united); }
+.pick-title { font: 600 1.0625rem/1.2 var(--condensed); text-transform: uppercase; text-decoration: none; }
+.pick-title:hover { text-decoration: underline; }
+.pick-where { font-size: 0.875rem; }
+.pick-why { font-size: 0.875rem; color: var(--muted); }
+.picks .tag { align-self: flex-start; margin-top: 4px; }
+@media (max-width: 900px) { .days { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .days { grid-template-columns: 1fr; } }
 
 /* Grocery shelf tags ------------------------------------------------------- */
 

@@ -225,6 +225,24 @@ class RenderTests(unittest.TestCase):
         self.assertIn('href="#holidays"', page)
         self.assertIn("Book by Sun 18 Oct", page)
 
+    def test_days_planner_uses_picks_then_falls_back(self):
+        data = sample()
+        data["days"] = [
+            {"date": "2026-10-15", "weather": "Sunny, 27°",
+             "picks": [{"title": "Beach by ferry", "who": "Everyone", "url": "https://example.com/beach"},
+                       {"title": "No link"}]},
+            {"date": "2026-10-01", "picks": [{"title": "Old", "url": "https://example.com/old"}]},
+        ]
+        briefing, report = build.normalize(data, NOW)
+        self.assertEqual([p["title"] for p in briefing["days"][NOW.date()]["picks"]], ["Beach by ferry"])
+        self.assertIn("days[0].picks[1]: needs 'title' and 'url'", report.warnings)
+        page = build.render_page(briefing, NOW)
+        self.assertIn('id="days"', page)
+        self.assertIn("Sunny, 27°", page)
+        # Sat 17 Oct has no picks, so the day falls back to what's on: Craft fair.
+        self.assertEqual([p["title"] for p in build.auto_picks(briefing, NOW.date().replace(day=17))], ["Craft <b>fair</b>"])
+        self.assertEqual(page.count('class="day"'), 4)
+
     def test_seed_briefing_builds(self):
         with tempfile.TemporaryDirectory() as tmp:
             seed = self.write_seed(tmp)

@@ -9,9 +9,17 @@ Claude reads it at the start of every run.
 - Home base: Alexandria.
   - Nearest Metro: Waterloo.
   - Nearest train stations: Erskineville and Redfern.
-- Anything I'd go to in person must be reachable by Sydney Trains, Metro or Light Rail.
+- Anything I'd go to in person must be reachable by Sydney Trains, Metro, Light Rail or
+  ferry (ferries are fine, e.g. Taronga Zoo, Manly, Watsons Bay).
   Name the nearest station or stop, and roughly how long the trip is from home.
   Rank closer and easier trips higher when everything else is equal.
+
+## Next few days (top of the page)
+
+Suggestions for today and the next three days: the best two to four things each day,
+drawn from everything else on the page. Think about who it suits (both kids, one of
+them, the whole family or just me), school days versus weekends and holidays, the
+weather, and big matches to watch.
 
 ## Summer school holidays (Fri 18 Dec 2026 – Tue 2 Feb 2027)
 
@@ -98,7 +106,8 @@ Good sales and pop-ups we'd actually care about:
 - **Freebies and competitions**: free giveaways, sampling days, launch-day freebies,
   competitions worth entering.
 
-Online sales are fine. In-person pop-ups must be reachable by train, metro or light rail.
+Online sales are fine. In-person pop-ups must be reachable by train, metro, light rail or
+ferry.
 Only include genuinely good deals (a real discount or something limited-time),
 not everyday "sale" banners.
 

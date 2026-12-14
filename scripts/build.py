@@ -42,7 +42,8 @@ EVENT_SECTIONS = [
 ]
 SHORT_NAMES = {"man-utd": "Man Utd", "sydney-fc": "Sydney FC"}
 TEAM_THEME = {"man-utd": "united", "sydney-fc": "sky"}
-TRANSPORT = {"train": "Train", "metro": "Metro", "light rail": "Light rail"}
+TRANSPORT = {"train": "Train", "metro": "Metro", "light rail": "Light rail", "ferry": "Ferry"}
+PLAN_DAYS = 4  # today and the next three days
 HORIZON_STATUS = {"new": "New", "updated": "Updated"}
 # Sections that are left off the page (and the menu) when they have nothing in them.
 HIDE_WHEN_EMPTY = {"holidays"}
@@ -294,6 +295,35 @@ def clean_grocery(raw, today: date, report: Report, where: str) -> dict | None:
     }
 
 
+def clean_days(raw, today: date, report: Report) -> dict[date, dict]:
+    """Claude's picks for today and the next few days, keyed by date."""
+    days: dict[date, dict] = {}
+    for i, day in enumerate(as_list(raw, "days", report)):
+        where = f"days[{i}]"
+        parsed = parse_moment(day.get("date")) if isinstance(day, dict) else None
+        if parsed is None:
+            report.warn(f"{where}: needs a 'date' of YYYY-MM-DD")
+            continue
+        picks = []
+        for j, pick in enumerate(as_list(day.get("picks"), f"{where}.picks", report)):
+            title = text(pick.get("title"), 120) if isinstance(pick, dict) else ""
+            url = safe_url(pick.get("url")) if isinstance(pick, dict) else ""
+            if not title or not url:
+                report.warn(f"{where}.picks[{j}]: needs 'title' and 'url'")
+                continue
+            picks.append({
+                "title": title,
+                "time": text(pick.get("time"), 40),
+                "where": text(pick.get("where"), 100),
+                "why": text(pick.get("why"), 200),
+                "who": text(pick.get("who"), 30),
+                "url": url,
+            })
+        if parsed[0] >= today:
+            days[parsed[0]] = {"weather": text(day.get("weather"), 80), "picks": picks[:4]}
+    return days
+
+
 def clean_items(raw, key: str, cleaner, context, report: Report) -> list[dict]:
     items = []
     for i, item in enumerate(as_list(raw.get(key), key, report)):
@@ -348,6 +378,7 @@ def normalize(raw, now: datetime) -> tuple[dict | None, Report]:
             key=lambda h: h["start"][0],
         ),
         "notes": text_list(raw.get("notes"), 400),
+        "days": clean_days(raw.get("days"), today, report),
     }
     for key, *_ in EVENT_SECTIONS:
         events = clean_items(raw, key, clean_event, today, report)
@@ -700,6 +731,67 @@ def render_horizon(items: list[dict], today: date) -> str:
     return f'<section class="horizon" id="horizon">{head}{years}</section>'
 
 
+def auto_picks(briefing: dict, day: date) -> list[dict]:
+    """Fallback picks for a day Claude gave none for: events and matches on that day."""
+    picks = []
+    for key, *_ in EVENT_SECTIONS:
+        for ev in briefing[key]:
+            end_day = ev["end"][0] if ev["end"] else ev["start"][0]
+            if ev["news"] or not ev["start"][0] <= day <= end_day:
+                continue
+            starts_today = ev["start"][0] == day
+            time = fmt_time(ev["start"][1]) if starts_today and ev["start"][1] else ""
+            where = ", ".join(filter(None, [ev["venue"], ev["suburb"]]))
+            picks.append((not starts_today, {"title": ev["title"], "time": time, "where": where,
+                                             "why": "", "who": "", "url": ev["url"]}))
+    for team in briefing["teams"]:
+        for f in team["fixtures"]:
+            if f["time_confirmed"] and f["kickoff"].astimezone(SYDNEY).date() == day:
+                left, right = match_title(team, f)
+                picks.append((False, {"title": f"Watch {left} v {right}",
+                                      "time": fmt_time(f["kickoff"].astimezone(SYDNEY)),
+                                      "where": " · ".join(f["broadcast"]) or f["venue"],
+                                      "why": "", "who": "", "url": f["url"]}))
+    picks.sort(key=lambda p: p[0])
+    return [p for _, p in picks[:3]]
+
+
+def render_days(briefing: dict, today: date) -> str:
+    columns = []
+    for offset in range(PLAN_DAYS):
+        day = today + timedelta(days=offset)
+        planned = briefing["days"].get(day, {"weather": "", "picks": []})
+        picks = planned["picks"] or auto_picks(briefing, day)
+        if picks:
+            items = "".join(
+                f"""
+            <li>
+              {f'<span class="pick-time">{e(p["time"])}</span>' if p['time'] else ''}
+              <a class="pick-title" href="{e(p['url'])}" target="_blank" rel="noopener">{e(p['title'])}</a>
+              {f'<span class="pick-where">{e(p["where"])}</span>' if p['where'] else ''}
+              {f'<span class="pick-why">{e(p["why"])}</span>' if p['why'] else ''}
+              {f'<span class="tag">{e(p["who"])}</span>' if p['who'] else ''}
+            </li>"""
+                for p in picks
+            )
+            body = f'<ol class="picks">{items}</ol>'
+        else:
+            body = '<p class="empty">A quiet one. See the sections below for ideas.</p>'
+        columns.append(f"""
+        <article class="day" data-date="{day.isoformat()}">
+          <p class="day-label">{e(f"{day:%A}")}</p>
+          <p class="day-date">{e(fmt_date(day, today))}</p>
+          {f'<p class="day-weather">{e(planned["weather"])}</p>' if planned['weather'] else ''}
+          {body}
+        </article>""")
+    return f"""
+    <section class="planner" id="days">
+      <header class="section-head"><p class="kicker">Plan the week</p><h2>Next few days</h2>
+      <p class="lede">The best things to do today and over the next three days.</p></header>
+      <div class="days">{"".join(columns)}</div>
+    </section>"""
+
+
 def render_page(briefing: dict, now: datetime) -> str:
     today = now.astimezone(SYDNEY).date()
     generated_at = briefing["generated_at"]
@@ -713,7 +805,8 @@ def render_page(briefing: dict, now: datetime) -> str:
         updated = "Waiting for the first nightly run"
         generated_attr = ""
 
-    sections = [render_team(t, today) for t in briefing["teams"]]
+    sections = [render_days(briefing, today)]
+    sections += [render_team(t, today) for t in briefing["teams"]]
     sections.append(render_big_matches(briefing["big_matches"], today))
     for key, kicker, title, lede in EVENT_SECTIONS:
         if key in HIDE_WHEN_EMPTY and not briefing[key]:
@@ -733,6 +826,7 @@ def render_page(briefing: dict, now: datetime) -> str:
     nav = "".join(
         f'<a href="#{e(anchor)}">{e(label)}</a>'
         for anchor, label in [
+            ("days", "Next few days"),
             *[(t["id"], SHORT_NAMES.get(t["id"], t["name"])) for t in briefing["teams"]],
             ("big-matches", "On TV"),
             *([("holidays", "Holidays")] if briefing["holidays"] else []),

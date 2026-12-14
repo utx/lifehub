@@ -55,7 +55,7 @@ sensible calls and note anything uncertain in `notes`.
 - **Broadcasters:** for Australia, check which of Stan Sport, beIN Sports or
   Paramount+ is showing each match. If you can't confirm, leave `broadcast` empty.
   Don't guess.
-- Things to do in person must be reachable by train, metro or light rail. Give the
+- Things to do in person must be reachable by train, metro, light rail or ferry. Give the
   nearest station or stop and a realistic trip time from home (see `interests.md`).
 
 ## Sections
@@ -78,6 +78,21 @@ sensible calls and note anything uncertain in `notes`.
   shown in Australia on Stan Sport, beIN Sports or Paramount+. Say in one line why
   each one matters. For football matches, also add 2–3 short `talking_points`
   (same rules as the match previews above).
+- `days`: suggestions for today and the next three days (four entries, starting with
+  today's Sydney date). Each has `date` (YYYY-MM-DD), `weather` (a short forecast such
+  as "Sunny, 29°", from the Bureau of Meteorology or Weatherzone; leave it out if you
+  can't find one) and 2–4 `picks`.
+  - Write this last, once the rest of the briefing is done. Most picks should come
+    from items elsewhere in the briefing (use the same `url`), but you can add
+    something that fits a particular day.
+  - Each pick has `title`, `time` (e.g. "10am–2pm", "Evening", "3:30am kick-off"),
+    `where` (place and nearest station or stop), `why` (one short sentence on why
+    it's a good pick for that day), `who` ("Everyone", "Both kids", "Son",
+    "Daughter" or "You") and `url`.
+  - Fit the day: on school days, think after school and evenings; on weekends and in
+    the holidays, full days out. Hot days suit pools, beaches by ferry and
+    air-conditioned museums; wet days suit indoor things. Include a big Man Utd or
+    Sydney FC match on the day it's played.
 - `holidays`: school holiday plans (see "Summer school holidays" in `interests.md`).
   Only fill this from three weeks before the holidays start until they end; at any
   other time leave it as an empty list (the page hides it). When it applies, aim for
@@ -266,6 +281,22 @@ Don't repeat an item across sections. Put it where it fits best.
       "url": "https://..."
     }
   ],
+  "days": [
+    {
+      "date": "2026-10-10",
+      "weather": "Sunny, 27°",
+      "picks": [
+        {
+          "title": "<a pick for the day>",
+          "time": "10am–3pm",
+          "where": "<place>, near <station>",
+          "why": "<one short sentence>",
+          "who": "Everyone",
+          "url": "https://..."
+        }
+      ]
+    }
+  ],
   "holidays": [],
   "local": [
     {
@@ -328,7 +359,8 @@ Field rules:
   either a date `YYYY-MM-DD` or an ISO 8601 datetime with offset. `end` is optional
   (use `null`). For something that runs over several days with set hours, give the
   date range and describe the hours in `when` (e.g. "Weekends 10am–4pm").
-- `transport`: one of `"train"`, `"metro"`, `"light rail"`, or `null` for walking distance.
+- `transport`: one of `"train"`, `"metro"`, `"light rail"`, `"ferry"`, or `null` for
+  walking distance.
 - `kind`: optional. Use `"news"` for local news items (see `local`).
 - `book_by`: optional, `YYYY-MM-DD`. The date to book by, for anything that needs
   booking ahead (see `holidays`).
