@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:34:16+11:00",
+  "generated_at": "2026-12-14T13:36:53+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -190,6 +190,92 @@
       "broadcast": [],
       "why": "Pochettino returns to Stamford Bridge; the tie falls on the weekend of 9 Jan, and the exact day and time aren't announced, so 12:00 UK is a placeholder. Australian broadcaster not confirmed.",
       "url": "https://www.si.com/soccer/2026-27-fa-cup-third-round-draw-chelsea-man-utd-blockbuster-tie"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-14",
+      "picks": [
+        {
+          "title": "Prehistoric Planet: Discovering Dinosaurs",
+          "time": "10am–1pm",
+          "where": "Carriageworks, Eveleigh, near Redfern station",
+          "why": "A short trip from home and a good outing for dinosaur fans.",
+          "who": "Both kids",
+          "url": "https://whatson.cityofsydney.nsw.gov.au/events/prehistoric-planet-discovering-dinosaurs"
+        },
+        {
+          "title": "Takashi Murakami at the Art Gallery of NSW",
+          "time": "Gallery hours",
+          "where": "The Domain, near St James station",
+          "why": "Bright, bold art that suits an arts-and-crafts fan.",
+          "who": "Daughter",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "picks": [
+        {
+          "title": "The Very Cranky Bear",
+          "time": "See Opera House site",
+          "where": "Playhouse, Sydney Opera House, near Circular Quay station",
+          "why": "Opens today: a family show to start the holiday run-up.",
+          "who": "Everyone",
+          "url": "https://www.sydneyoperahouse.com/whats-on"
+        },
+        {
+          "title": "Dinosaurs of Patagonia",
+          "time": "10am–4pm",
+          "where": "Australian Museum, near Museum station",
+          "why": "Indoor option with hands-on activities, handy if it turns hot or wet.",
+          "who": "Both kids",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "picks": [
+        {
+          "title": "Martin Place Christmas Markets",
+          "time": "11am–9:15pm",
+          "where": "Martin Place, near Martin Place station",
+          "why": "Opens today; free to wander for festive stalls and music.",
+          "who": "Everyone",
+          "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets"
+        },
+        {
+          "title": "Mov'in Bed Outdoor Cinema",
+          "time": "Evening",
+          "where": "Pyrmont Bay Park, near Pyrmont Bay light rail",
+          "why": "A relaxed evening film by the water.",
+          "who": "Everyone",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "picks": [
+        {
+          "title": "Christmas Carol Goes Wrong",
+          "time": "See Opera House site",
+          "where": "Concert Hall, Sydney Opera House, near Circular Quay station",
+          "why": "Festive slapstick comedy opens tonight.",
+          "who": "You",
+          "url": "https://www.sydneyoperahouse.com/whats-on"
+        },
+        {
+          "title": "Martin Place Christmas Markets",
+          "time": "11am–9:15pm",
+          "where": "Martin Place, near Martin Place station",
+          "why": "A free end-of-term treat.",
+          "who": "Everyone",
+          "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets"
+        }
+      ]
     }
   ],
   "holidays": [
@@ -1072,22 +1158,6 @@
       "url": "https://www.ozbargain.com.au/node/987860"
     },
     {
-      "title": "4 Event Cinemas eVouchers for $45",
-      "kind": "event",
-      "category": "Ticket deals",
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "when": "Ends today, Mon 14 Dec",
-      "venue": "Online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "$45 for 4 (about $11.25 each)",
-      "summary": "Needs a free Cinebuzz membership; not available in VIC, TAS or ACT.",
-      "url": "https://www.ozbargain.com.au/node/988657"
-    },
-    {
       "title": "Win a one-year Hoyts pass",
       "kind": "event",
       "category": "Freebies",
@@ -1481,7 +1551,9 @@
     }
   ],
   "notes": [
-    "Refreshed Mon 14 Dec, about 1:45pm Sydney time. Many search results were old, and the supermarket, manutd.com, BBC and Songkick pages were blocked or empty, so some sections are thinner than a full run. Horizon entries marked 'not re-checked' were carried over from earlier runs.",
+    "Refreshed Mon 14 Dec afternoon. Search was weak this run: supermarket specials sites, manutd.com and the City of Sydney holiday guide were blocked or returned nothing, so most sections are carried over from the earlier run and only re-checked where noted (Time Out's weekend list, OzBargain, the Sydney FC site and the school updates).",
+    "Man Utd: I could not find a current preview or team news this run, so the Arsenal talking points (including the Crystal Palace result and injuries) are from the earlier run and weren't re-verified.",
+    "Days: weather forecasts weren't found, so they're left out. The Event Cinemas voucher deal ended today and was removed.",
     "Man Utd lost 2-1 at Crystal Palace on 13 Dec (Gulf News and other reports), so that fixture was removed. Kick-offs for Arsenal, Forest, Sunderland and Brighton come from the earlier run's Premier League and SI pages and weren't re-opened. The FA Cup tie at Chelsea is on the weekend of 9 Jan with no day or time yet, so it's in big_matches with a placeholder; Aston Villa away is reportedly Sat 16 Jan, 5:30pm UK (an unofficial report). The injury list for Arsenal is from 9-10 Dec reports.",
     "Sydney FC beat Auckland 1-0 away (own goal), per the A-Leagues site. Kick-off times for Macarthur, Brisbane, Adelaide and Newcastle aren't published, so placeholders are used; Adelaide (9 Jan) comes from Goal.com only, since the club's release doesn't list it. The club release also lists Melbourne Victory away on Tue 26 Jan and the Wanderers away on Sat 30 Jan.",
     "Premier League broadcasts are listed as Stan Sport because Nine's and Variety's announcements say Stan Sport shows every match; the FA Cup tie has no confirmed Australian broadcaster.",
