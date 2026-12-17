@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:16:54+11:00",
+  "generated_at": "2026-12-18T05:03:06+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -19,7 +19,7 @@
           "preview": "Sunday 4:30pm UK (3:30am Mon 21 Dec Sydney): 19th-placed United visit the league leaders needing a result badly.",
           "talking_points": [
             "United are 19th on 11 points from 15 games (goal difference -13) after a 2-1 loss at Crystal Palace on 13 Dec; Arsenal lead on 34 points.",
-            "Matheus Cunha and Matthijs de Ligt missed Palace with what Pochettino called 'small issues' to be checked day by day; Premier League fantasy data gives each a 75% chance of playing, which is not confirmed.",
+            "Matheus Cunha and Matthijs de Ligt missed Palace with what Pochettino called 'small issues'; he hopes both are available, but neither is confirmed.",
             "Marcus Rashford returned to the squad at Palace, and one report says Ayden Heaven started alongside Harry Maguire in defence."
           ],
           "url": "https://premierleaguenewsnow.com/2026/12/14/matheus-cunha-matthijs-de-ligt-injury-arsenal/"
@@ -236,34 +236,13 @@
   ],
   "days": [
     {
-      "date": "2026-12-17",
-      "picks": [
-        {
-          "title": "Martin Place Christmas Markets",
-          "time": "After school to evening",
-          "where": "Martin Place, near Martin Place station",
-          "why": "Free festive stalls to mark the last day of school, with the drizzle likely to be light.",
-          "who": "Everyone",
-          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-        },
-        {
-          "title": "Christmas Carol Goes Wrong",
-          "time": "Evening (check session times)",
-          "where": "Concert Hall, Sydney Opera House, near Circular Quay station",
-          "why": "Festive slapstick comedy opens today, indoors on a wet evening.",
-          "who": "You",
-          "url": "https://www.sydneyoperahouse.com/whats-on"
-        }
-      ]
-    },
-    {
       "date": "2026-12-18",
       "picks": [
         {
           "title": "Minecraft Experience: Villager Rescue",
           "time": "About 1 hour a session",
           "where": "Big Top, Luna Park, near Milsons Point station",
-          "why": "Opens today, is under cover on a drizzly first day of the holidays, and tickets are from $49.",
+          "why": "Opens today and is under cover on a drizzly first day of the holidays.",
           "who": "Son",
           "url": "https://www.timeout.com/sydney/things-to-do/minecraft-experience-villager-rescue"
         },
@@ -271,7 +250,7 @@
           "title": "The World's Biggest Dinosaur: Dinosaurs of Patagonia",
           "time": "10am-4pm",
           "where": "Australian Museum, near Museum station",
-          "why": "Indoor, hands-on dinosaurs for a 92% chance of rain.",
+          "why": "Indoor, hands-on dinosaurs for a day with an 82% chance of rain.",
           "who": "Both kids",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         },
@@ -292,7 +271,7 @@
           "title": "Prehistoric Planet: Discovering Dinosaurs",
           "time": "Daily (check session times)",
           "where": "Carriageworks, near Redfern station",
-          "why": "An indoor dinosaur show about 15 minutes from home for a wet Saturday.",
+          "why": "An indoor dinosaur show close to home for a drizzly Saturday.",
           "who": "Both kids",
           "url": "https://sydneyexpert.com/school-holidays-in-sydney"
         },
@@ -300,15 +279,15 @@
           "title": "Carriageworks Farmers Market",
           "time": "8am-1pm",
           "where": "Carriageworks, near Redfern station",
-          "why": "The last regular Saturday market of 2026, next to the dinosaur show.",
+          "why": "Regular Saturday market right next to the dinosaur show.",
           "who": "Everyone",
           "url": "https://www.carriageworks.com.au/whats-on/"
         },
         {
           "title": "Matcha and Ceramic Painting Workshop by Noa Matcha",
-          "time": "About 2 hours (book for a time)",
-          "where": "Juanita Nielsen Community Centre, Woolloomooloo, near Kings Cross station",
-          "why": "The workshop starts today and mixes matcha with painting, indoors.",
+          "time": "About 2 hours (check times)",
+          "where": "Juanita Nielsen Community Centre, near Kings Cross station",
+          "why": "Indoor matcha-and-painting session that starts today.",
           "who": "Daughter",
           "url": "https://www.sydney.com/node/220597"
         },
@@ -316,7 +295,7 @@
           "title": "Darling Harbour Christmas Festival",
           "time": "4-9pm",
           "where": "Tumbalong Park, near Convention Centre light rail",
-          "why": "Free kids' shows and crafts, with Santa at 8:15pm and fireworks after if the weather allows.",
+          "why": "Free kids' shows and crafts, with Santa at 8:15pm; the rain chance drops to 39%.",
           "who": "Everyone",
           "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-festival"
         }
@@ -329,17 +308,9 @@
           "title": "Summer at the Sea",
           "time": "Daytime",
           "where": "Australian National Maritime Museum, near Pyrmont Bay light rail",
-          "why": "Free and ticketed reef activities, mostly indoors, on a cloudy day with a 35% chance of rain.",
+          "why": "Mostly indoor reef activities on a drizzly Sunday; a sensory-friendly morning runs 8:30-11:30am.",
           "who": "Everyone",
-          "url": "https://www.ellaslist.com.au/sydney/events/school-holiday-programs-in-sydney"
-        },
-        {
-          "title": "Mov'in Bed Outdoor Cinema",
-          "time": "Evening (check film times)",
-          "where": "Pyrmont Bay Park, near Pyrmont Bay light rail",
-          "why": "Garden passes from $13, and it is next door to the museum.",
-          "who": "Everyone",
-          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+          "url": "https://sydneyexpert.com/school-holidays-in-sydney"
         },
         {
           "title": "Takashi Murakami: When the Mountain is High, the Moon Rises Higher",
@@ -348,6 +319,51 @@
           "why": "A colourful indoor show with 150+ works.",
           "who": "Daughter",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        },
+        {
+          "title": "Mov'in Bed Outdoor Cinema",
+          "time": "Evening (check film times)",
+          "where": "Pyrmont Bay Park, near Pyrmont Bay light rail",
+          "why": "Garden passes from $13, next door to the museum; weather permitting.",
+          "who": "Everyone",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "picks": [
+        {
+          "title": "Manchester United v Arsenal",
+          "time": "3:30am kick-off",
+          "where": "Emirates Stadium, live on Stan Sport",
+          "why": "United's big away game at the league leaders falls in the early hours of Monday.",
+          "who": "You",
+          "url": "https://premierleaguenewsnow.com/2026/12/14/matheus-cunha-matthijs-de-ligt-injury-arsenal/"
+        },
+        {
+          "title": "Martin Place Christmas Markets",
+          "time": "11am-9:15pm",
+          "where": "Martin Place, near Martin Place station",
+          "why": "Daily to 24 Dec, free entry, on a partly cloudy 26-degree day.",
+          "who": "Everyone",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        },
+        {
+          "title": "Taronga Zoo dinosaur summer",
+          "time": "Daytime",
+          "where": "Taronga Zoo, Taronga Zoo Wharf (ferry from Circular Quay)",
+          "why": "Dinosaur trail included with zoo entry; a ferry ride suits a fine day.",
+          "who": "Both kids",
+          "url": "https://sydneyexpert.com/school-holidays-in-sydney"
+        },
+        {
+          "title": "Christmas Carol Goes Wrong",
+          "time": "Evening (check session times)",
+          "where": "Concert Hall, Sydney Opera House, near Circular Quay station",
+          "why": "Festive slapstick comedy for a night out.",
+          "who": "You",
+          "url": "https://www.sydneyoperahouse.com/whats-on"
         }
       ]
     }
@@ -359,15 +375,15 @@
       "category": "Museum program",
       "start": "2026-12-18",
       "end": "2027-01-31",
-      "when": "Daily from 18 Dec; reef crafts, science and water play; ages 2+",
+      "when": "Daily from 18 Dec; Sea Forest 10am-3pm, Kids on Deck (ages 4-14) 10:30am-4pm",
       "venue": "Australian National Maritime Museum, 2 Murray Street",
       "suburb": "Darling Harbour",
       "transport": "light rail",
       "nearest_station": "Pyrmont Bay",
       "trip": "about 30 min from home (estimate)",
-      "cost": "Free and ticketed activities",
-      "summary": "Holiday program with free and ticketed activities on coral and reef habitats.",
-      "url": "https://www.ellaslist.com.au/sydney/events/school-holiday-programs-in-sydney"
+      "cost": "Included with museum entry",
+      "summary": "Reef-themed holiday activities; the Seahorse Hotel needs no booking.",
+      "url": "https://sydneyexpert.com/school-holidays-in-sydney"
     },
     {
       "title": "Underwater Drone Challenge (ANMM)",
@@ -375,14 +391,14 @@
       "category": "Tech and science",
       "start": "2027-01-05",
       "end": "2027-01-31",
-      "when": "5-31 Jan; ages 8+",
+      "when": "Tue, Thu and Sun, 5-31 Jan; ages 8+",
       "venue": "Australian National Maritime Museum, 2 Murray Street",
       "suburb": "Darling Harbour",
       "transport": "light rail",
       "nearest_station": "Pyrmont Bay",
       "trip": "about 30 min from home (estimate)",
       "cost": "$35 ($25 members)",
-      "summary": "Hands-on drone challenge for ages 8 and up; the same museum also runs Crocodilian Legends (9-31 Jan, $29).",
+      "summary": "Hands-on drone challenge for ages 8 and up; the same museum also runs Crocodilian Legends (9-31 Jan, $29, book ahead).",
       "url": "https://sydneyexpert.com/school-holidays-in-sydney",
       "book_by": "2027-01-04"
     },
@@ -392,14 +408,14 @@
       "category": "Zoo camp",
       "start": "2027-01-04",
       "end": "2027-01-29",
-      "when": "Weekdays 8:30am-3:15pm, ages 5-11; 18, 21 and 22 Dec are fully booked",
+      "when": "Weekdays 8:30am-3:15pm, ages 5-11; 18, 21 and 22 Dec were fully booked when last checked",
       "venue": "Taronga Zoo",
       "suburb": "Mosman",
       "transport": "ferry",
       "nearest_station": "Taronga Zoo Wharf",
       "trip": "about 45 min from home (estimate; train to Circular Quay, then ferry)",
       "cost": "$90 a day plus a $20 t-shirt",
-      "summary": "January days were all available when I checked, except Tue 26 Jan; bookings are open now.",
+      "summary": "Zoo day camp; the January days were available when last checked, except Tue 26 Jan.",
       "url": "https://www.taronga.org.au/sydney-zoo/special-experiences/zoo-adventures",
       "book_by": "2027-01-03"
     },
@@ -472,6 +488,23 @@
       "book_by": "2027-01-17"
     },
     {
+      "title": "Make your own ceramic sea creature, ages 7-10",
+      "kind": "event",
+      "category": "Workshop",
+      "start": "2027-01-19",
+      "end": null,
+      "when": "Tue 19 Jan, 9:30-11:30am, ages 7-10",
+      "venue": "Pine Street Creative Arts Centre, 64 Pine Street",
+      "suburb": "Chippendale",
+      "transport": "train",
+      "nearest_station": "Central",
+      "trip": "about 20 min from home (estimate), plus a short walk",
+      "cost": null,
+      "summary": "Clay creature workshop; the City's page shows no price.",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/programs/things-to-do-in-sydney-these-school-holidays",
+      "book_by": "2027-01-18"
+    },
+    {
       "title": "Make your own ring, ages 12-17",
       "kind": "event",
       "category": "Workshop",
@@ -506,70 +539,53 @@
       "book_by": "2027-01-27"
     },
     {
-      "title": "Sydney FC Summer Holiday Clinics",
+      "title": "Museum of Sydney Kids Trail",
       "kind": "event",
-      "category": "Sport camp",
-      "start": "2026-12-21",
-      "end": "2027-01-22",
-      "when": "Three-day clinics, 9am-3pm, ages 5-12",
-      "venue": "Selected Sydney locations",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "From $280 per child; sibling discounts",
-      "summary": "Football clinics run by the club; check the locations before booking.",
-      "url": "https://www.ellaslist.com.au/sydney/events/school-holiday-programs-in-sydney",
-      "book_by": "2026-12-20"
-    },
-    {
-      "title": "Parklands Multi-Sports Camps",
-      "kind": "event",
-      "category": "Sport camp",
-      "start": "2027-01-11",
-      "end": "2027-01-29",
-      "when": "11-13, 18-20 and 27-29 Jan, 9am-3:30pm, ages 5-12",
-      "venue": "Centennial Parklands Sports Centre",
-      "suburb": "Moore Park",
-      "transport": "light rail",
-      "nearest_station": "Moore Park",
-      "trip": "about 30 min from home via Central (estimate)",
-      "cost": "$130 a day; $300 for three days",
-      "summary": "Multi-sport camps for ages 5-12.",
-      "url": "https://www.ellaslist.com.au/sydney/events/school-holiday-programs-in-sydney",
-      "book_by": "2027-01-10"
-    },
-    {
-      "title": "Christmas at the Sixers v Melbourne Renegades",
-      "kind": "event",
-      "category": "Cricket",
-      "start": "2026-12-22T19:15:00+11:00",
+      "category": "Museum program",
+      "start": "2026-12-18",
       "end": null,
-      "when": "Tue 22 Dec, from 7:15pm",
-      "venue": "Sydney Cricket Ground",
-      "suburb": "Moore Park",
-      "transport": "light rail",
-      "nearest_station": "Moore Park",
-      "trip": "about 30 min from home via Central (estimate)",
-      "cost": null,
-      "summary": "BBL game at the SCG; the Sixers' page lists no prices.",
-      "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
+      "when": "Daily 10am-5pm, ages 5-12",
+      "venue": "Museum of Sydney",
+      "suburb": "Sydney CBD",
+      "transport": "train",
+      "nearest_station": "St James",
+      "trip": "about 25 min from home (estimate), plus a walk",
+      "cost": "Free",
+      "summary": "Drop-in kids' trail during the holidays.",
+      "url": "https://sydneyexpert.com/school-holidays-in-sydney"
     },
     {
-      "title": "Kite Choir and Make a Kite (Sydney Festival)",
+      "title": "Bushrangers: Water World (drop-off camp)",
       "kind": "event",
-      "category": "Festival",
-      "start": "2027-01-07",
-      "end": "2027-01-10",
-      "when": "7-10 Jan; kite-making workshop for ages 5+",
-      "venue": "Sydney Opera House, Northern Broadwalk",
+      "category": "Day camp",
+      "start": "2027-01-06",
+      "end": "2027-01-27",
+      "when": "Wed and Fri 6-27 Jan, 8am-4pm, ages 5-12",
+      "venue": "WILD PLAY Discovery Centre, Centennial Park",
+      "suburb": "Centennial Park",
+      "transport": "light rail",
+      "nearest_station": "Moore Park",
+      "trip": "about 35 min from home (estimate)",
+      "cost": "$110 ($60 with a Creative and Active Kids voucher)",
+      "summary": "Outdoor water-play day camp; the guide gives no booking deadline.",
+      "url": "https://sydneyexpert.com/school-holidays-in-sydney"
+    },
+    {
+      "title": "Into Space (Sydney Opera House)",
+      "kind": "event",
+      "category": "Family show",
+      "start": "2027-01-06",
+      "end": "2027-01-14",
+      "when": "6-14 Jan; ages 7+",
+      "venue": "Playhouse, Sydney Opera House",
       "suburb": "Sydney CBD",
       "transport": "train",
       "nearest_station": "Circular Quay",
       "trip": "about 25 min from home, plus a walk",
-      "cost": "Free",
-      "summary": "Free kite installation above the Opera House plus a Make a Kite and Record a Wish workshop.",
-      "url": "https://www.ellaslist.com.au/sydney/events/sydney-festival"
+      "cost": "$49",
+      "summary": "Circus show for ages 7+; Star Stories with Jazz Money (ages 7+, free) runs in the foyer on the same dates.",
+      "url": "https://sydneyexpert.com/school-holidays-in-sydney",
+      "book_by": "2027-01-05"
     },
     {
       "title": "Future Fiestas and Fiesta Aliens! workshops (Sydney Festival)",
@@ -586,75 +602,9 @@
       "cost": "Free",
       "summary": "Free art installation and creative workshops, ending with a parade.",
       "url": "https://www.ellaslist.com.au/sydney/events/sydney-festival"
-    },
-    {
-      "title": "Into Space (Sydney Opera House)",
-      "kind": "event",
-      "category": "Family show",
-      "start": "2027-01-06",
-      "end": "2027-01-14",
-      "when": "6-14 Jan; ages 7+",
-      "venue": "Playhouse, Sydney Opera House",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "Circular Quay",
-      "trip": "about 25 min from home, plus a walk",
-      "cost": "$49",
-      "summary": "Kids' show for ages 7+; Star Stories with Jazz Money (ages 7+, free) runs in the foyer on the same dates.",
-      "url": "https://sydneyexpert.com/school-holidays-in-sydney",
-      "book_by": "2027-01-05"
-    },
-    {
-      "title": "TinkerTank Coding and Robotics Camps (Manly)",
-      "kind": "event",
-      "category": "Tech and science camp",
-      "start": "2027-01-12",
-      "end": "2027-01-21",
-      "when": "12-14 and 19-21 Jan at Manly Library, 9am-3pm; ages 6-16",
-      "venue": "Manly Library",
-      "suburb": "Manly",
-      "transport": "ferry",
-      "nearest_station": "Manly Wharf",
-      "trip": "about 1 hr 15 min from home (estimate; train to Circular Quay, then ferry)",
-      "cost": "From $119.99",
-      "summary": "Coding and robotics camps; also runs weekdays at Neutral Bay.",
-      "url": "https://www.ellaslist.com.au/sydney/events/school-holiday-programs-in-sydney",
-      "book_by": "2027-01-11"
     }
   ],
   "local": [
-    {
-      "title": "Last day of Term 4",
-      "kind": "event",
-      "category": "School",
-      "start": "2026-12-17",
-      "end": null,
-      "when": "Thu 17 Dec",
-      "venue": "Alexandria Park Community School",
-      "suburb": "Alexandria",
-      "transport": null,
-      "nearest_station": null,
-      "trip": "about 10-15 min walk",
-      "cost": null,
-      "summary": "Last day of school for the year, per the Term 4 primary and high school calendars.",
-      "url": "https://alexparkcs-c.schools.nsw.gov.au/school-life/events"
-    },
-    {
-      "title": "Public submissions close on a proposed 679-apartment development next to Sydney Park",
-      "kind": "news",
-      "category": "News",
-      "start": "2026-12-11",
-      "end": null,
-      "when": "Submissions close Thu 17 Dec",
-      "venue": "205-225 Euston Road",
-      "suburb": "Alexandria",
-      "transport": null,
-      "nearest_station": null,
-      "trip": "about 15 min walk",
-      "cost": null,
-      "summary": "A residents' group says a developer wants to roughly double a previously approved project, to about 57 metres at its highest; submissions go through the NSW Planning Portal.",
-      "url": "https://arag.org.au/"
-    },
     {
       "title": "Carriageworks Farmers Market",
       "kind": "event",
@@ -686,6 +636,38 @@
       "cost": "Free",
       "summary": "A free evening Christmas market; the listing gives no year, but 22 Dec is a Tuesday in 2026.",
       "url": "https://whatson.cityofsydney.nsw.gov.au/events/carriageworks-twilight-christmas-market"
+    },
+    {
+      "title": "Prehistoric Planet: Discovering Dinosaurs at Carriageworks",
+      "kind": "event",
+      "category": "Exhibition",
+      "start": "2026-12-11",
+      "end": "2027-01-31",
+      "when": "To 31 Jan; under-12s must be with an adult",
+      "venue": "Carriageworks (Bay 17), 245 Wilson Street",
+      "suburb": "Eveleigh",
+      "transport": "train",
+      "nearest_station": "Redfern",
+      "trip": "about 15 min from home",
+      "cost": null,
+      "summary": "360-degree dinosaur show; the guide shows no price.",
+      "url": "https://sydneyexpert.com/school-holidays-in-sydney"
+    },
+    {
+      "title": "David Hockney: Bigger & Closer (immersive)",
+      "kind": "event",
+      "category": "Exhibition",
+      "start": "2026-12-18",
+      "end": null,
+      "when": "Now showing; check Carriageworks for sessions",
+      "venue": "Carriageworks, 245 Wilson Street",
+      "suburb": "Eveleigh",
+      "transport": "train",
+      "nearest_station": "Redfern",
+      "trip": "about 15 min from home",
+      "cost": null,
+      "summary": "Australian debut of the immersive Hockney show; Time Out lists no price.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     }
   ],
   "arts": [
@@ -695,15 +677,31 @@
       "category": "Family show",
       "start": "2026-12-15",
       "end": "2026-12-23",
-      "when": "15-23 Dec; session times on the Opera House site",
+      "when": "15-23 Dec; 55 minutes, ages 3+",
       "venue": "Playhouse, Sydney Opera House",
       "suburb": "Sydney CBD",
       "transport": "train",
       "nearest_station": "Circular Quay",
       "trip": "about 25 min from home, plus a walk",
-      "cost": "From $45 (ages 3+)",
-      "summary": "Kids' show; the price and age come from a holiday guide, and the Opera House page shows neither.",
-      "url": "https://www.sydneyoperahouse.com/whats-on"
+      "cost": "From $45",
+      "summary": "Kids' musical in its last week.",
+      "url": "https://sydneyexpert.com/school-holidays-in-sydney"
+    },
+    {
+      "title": "The Wiggles",
+      "kind": "event",
+      "category": "Family show",
+      "start": "2026-12-19",
+      "end": null,
+      "when": "Sat 19 Dec, sessions from 11am, 1:30pm and 4:30pm",
+      "venue": "Sydney SuperDome",
+      "suburb": "Sydney Olympic Park",
+      "transport": "train",
+      "nearest_station": "Olympic Park",
+      "trip": "about 40 min from Redfern (estimate, change at Lidcombe)",
+      "cost": null,
+      "summary": "Family concert listed in the Sydney gig guide; check ticketing for sessions left.",
+      "url": "https://sydneymusic.net/gig-guide"
     },
     {
       "title": "Storytime Ballet: Cinderella",
@@ -802,22 +800,6 @@
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
-      "title": "underscores",
-      "kind": "event",
-      "category": "Gig",
-      "start": "2026-12-17T19:30:00+11:00",
-      "end": "2026-12-18T22:30:00+11:00",
-      "when": "Thu 17 and Fri 18 Dec, 7:30pm",
-      "venue": "Metro Theatre, 624 George Street",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "Town Hall",
-      "trip": "about 20 min from home (estimate)",
-      "cost": null,
-      "summary": "US hyperpop artist on two nights, with umru; a late club set at Carousel on the 17th.",
-      "url": "https://sydneymusic.net/gig-guide"
-    },
-    {
       "title": "Darren Hanlon",
       "kind": "event",
       "category": "Gig",
@@ -846,23 +828,23 @@
       "nearest_station": "Marrickville",
       "trip": "about 15 min from home (estimate), plus a walk",
       "cost": null,
-      "summary": "Local show from the Midnight Oil frontman's band.",
+      "summary": "Local show from the Midnight Oil frontman's band, with Dobby.",
       "url": "https://sydneymusic.net/gig-guide"
     },
     {
-      "title": "Hard-Ons",
+      "title": "Pond",
       "kind": "event",
       "category": "Gig",
-      "start": "2026-12-18T20:00:00+11:00",
+      "start": "2026-12-19T20:00:00+11:00",
       "end": null,
-      "when": "Fri 18 Dec, 8pm",
-      "venue": "The Lansdowne",
-      "suburb": "Chippendale",
+      "when": "Sat 19 Dec, 8pm",
+      "venue": "Metro Theatre, 624 George Street",
+      "suburb": "Sydney CBD",
       "transport": "train",
-      "nearest_station": "Central",
-      "trip": "about 15 min from home (estimate), plus a walk",
+      "nearest_station": "Town Hall",
+      "trip": "about 20 min from home (estimate)",
       "cost": null,
-      "summary": "Sydney punk veterans at the Lansdowne.",
+      "summary": "Perth psych-rock band, with Sex Mask.",
       "url": "https://sydneymusic.net/gig-guide"
     },
     {
@@ -899,6 +881,21 @@
       "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-9/"
     },
     {
+      "title": "Sydney Sixers v Melbourne Renegades (BBL)",
+      "category": "Cricket",
+      "start": "2026-12-22T19:15:00+11:00",
+      "end": null,
+      "when": "Tue 22 Dec, 7:15pm",
+      "venue": "Sydney Cricket Ground",
+      "suburb": "Moore Park",
+      "transport": "light rail",
+      "nearest_station": "Moore Park",
+      "trip": "about 30 min from home via Central (estimate)",
+      "cost": null,
+      "summary": "Christmas at the Sixers. The Sixers' page lists no prices.",
+      "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
+    },
+    {
       "title": "Western Sydney Wanderers v Newcastle Jets",
       "category": "Football",
       "start": "2026-12-26T19:40:00+11:00",
@@ -912,6 +909,21 @@
       "cost": null,
       "summary": "A-League Men Boxing Day game, per the Wanderers' fixture list.",
       "url": "https://wswanderersfc.com.au/news/wanderers-confirm-2026-27-isuzu-ute-a-league-home-fixtures/"
+    },
+    {
+      "title": "Sydney Sixers v Brisbane Heat (BBL Boxing Day Bash)",
+      "category": "Cricket",
+      "start": "2026-12-26T18:05:00+11:00",
+      "end": null,
+      "when": "Sat 26 Dec, 6:05pm",
+      "venue": "Sydney Cricket Ground",
+      "suburb": "Moore Park",
+      "transport": "light rail",
+      "nearest_station": "Moore Park",
+      "trip": "about 30 min from home via Central (estimate)",
+      "cost": null,
+      "summary": "Boxing Day BBL game. The Sixers' page lists no prices.",
+      "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
     },
     {
       "title": "Sydney FC v Macarthur FC",
@@ -987,6 +999,21 @@
       "cost": null,
       "summary": "Match tickets include travel on trains, metro and light rail to Olympic Park; the official pages show no prices.",
       "url": "https://transportnsw.info/events/2027/01/united-cup"
+    },
+    {
+      "title": "Sydney Sixers v Perth Scorchers (BBL Community Round)",
+      "category": "Cricket",
+      "start": "2027-01-10T14:10:00+11:00",
+      "end": null,
+      "when": "Sun 10 Jan, 2:10pm",
+      "venue": "Sydney Cricket Ground",
+      "suburb": "Moore Park",
+      "transport": "light rail",
+      "nearest_station": "Moore Park",
+      "trip": "about 30 min from home via Central (estimate)",
+      "cost": null,
+      "summary": "Afternoon BBL game, good for kids. The Sixers' page lists no prices.",
+      "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
     }
   ],
   "son": [
@@ -1039,22 +1066,6 @@
       "cost": null,
       "summary": "Australia's first major Murakami retrospective, with more than 150 works; Time Out lists no price.",
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-    },
-    {
-      "title": "David Hockney: Bigger & Closer (immersive)",
-      "kind": "event",
-      "category": "Arts and crafts",
-      "start": "2026-12-17",
-      "end": null,
-      "when": "Now showing; check Carriageworks for sessions",
-      "venue": "Carriageworks, 245 Wilson Street",
-      "suburb": "Eveleigh",
-      "transport": "train",
-      "nearest_station": "Redfern",
-      "trip": "about 15 min from home",
-      "cost": null,
-      "summary": "Immersive Hockney show; check Carriageworks for sessions and prices.",
-      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     }
   ],
   "family_fun": [
@@ -1078,23 +1089,23 @@
       "title": "Martin Place Christmas Markets",
       "kind": "event",
       "category": "Market",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2026-12-24",
-      "when": "To 24 Dec; Wed-Sat, then daily 20-24 Dec",
+      "when": "To 24 Dec; daily 20-24 Dec, 11am-9:15pm",
       "venue": "Martin Place",
       "suburb": "Sydney CBD",
       "transport": "train",
       "nearest_station": "Martin Place",
       "trip": "about 20 min from home (estimate)",
       "cost": "Free entry",
-      "summary": "Festive stalls and live music.",
+      "summary": "About 60 stalls, live music, carols and visits from Santa.",
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "The World's Biggest Dinosaur: Dinosaurs of Patagonia",
       "kind": "event",
       "category": "Exhibition",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2027-05-02",
       "when": "Daily 10am-4pm",
       "venue": "Australian Museum",
@@ -1103,30 +1114,14 @@
       "nearest_station": "Museum",
       "trip": "about 15 min from home (estimate), plus a walk",
       "cost": null,
-      "summary": "Life-size replicas and hands-on activities; Time Out lists no price.",
+      "summary": "Life-size replicas including a 38-metre Patagotitan, plus hands-on activities; Time Out lists no price.",
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-    },
-    {
-      "title": "Prehistoric Planet: Discovering Dinosaurs",
-      "kind": "event",
-      "category": "Exhibition",
-      "start": "2026-12-17",
-      "end": "2027-01-31",
-      "when": "To 31 Jan; under-12s must be with an adult",
-      "venue": "Carriageworks, 245 Wilson Street",
-      "suburb": "Eveleigh",
-      "transport": "train",
-      "nearest_station": "Redfern",
-      "trip": "about 15 min from home",
-      "cost": null,
-      "summary": "Immersive dinosaur show at Carriageworks; the holiday guide shows no price.",
-      "url": "https://sydneyexpert.com/school-holidays-in-sydney"
     },
     {
       "title": "Taronga Zoo dinosaur summer",
       "kind": "event",
       "category": "Zoo",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2027-01-31",
       "when": "From 10 Dec, all summer",
       "venue": "Taronga Zoo",
@@ -1135,7 +1130,7 @@
       "nearest_station": "Taronga Zoo Wharf",
       "trip": "about 45 min from home (estimate; train to Circular Quay, then ferry)",
       "cost": "Included with zoo entry",
-      "summary": "Dinosaur theme included with a zoo ticket, per a holiday guide.",
+      "summary": "Dinosaur shows, fossil digs and a kids' trail included with a zoo ticket, per a holiday guide.",
       "url": "https://sydneyexpert.com/school-holidays-in-sydney"
     },
     {
@@ -1158,7 +1153,7 @@
       "title": "The Nutcracker (BIG Live)",
       "kind": "event",
       "category": "Family show",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2026-12-23",
       "when": "To 23 Dec",
       "venue": "Capitol Theatre",
@@ -1174,7 +1169,7 @@
       "title": "Mov'in Bed Outdoor Cinema",
       "kind": "event",
       "category": "Family show",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2027-03-28",
       "when": "To 28 Mar 2027",
       "venue": "Pyrmont Bay Park",
@@ -1183,24 +1178,8 @@
       "nearest_station": "Pyrmont Bay",
       "trip": "about 30 min from home (estimate)",
       "cost": "Garden passes from $13; beds from $47",
-      "summary": "Outdoor cinema by the water; weather-dependent.",
+      "summary": "Outdoor cinema by the water, with Elf, Home Alone and Love Actually among the films; weather-dependent.",
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-    },
-    {
-      "title": "Boxing Day Bash: Sixers v Brisbane Heat",
-      "kind": "event",
-      "category": "Cricket",
-      "start": "2026-12-26T18:05:00+11:00",
-      "end": null,
-      "when": "Sat 26 Dec, from 6:05pm",
-      "venue": "Sydney Cricket Ground",
-      "suburb": "Moore Park",
-      "transport": "light rail",
-      "nearest_station": "Moore Park",
-      "trip": "about 30 min from home via Central (estimate)",
-      "cost": null,
-      "summary": "BBL Boxing Day game with fan activities and live music; no prices shown.",
-      "url": "https://www.sydney.com/destinations/sydney/sydney-east/moore-park/events/boxing-day-bash-sydney-sixers-v-brisbane-heat"
     },
     {
       "title": "Sydney New Year's Eve fireworks (9pm family show)",
@@ -1240,7 +1219,7 @@
       "title": "Free Hungry Jack's cheeseburger (NBL round 13)",
       "kind": "event",
       "category": "Freebie",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2026-12-22T23:59:00+11:00",
       "when": "Claim by 11:59pm Tue 22 Dec; the voucher lasts about a day",
       "venue": "Online",
@@ -1253,26 +1232,42 @@
       "url": "https://www.ozbargain.com.au/node/989243"
     },
     {
-      "title": "Spyro Reignited Trilogy $6.39 on Steam",
+      "title": "Free United Cup tickets via Show Film First",
       "kind": "event",
-      "category": "Gaming",
-      "start": "2026-12-17",
-      "end": "2026-12-18T05:00:00+11:00",
-      "when": "Ends 5am Fri 18 Dec",
+      "category": "Ticket deal",
+      "start": "2026-12-18",
+      "end": "2027-01-05",
+      "when": "Until 5 Jan 2027",
       "venue": "Online",
       "suburb": null,
       "transport": null,
       "nearest_station": null,
       "trip": null,
-      "cost": "$6.39",
-      "summary": "PC game trilogy at a low price; ends tomorrow morning.",
-      "url": "https://www.ozbargain.com.au/node/988405"
+      "cost": "$6 booking fee per ticket",
+      "summary": "2 or 4 free tickets to select United Cup matches (NSW, WA), per OzBargain; check the match list and terms.",
+      "url": "https://www.ozbargain.com.au/"
+    },
+    {
+      "title": "PS5 DualSense controllers $79 at JB Hi-Fi",
+      "kind": "event",
+      "category": "Gaming",
+      "start": "2026-12-18",
+      "end": "2026-12-30",
+      "when": "Until 30 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$79",
+      "summary": "Click and collect or in-store is free, per OzBargain.",
+      "url": "https://www.ozbargain.com.au/"
     },
     {
       "title": "Catan: New Energies $29 at Target",
       "kind": "event",
       "category": "Gaming",
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": null,
       "when": "No expiry listed",
       "venue": "Online",
@@ -1283,22 +1278,6 @@
       "cost": "$29 (RRP $70)",
       "summary": "Board game down from $70; $9 delivery, or free click and collect.",
       "url": "https://www.ozbargain.com.au/node/989271"
-    },
-    {
-      "title": "Resident Evil 4 (2023) $13.73 on PlayStation",
-      "kind": "event",
-      "category": "Gaming",
-      "start": "2026-12-17",
-      "end": "2027-01-09",
-      "when": "Until 9 Jan",
-      "venue": "Online",
-      "suburb": null,
-      "transport": null,
-      "nearest_station": null,
-      "trip": null,
-      "cost": "$13.73",
-      "summary": "75% off for PS4/PS5; it's an MA15+ game, so one for adults.",
-      "url": "https://www.ozbargain.com.au/node/989132"
     }
   ],
   "groceries": [
@@ -1318,7 +1297,7 @@
       "price": "$3.40",
       "was": "$6.80",
       "saving": "Half price",
-      "note": "Coles also lists Tip Top English Muffins 400g at $3.40 this week.",
+      "note": "Coles also lists Tip Top English Muffins at $3.40.",
       "ends": "2026-12-22",
       "url": "https://www.ozbargain.com.au/node/989190"
     },
@@ -1333,13 +1312,23 @@
       "url": "https://www.ozbargain.com.au/node/989190"
     },
     {
+      "item": "Raw C Coconut Water 1L",
+      "store": "Woolworths",
+      "price": "$2.75",
+      "was": null,
+      "saving": "Special price",
+      "note": "Check the pack for added sugar.",
+      "ends": "2026-12-22",
+      "url": "https://www.ozbargain.com.au/node/989190"
+    },
+    {
       "item": "I&J Raw Peeled Prawns Tail Off 500g",
       "store": "Coles",
       "price": "$12.00",
       "was": "$24.00",
       "saving": "Half price",
-      "note": "NSW catalogue.",
-      "ends": "2026-12-24",
+      "note": "NSW catalogue; the post shows the Coles end date as 22 or 24 Dec.",
+      "ends": "2026-12-22",
       "url": "https://www.ozbargain.com.au/node/988877"
     },
     {
@@ -1349,7 +1338,7 @@
       "was": "$10.00",
       "saving": "Half price",
       "note": "Thawed, so eat within a day or two.",
-      "ends": "2026-12-24",
+      "ends": "2026-12-22",
       "url": "https://www.ozbargain.com.au/node/988877"
     },
     {
@@ -1358,8 +1347,18 @@
       "price": "$15.00",
       "was": "$30.00",
       "saving": "Half price",
-      "note": "La Espanola Olive Oil 1L is also half price at $13.",
-      "ends": "2026-12-24",
+      "note": null,
+      "ends": "2026-12-22",
+      "url": "https://www.ozbargain.com.au/node/988877"
+    },
+    {
+      "item": "La Espanola Olive Oil 1L",
+      "store": "Coles",
+      "price": "$13.00",
+      "was": "$26.00",
+      "saving": "Half price",
+      "note": null,
+      "ends": "2026-12-22",
       "url": "https://www.ozbargain.com.au/node/988877"
     }
   ],
@@ -1398,14 +1397,14 @@
       "start": "2027-01-16",
       "end": "2027-01-17",
       "location": "ICC Sydney, Darling Harbour",
-      "status": "updated",
+      "status": "unchanged",
       "key_dates": [
         {
           "date": "2027-01-16",
           "label": "Event starts (video game, trading card game and Pokemon GO)"
         }
       ],
-      "notes": "Serebii now names ICC Sydney as the venue; it gives no registration or spectator details, so check the official Pokemon events page.",
+      "notes": "Serebii names ICC Sydney as the venue; it gives no registration or spectator details, so check the official Pokemon events page.",
       "url": "https://serebii.net/playpokemon/2027/sydneyregionalchampionships.shtml"
     },
     {
@@ -1431,6 +1430,22 @@
       ],
       "notes": "Tickets on sale via Ticketmaster; daily Ground Pass numbers will be capped for the first time. Not re-checked this run.",
       "url": "https://www.melbournepark.com.au/news/australian-open-2027-your-ultimate-guide/"
+    },
+    {
+      "title": "Test cricket: Australia v New Zealand (New Year's Test, SCG)",
+      "category": "Cricket",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "location": "Sydney Cricket Ground",
+      "status": "new",
+      "key_dates": [
+        {
+          "date": "2027-01-04",
+          "label": "Day 1 (to Fri 8 Jan)"
+        }
+      ],
+      "notes": "The SCG lists the dates but said ticket details come later; register for priority access via Cricket Plus.",
+      "url": "https://www.sydneycricketground.com.au/articles/summer_2026_27_international_cricket_locked_in_for"
     },
     {
       "title": "BTS World Tour: Sydney",
@@ -1654,13 +1669,13 @@
     }
   ],
   "notes": [
-    "Many sites blocked automated access this run (Woolworths, Coles, Aldi, Grocerize, manutd.com, Austadiums, Songkick). Groceries and deals are thin: only Woolworths' 16-22 Dec and Coles' 16-24 Dec half-price lists (via OzBargain) were verified. Almost none of it is fresh produce, so I included little. Aldi's Special Buys prices weren't found, and I found no sports-gear, book, craft or matcha-pop-up deals.",
-    "Man Utd v Arsenal: team news is from 14-15 Dec reports; Cunha and de Ligt are not confirmed fit. Fixture times for the other games come from the Premier League's festive schedule. Stan Sport is reported to show every Premier League match.",
-    "Sydney FC: the Perth, Macarthur and Brisbane times are confirmed. The Adelaide (9 Jan) and Newcastle Jets (16 Jan) kick-off times are unconfirmed, so 12:00 local is a placeholder. I found no Sydney FC team news.",
-    "Big matches: only Premier League games (Stan Sport) are listed. I couldn't confirm Australian broadcasters for the FA Cup tie (Chelsea v Man Utd, 10 Jan), Serie A cups or other sport, so they are left out.",
-    "Holidays: NSW public school holidays run 18 Dec to 27 Jan per Sydney.com and Sitchu (interests.md says 2 Feb for some schools). Items marked as from Ella's List or a holiday guide weren't confirmed on the providers' own sites. Taronga's 18, 21 and 22 Dec Zoo Adventures days are sold out and the January days were available when I checked.",
-    "Local: the school calendar shows nothing after the last day of term (Thu 17 Dec), and the newsletter page held only links. South Eveleigh's Twistmas Town and the Alexandria Christmas concert have already finished. Carriageworks' Christmas Market listing was for 2025, so I left it out.",
-    "Arts: sydneymusic.net's guide only loaded up to mid-Saturday 19 Dec, so gigs after that are missing. Prices weren't shown for most shows. I didn't find a junior parkrun or any new books events for the daughter section, or a junior parkrun for the son section.",
-    "Horizon: apart from the Pokemon venue, entries are carried over from the previous run; check each ticketing page before acting on a date."
+    "Search results and several sites (manutd.com, BBC, Premier League, Woolworths, Coles, Aldi, Rebel) were thin or blocked this run. I re-checked what I could (Time Out, Opera House, Sixers, SCG, holiday guides, A-Leagues, OzBargain, sydneymusic.net) and kept the rest from the previous run.",
+    "Man Utd v Arsenal: the only team news I could find was from 14 Dec; Cunha and de Ligt are not confirmed fit. Big matches and later fixture times come from the Premier League festive schedule as checked previously (the page returned 403 this run).",
+    "Sydney FC: I found no team news for Perth. The Adelaide (9 Jan) and Newcastle (16 Jan) kick-off times are unconfirmed, so 12:00 local is a placeholder.",
+    "Groceries: this week's healthy specials are thin. Woolworths' 88 half-price items include only frozen fish, and Coles' list has only prawns and olive oil. The Coles end date shows as 22 or 24 Dec, so I used 22 Dec. Aldi prices weren't found.",
+    "Deals: no sports-gear, book, craft or matcha-pop-up deals found; Rebel's Boxing Day sale hasn't been announced yet.",
+    "Local: the school calendar shows nothing after the last day of term (Thu 17 Dec), and the newsletter page only links to Term 4 Week 10 updates. I found no school events for the holidays.",
+    "Holidays: NSW public school holidays run 18 Dec to 27 Jan per Sydney.com (interests.md says 2 Feb for some schools). Taronga's 18, 21 and 22 Dec Zoo Adventures days were sold out when last checked. Several City of Sydney workshop prices are from the previous run.",
+    "Arts: sydneymusic.net only loaded gigs up to 19 Dec, so later gigs are missing, and most shows show no price. Horizon entries are mostly carried over from the previous run; check each ticketing page before acting."
   ]
 }
