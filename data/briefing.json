@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:03:06+11:00",
+  "generated_at": "2026-12-19T04:46:28+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -84,25 +84,6 @@
       "featured": false,
       "fixtures": [
         {
-          "opponent": "Perth Glory",
-          "home": true,
-          "competition": "A-League Men",
-          "kickoff": "2026-12-18T19:40:00+11:00",
-          "time_confirmed": true,
-          "venue": "Allianz Stadium",
-          "broadcast": [
-            "Paramount+"
-          ],
-          "preview": "Friday-night home game (7:40pm) for fourth-placed Sydney against ninth-placed Perth.",
-          "talking_points": [
-            "Sydney are 4th and Perth 9th; Sydney won 1-0 away at Auckland last round.",
-            "Perth lost 1-0 at home to Melbourne City last round.",
-            "The last three meetings were 0-0 (Feb 2025), 1-0 to Sydney in Perth (Dec 2025) and 0-0 at Allianz (Apr 2026).",
-            "Al Hassan Toure leads Sydney with 4 goals and Perth's Jaiden Kucharski has 3; I found no team news for either side."
-          ],
-          "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-9/"
-        },
-        {
           "opponent": "Macarthur FC",
           "home": true,
           "competition": "A-League Men",
@@ -152,6 +133,17 @@
             "Paramount+"
           ],
           "preview": "Saturday 16 Jan home game; kick-off not yet announced (12:00 placeholder).",
+          "url": "https://sydneyfc.com/news/sydney-fcs-mouth-watering-2026-27-mens-fixtures-revealed/"
+        },
+        {
+          "opponent": "Melbourne Victory",
+          "home": false,
+          "competition": "A-League Men",
+          "kickoff": "2027-01-26T12:00:00+11:00",
+          "time_confirmed": false,
+          "venue": "Melbourne (venue not confirmed)",
+          "broadcast": [],
+          "preview": "Australia Day Big Blue away to Melbourne Victory on Tue 26 Jan; kick-off time and broadcaster not yet confirmed.",
           "url": "https://sydneyfc.com/news/sydney-fcs-mouth-watering-2026-27-mens-fixtures-revealed/"
         }
       ]
@@ -236,35 +228,6 @@
   ],
   "days": [
     {
-      "date": "2026-12-18",
-      "picks": [
-        {
-          "title": "Minecraft Experience: Villager Rescue",
-          "time": "About 1 hour a session",
-          "where": "Big Top, Luna Park, near Milsons Point station",
-          "why": "Opens today and is under cover on a drizzly first day of the holidays.",
-          "who": "Son",
-          "url": "https://www.timeout.com/sydney/things-to-do/minecraft-experience-villager-rescue"
-        },
-        {
-          "title": "The World's Biggest Dinosaur: Dinosaurs of Patagonia",
-          "time": "10am-4pm",
-          "where": "Australian Museum, near Museum station",
-          "why": "Indoor, hands-on dinosaurs for a day with an 82% chance of rain.",
-          "who": "Both kids",
-          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-        },
-        {
-          "title": "Sydney FC v Perth Glory",
-          "time": "7:40pm kick-off",
-          "where": "Allianz Stadium, near Moore Park light rail",
-          "why": "Friday-night A-League home game; take ponchos for the drizzle.",
-          "who": "Everyone",
-          "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-9/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-19",
       "picks": [
         {
@@ -295,7 +258,7 @@
           "title": "Darling Harbour Christmas Festival",
           "time": "4-9pm",
           "where": "Tumbalong Park, near Convention Centre light rail",
-          "why": "Free kids' shows and crafts, with Santa at 8:15pm; the rain chance drops to 39%.",
+          "why": "Free kids' shows and crafts, with Santa at 8:15pm; go late once the drizzle eases.",
           "who": "Everyone",
           "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-festival"
         }
@@ -345,7 +308,7 @@
           "title": "Martin Place Christmas Markets",
           "time": "11am-9:15pm",
           "where": "Martin Place, near Martin Place station",
-          "why": "Daily to 24 Dec, free entry, on a partly cloudy 26-degree day.",
+          "why": "Daily to 24 Dec, free entry, on a clear 27-degree day.",
           "who": "Everyone",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         },
@@ -364,6 +327,35 @@
           "why": "Festive slapstick comedy for a night out.",
           "who": "You",
           "url": "https://www.sydneyoperahouse.com/whats-on"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "picks": [
+        {
+          "title": "Carriageworks Twilight Christmas Market",
+          "time": "4-9pm",
+          "where": "Carriageworks, near Redfern station",
+          "why": "Free evening market close to home, good for a clear, warm night.",
+          "who": "Everyone",
+          "url": "https://whatson.cityofsydney.nsw.gov.au/events/carriageworks-twilight-christmas-market"
+        },
+        {
+          "title": "Sydney Sixers v Melbourne Renegades (BBL)",
+          "time": "7:15pm",
+          "where": "Sydney Cricket Ground, near Moore Park light rail",
+          "why": "Christmas BBL night game under clear skies.",
+          "who": "Both kids",
+          "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
+        },
+        {
+          "title": "Martin Place Christmas Markets",
+          "time": "11am-9:15pm",
+          "where": "Martin Place, near Martin Place station",
+          "why": "Last days of the free markets, on a clear 28-degree day.",
+          "who": "Everyone",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         }
       ]
     }
@@ -800,38 +792,6 @@
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
-      "title": "Darren Hanlon",
-      "kind": "event",
-      "category": "Gig",
-      "start": "2026-12-18T19:00:00+11:00",
-      "end": null,
-      "when": "Fri 18 Dec, 7pm",
-      "venue": "Pitt Street Uniting Church",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "Town Hall",
-      "trip": "about 20 min from home (estimate)",
-      "cost": null,
-      "summary": "Australian singer-songwriter with Roger Knox and The Grand Magoozi.",
-      "url": "https://sydneymusic.net/gig-guide"
-    },
-    {
-      "title": "Peter Garrett & The Alter Egos",
-      "kind": "event",
-      "category": "Gig",
-      "start": "2026-12-18T19:30:00+11:00",
-      "end": null,
-      "when": "Fri 18 Dec, 7:30pm",
-      "venue": "Marrickville Bowling Club",
-      "suburb": "Marrickville",
-      "transport": "train",
-      "nearest_station": "Marrickville",
-      "trip": "about 15 min from home (estimate), plus a walk",
-      "cost": null,
-      "summary": "Local show from the Midnight Oil frontman's band, with Dobby.",
-      "url": "https://sydneymusic.net/gig-guide"
-    },
-    {
       "title": "Pond",
       "kind": "event",
       "category": "Gig",
@@ -865,21 +825,6 @@
     }
   ],
   "live_sport": [
-    {
-      "title": "Sydney FC v Perth Glory",
-      "category": "Football",
-      "start": "2026-12-18T19:40:00+11:00",
-      "end": null,
-      "when": "Fri 18 Dec, 7:40pm",
-      "venue": "Allianz Stadium",
-      "suburb": "Moore Park",
-      "transport": "light rail",
-      "nearest_station": "Moore Park",
-      "trip": "about 30 min from home via Central (estimate)",
-      "cost": null,
-      "summary": "A-League Men Friday-night home game; Sydney 4th, Perth 9th.",
-      "url": "https://aleagues.com.au/news/a-league-men-preview-what-you-need-to-know-for-matchweek-9/"
-    },
     {
       "title": "Sydney Sixers v Melbourne Renegades (BBL)",
       "category": "Cricket",
@@ -1132,22 +1077,6 @@
       "cost": "Included with zoo entry",
       "summary": "Dinosaur shows, fossil digs and a kids' trail included with a zoo ticket, per a holiday guide.",
       "url": "https://sydneyexpert.com/school-holidays-in-sydney"
-    },
-    {
-      "title": "Christmas Fridays in Chinatown",
-      "kind": "event",
-      "category": "Festival",
-      "start": "2026-12-18T17:00:00+11:00",
-      "end": "2026-12-18T22:00:00+11:00",
-      "when": "Fri 18 Dec, 5-10pm (the last of three Fridays)",
-      "venue": "Chinatown",
-      "suburb": "Haymarket",
-      "transport": "light rail",
-      "nearest_station": "Haymarket",
-      "trip": "about 20 min from home (estimate)",
-      "cost": "Free",
-      "summary": "Street food and desserts such as mango sticky rice.",
-      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "The Nutcracker (BIG Live)",
@@ -1669,7 +1598,8 @@
     }
   ],
   "notes": [
-    "Search results and several sites (manutd.com, BBC, Premier League, Woolworths, Coles, Aldi, Rebel) were thin or blocked this run. I re-checked what I could (Time Out, Opera House, Sixers, SCG, holiday guides, A-Leagues, OzBargain, sydneymusic.net) and kept the rest from the previous run.",
+    "Search and fetch tools were thin this run: Woolworths, Coles and grocery aggregators returned 403 or no current-week data, and Carriageworks' what's-on page loaded without its event list. Most sections were only date-checked (finished items removed), not fully re-researched.",
+    "Sydney FC v Perth (18 Dec) has finished and was removed; an A-Leagues page says Sydney came from behind to win, but I didn't confirm the score. The Melbourne Victory (26 Jan) time, venue and broadcaster are unconfirmed; Sydney v Macarthur has only a preview as I found no team news.",
     "Man Utd v Arsenal: the only team news I could find was from 14 Dec; Cunha and de Ligt are not confirmed fit. Big matches and later fixture times come from the Premier League festive schedule as checked previously (the page returned 403 this run).",
     "Sydney FC: I found no team news for Perth. The Adelaide (9 Jan) and Newcastle (16 Jan) kick-off times are unconfirmed, so 12:00 local is a placeholder.",
     "Groceries: this week's healthy specials are thin. Woolworths' 88 half-price items include only frozen fish, and Coles' list has only prawns and olive oil. The Coles end date shows as 22 or 24 Dec, so I used 22 Dec. Aldi prices weren't found.",
