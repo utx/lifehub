@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:46:28+11:00",
+  "generated_at": "2026-12-20T04:12:53+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -16,10 +16,10 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "Sunday 4:30pm UK (3:30am Mon 21 Dec Sydney): 19th-placed United visit the league leaders needing a result badly.",
+          "preview": "Kick-off is 3:30am Mon 21 Dec Sydney time: 19th-placed United visit the league leaders needing a result badly.",
           "talking_points": [
             "United are 19th on 11 points from 15 games (goal difference -13) after a 2-1 loss at Crystal Palace on 13 Dec; Arsenal lead on 34 points.",
-            "Matheus Cunha and Matthijs de Ligt missed Palace with what Pochettino called 'small issues'; he hopes both are available, but neither is confirmed.",
+            "Matheus Cunha and Matthijs de Ligt missed Palace with what Pochettino called 'small issues'; I found no confirmed update, so treat both as doubtful.",
             "Marcus Rashford returned to the squad at Palace, and one report says Ayden Heaven started alongside Harry Maguire in defence."
           ],
           "url": "https://premierleaguenewsnow.com/2026/12/14/matheus-cunha-matthijs-de-ligt-injury-arsenal/"
@@ -228,52 +228,23 @@
   ],
   "days": [
     {
-      "date": "2026-12-19",
-      "picks": [
-        {
-          "title": "Prehistoric Planet: Discovering Dinosaurs",
-          "time": "Daily (check session times)",
-          "where": "Carriageworks, near Redfern station",
-          "why": "An indoor dinosaur show close to home for a drizzly Saturday.",
-          "who": "Both kids",
-          "url": "https://sydneyexpert.com/school-holidays-in-sydney"
-        },
-        {
-          "title": "Carriageworks Farmers Market",
-          "time": "8am-1pm",
-          "where": "Carriageworks, near Redfern station",
-          "why": "Regular Saturday market right next to the dinosaur show.",
-          "who": "Everyone",
-          "url": "https://www.carriageworks.com.au/whats-on/"
-        },
-        {
-          "title": "Matcha and Ceramic Painting Workshop by Noa Matcha",
-          "time": "About 2 hours (check times)",
-          "where": "Juanita Nielsen Community Centre, near Kings Cross station",
-          "why": "Indoor matcha-and-painting session that starts today.",
-          "who": "Daughter",
-          "url": "https://www.sydney.com/node/220597"
-        },
-        {
-          "title": "Darling Harbour Christmas Festival",
-          "time": "4-9pm",
-          "where": "Tumbalong Park, near Convention Centre light rail",
-          "why": "Free kids' shows and crafts, with Santa at 8:15pm; go late once the drizzle eases.",
-          "who": "Everyone",
-          "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-festival"
-        }
-      ]
-    },
-    {
       "date": "2026-12-20",
       "picks": [
         {
           "title": "Summer at the Sea",
-          "time": "Daytime",
+          "time": "Daytime; sensory-friendly morning 8:30-11:30am",
           "where": "Australian National Maritime Museum, near Pyrmont Bay light rail",
-          "why": "Mostly indoor reef activities on a drizzly Sunday; a sensory-friendly morning runs 8:30-11:30am.",
+          "why": "Mostly indoor reef activities for a drizzly Sunday.",
           "who": "Everyone",
           "url": "https://sydneyexpert.com/school-holidays-in-sydney"
+        },
+        {
+          "title": "The World's Biggest Dinosaur: Dinosaurs of Patagonia",
+          "time": "10am-4pm",
+          "where": "Australian Museum, near Museum station",
+          "why": "Indoor dinosaur exhibition that suits a wet day.",
+          "who": "Both kids",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         },
         {
           "title": "Takashi Murakami: When the Mountain is High, the Moon Rises Higher",
@@ -281,14 +252,6 @@
           "where": "Art Gallery of NSW, near St James station",
           "why": "A colourful indoor show with 150+ works.",
           "who": "Daughter",
-          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-        },
-        {
-          "title": "Mov'in Bed Outdoor Cinema",
-          "time": "Evening (check film times)",
-          "where": "Pyrmont Bay Park, near Pyrmont Bay light rail",
-          "why": "Garden passes from $13, next door to the museum; weather permitting.",
-          "who": "Everyone",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         }
       ]
@@ -308,7 +271,7 @@
           "title": "Martin Place Christmas Markets",
           "time": "11am-9:15pm",
           "where": "Martin Place, near Martin Place station",
-          "why": "Daily to 24 Dec, free entry, on a clear 27-degree day.",
+          "why": "Free markets with carols, running daily to 24 Dec.",
           "who": "Everyone",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         },
@@ -316,7 +279,7 @@
           "title": "Taronga Zoo dinosaur summer",
           "time": "Daytime",
           "where": "Taronga Zoo, Taronga Zoo Wharf (ferry from Circular Quay)",
-          "why": "Dinosaur trail included with zoo entry; a ferry ride suits a fine day.",
+          "why": "Dinosaur trail included with zoo entry; a cloudy 25-degree day suits the ferry.",
           "who": "Both kids",
           "url": "https://sydneyexpert.com/school-holidays-in-sydney"
         },
@@ -337,7 +300,7 @@
           "title": "Carriageworks Twilight Christmas Market",
           "time": "4-9pm",
           "where": "Carriageworks, near Redfern station",
-          "why": "Free evening market close to home, good for a clear, warm night.",
+          "why": "Free evening market close to home on a warm night.",
           "who": "Everyone",
           "url": "https://whatson.cityofsydney.nsw.gov.au/events/carriageworks-twilight-christmas-market"
         },
@@ -345,7 +308,7 @@
           "title": "Sydney Sixers v Melbourne Renegades (BBL)",
           "time": "7:15pm",
           "where": "Sydney Cricket Ground, near Moore Park light rail",
-          "why": "Christmas BBL night game under clear skies.",
+          "why": "Christmas BBL night game, good for the kids.",
           "who": "Both kids",
           "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
         },
@@ -353,9 +316,38 @@
           "title": "Martin Place Christmas Markets",
           "time": "11am-9:15pm",
           "where": "Martin Place, near Martin Place station",
-          "why": "Last days of the free markets, on a clear 28-degree day.",
+          "why": "Last days of the free markets on a 28-degree day.",
           "who": "Everyone",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "picks": [
+        {
+          "title": "The Nutcracker (BIG Live)",
+          "time": "Check session times",
+          "where": "Capitol Theatre, near Central station",
+          "why": "Last day of an indoor family show on a wet, hot day.",
+          "who": "Everyone",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        },
+        {
+          "title": "David Hockney: Bigger & Closer (immersive)",
+          "time": "Check sessions",
+          "where": "Carriageworks, near Redfern station",
+          "why": "Air-conditioned immersive show a short trip from home.",
+          "who": "You",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        },
+        {
+          "title": "The Very Cranky Bear",
+          "time": "Check session times",
+          "where": "Playhouse, Sydney Opera House, near Circular Quay station",
+          "why": "Final day of the kids' musical (ages 3+), indoors.",
+          "who": "Both kids",
+          "url": "https://sydneyexpert.com/school-holidays-in-sydney"
         }
       ]
     }
@@ -598,22 +590,6 @@
   ],
   "local": [
     {
-      "title": "Carriageworks Farmers Market",
-      "kind": "event",
-      "category": "Market",
-      "start": "2026-12-19",
-      "end": null,
-      "when": "Saturdays, 8am-1pm",
-      "venue": "Carriageworks, 245 Wilson Street",
-      "suburb": "Eveleigh",
-      "transport": "train",
-      "nearest_station": "Redfern",
-      "trip": "about 15 min from home",
-      "cost": null,
-      "summary": "Runs every Saturday 8am-1pm, per Carriageworks.",
-      "url": "https://www.carriageworks.com.au/whats-on/"
-    },
-    {
       "title": "Carriageworks Twilight Christmas Market",
       "kind": "event",
       "category": "Market",
@@ -650,8 +626,8 @@
       "kind": "event",
       "category": "Exhibition",
       "start": "2026-12-18",
-      "end": null,
-      "when": "Now showing; check Carriageworks for sessions",
+      "end": "2027-01-24",
+      "when": "To 24 Jan; check Carriageworks for sessions",
       "venue": "Carriageworks, 245 Wilson Street",
       "suburb": "Eveleigh",
       "transport": "train",
@@ -678,22 +654,6 @@
       "cost": "From $45",
       "summary": "Kids' musical in its last week.",
       "url": "https://sydneyexpert.com/school-holidays-in-sydney"
-    },
-    {
-      "title": "The Wiggles",
-      "kind": "event",
-      "category": "Family show",
-      "start": "2026-12-19",
-      "end": null,
-      "when": "Sat 19 Dec, sessions from 11am, 1:30pm and 4:30pm",
-      "venue": "Sydney SuperDome",
-      "suburb": "Sydney Olympic Park",
-      "transport": "train",
-      "nearest_station": "Olympic Park",
-      "trip": "about 40 min from Redfern (estimate, change at Lidcombe)",
-      "cost": null,
-      "summary": "Family concert listed in the Sydney gig guide; check ticketing for sessions left.",
-      "url": "https://sydneymusic.net/gig-guide"
     },
     {
       "title": "Storytime Ballet: Cinderella",
@@ -790,22 +750,6 @@
       "cost": null,
       "summary": "A new sequel murder-mystery comedy; Time Out lists no price.",
       "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-    },
-    {
-      "title": "Pond",
-      "kind": "event",
-      "category": "Gig",
-      "start": "2026-12-19T20:00:00+11:00",
-      "end": null,
-      "when": "Sat 19 Dec, 8pm",
-      "venue": "Metro Theatre, 624 George Street",
-      "suburb": "Sydney CBD",
-      "transport": "train",
-      "nearest_station": "Town Hall",
-      "trip": "about 20 min from home (estimate)",
-      "cost": null,
-      "summary": "Perth psych-rock band, with Sex Mask.",
-      "url": "https://sydneymusic.net/gig-guide"
     },
     {
       "title": "Sydney Comedy Revue",
@@ -1015,20 +959,20 @@
   ],
   "family_fun": [
     {
-      "title": "Darling Harbour Christmas Festival",
+      "title": "Cirque du Soleil: Kooza",
       "kind": "event",
-      "category": "Festival",
-      "start": "2026-12-19T16:00:00+11:00",
-      "end": "2026-12-19T21:00:00+11:00",
-      "when": "Sat 19 Dec, 4-9pm; Santa arrives 8:15pm, fireworks after",
-      "venue": "Tumbalong Park, Darling Harbour",
-      "suburb": "Darling Harbour",
+      "category": "Family show",
+      "start": "2026-12-20",
+      "end": "2027-01-03",
+      "when": "To 3 Jan; session times on the ticketing page",
+      "venue": "Big Top, Entertainment Quarter",
+      "suburb": "Moore Park",
       "transport": "light rail",
-      "nearest_station": "Convention Centre",
-      "trip": "about 25 min from home via Central (estimate)",
-      "cost": "Free",
-      "summary": "Kids' performances, a dance party, a craft corner with face painting, games and food trucks.",
-      "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-festival"
+      "nearest_station": "Moore Park",
+      "trip": "about 30 min from home via Central (estimate)",
+      "cost": null,
+      "summary": "Circus spectacular under the Big Top; Time Out lists no price.",
+      "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
     },
     {
       "title": "Martin Place Christmas Markets",
@@ -1244,8 +1188,8 @@
       "item": "Raw C Coconut Water 1L",
       "store": "Woolworths",
       "price": "$2.75",
-      "was": null,
-      "saving": "Special price",
+      "was": "$5.50",
+      "saving": "Half price",
       "note": "Check the pack for added sugar.",
       "ends": "2026-12-22",
       "url": "https://www.ozbargain.com.au/node/989190"
@@ -1366,7 +1310,7 @@
       "start": "2027-01-04",
       "end": "2027-01-08",
       "location": "Sydney Cricket Ground",
-      "status": "new",
+      "status": "unchanged",
       "key_dates": [
         {
           "date": "2027-01-04",
@@ -1598,9 +1542,9 @@
     }
   ],
   "notes": [
-    "Search and fetch tools were thin this run: Woolworths, Coles and grocery aggregators returned 403 or no current-week data, and Carriageworks' what's-on page loaded without its event list. Most sections were only date-checked (finished items removed), not fully re-researched.",
-    "Sydney FC v Perth (18 Dec) has finished and was removed; an A-Leagues page says Sydney came from behind to win, but I didn't confirm the score. The Melbourne Victory (26 Jan) time, venue and broadcaster are unconfirmed; Sydney v Macarthur has only a preview as I found no team news.",
-    "Man Utd v Arsenal: the only team news I could find was from 14 Dec; Cunha and de Ligt are not confirmed fit. Big matches and later fixture times come from the Premier League festive schedule as checked previously (the page returned 403 this run).",
+    "Search and fetch tools were thin this run: manutd.com, Woolworths, Coles and grocery trackers returned 403, and a shell step was blocked, so edits were made by hand. Most sections were only date-checked (finished items removed) and spot-updated, not fully re-researched.",
+    "Sydney FC v Perth (18 Dec) has finished; I couldn't verify the score from a reliable source, so it isn't stated. The Melbourne Victory (26 Jan) time, venue and broadcaster are unconfirmed; Sydney v Macarthur has only a preview as I found no team news.",
+    "Man Utd v Arsenal: I found no confirmed team news; Cunha and de Ligt remain doubtful. Big matches and later fixture times come from the Premier League festive schedule as checked previously.",
     "Sydney FC: I found no team news for Perth. The Adelaide (9 Jan) and Newcastle (16 Jan) kick-off times are unconfirmed, so 12:00 local is a placeholder.",
     "Groceries: this week's healthy specials are thin. Woolworths' 88 half-price items include only frozen fish, and Coles' list has only prawns and olive oil. The Coles end date shows as 22 or 24 Dec, so I used 22 Dec. Aldi prices weren't found.",
     "Deals: no sports-gear, book, craft or matcha-pop-up deals found; Rebel's Boxing Day sale hasn't been announced yet.",
