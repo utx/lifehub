@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:12:53+11:00",
+  "generated_at": "2026-12-21T04:26:49+11:00",
   "teams": [
     {
       "id": "man-utd",
@@ -16,13 +16,14 @@
           "broadcast": [
             "Stan Sport"
           ],
-          "preview": "Kick-off is 3:30am Mon 21 Dec Sydney time: 19th-placed United visit the league leaders needing a result badly.",
+          "preview": "Kick-off was 3:30am Mon 21 Dec Sydney time, so the match is under way as this is written: 19th-placed United at the league leaders.",
           "talking_points": [
-            "United are 19th on 11 points from 15 games (goal difference -13) after a 2-1 loss at Crystal Palace on 13 Dec; Arsenal lead on 34 points.",
-            "Matheus Cunha and Matthijs de Ligt missed Palace with what Pochettino called 'small issues'; I found no confirmed update, so treat both as doubtful.",
-            "Marcus Rashford returned to the squad at Palace, and one report says Ayden Heaven started alongside Harry Maguire in defence."
+            "United are 19th on 11 points from 15 games after a 2-1 loss at Crystal Palace on 13 Dec; Arsenal lead the table and beat Bournemouth 4-1 last time out, per previews.",
+            "Matheus Cunha and Matthijs de Ligt (both reported around 75% fit) and Lisandro Martinez (about 50%) were doubts, with Pochettino not committing to any of them.",
+            "Ayden Heaven was reported cleared to play, so he and Harry Maguire are the likely centre-backs if De Ligt and Martinez miss out.",
+            "I haven't seen a confirmed line-up or the result."
           ],
-          "url": "https://premierleaguenewsnow.com/2026/12/14/matheus-cunha-matthijs-de-ligt-injury-arsenal/"
+          "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/final-decisions-on-fitness-of-key-man-united-trio-for-arsenal-showdown-yet-to-be-made_611450.html"
         },
         {
           "opponent": "Nottingham Forest",
@@ -93,8 +94,13 @@
           "broadcast": [
             "Paramount+"
           ],
-          "preview": "Monday-night home game at 7pm (gates 6pm), per Transport for NSW.",
-          "url": "https://transportnsw.info/events/2026/12/league-men-sydney-fc-v-macarthur-fc"
+          "preview": "Sydney come off a 2-1 comeback win over Perth Glory and host Macarthur on Monday night at 7pm (gates 6pm).",
+          "talking_points": [
+            "Sydney came from 1-0 down to beat Perth 2-1, with Gabriel Popovic scoring two late goals, per sydneyfc.com.",
+            "Ben Garuccio says the club hasn't lost at Allianz Stadium this season and wants to make it 'a fortress'.",
+            "The club says four players have recently returned from injury; I found no confirmed team news for Macarthur."
+          ],
+          "url": "https://sydneyfc.com/news/"
         },
         {
           "opponent": "Brisbane Roar",
@@ -228,44 +234,15 @@
   ],
   "days": [
     {
-      "date": "2026-12-20",
-      "picks": [
-        {
-          "title": "Summer at the Sea",
-          "time": "Daytime; sensory-friendly morning 8:30-11:30am",
-          "where": "Australian National Maritime Museum, near Pyrmont Bay light rail",
-          "why": "Mostly indoor reef activities for a drizzly Sunday.",
-          "who": "Everyone",
-          "url": "https://sydneyexpert.com/school-holidays-in-sydney"
-        },
-        {
-          "title": "The World's Biggest Dinosaur: Dinosaurs of Patagonia",
-          "time": "10am-4pm",
-          "where": "Australian Museum, near Museum station",
-          "why": "Indoor dinosaur exhibition that suits a wet day.",
-          "who": "Both kids",
-          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-        },
-        {
-          "title": "Takashi Murakami: When the Mountain is High, the Moon Rises Higher",
-          "time": "Gallery hours",
-          "where": "Art Gallery of NSW, near St James station",
-          "why": "A colourful indoor show with 150+ works.",
-          "who": "Daughter",
-          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
-        }
-      ]
-    },
-    {
       "date": "2026-12-21",
       "picks": [
         {
           "title": "Manchester United v Arsenal",
           "time": "3:30am kick-off",
           "where": "Emirates Stadium, live on Stan Sport",
-          "why": "United's big away game at the league leaders falls in the early hours of Monday.",
+          "why": "United's big away game at the league leaders is under way in the early hours of Monday.",
           "who": "You",
-          "url": "https://premierleaguenewsnow.com/2026/12/14/matheus-cunha-matthijs-de-ligt-injury-arsenal/"
+          "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/final-decisions-on-fitness-of-key-man-united-trio-for-arsenal-showdown-yet-to-be-made_611450.html"
         },
         {
           "title": "Martin Place Christmas Markets",
@@ -279,7 +256,7 @@
           "title": "Taronga Zoo dinosaur summer",
           "time": "Daytime",
           "where": "Taronga Zoo, Taronga Zoo Wharf (ferry from Circular Quay)",
-          "why": "Dinosaur trail included with zoo entry; a cloudy 25-degree day suits the ferry.",
+          "why": "Dinosaur trail included with zoo entry; a clear 26-degree day suits the ferry.",
           "who": "Both kids",
           "url": "https://sydneyexpert.com/school-holidays-in-sydney"
         },
@@ -316,7 +293,7 @@
           "title": "Martin Place Christmas Markets",
           "time": "11am-9:15pm",
           "where": "Martin Place, near Martin Place station",
-          "why": "Last days of the free markets on a 28-degree day.",
+          "why": "Last days of the free markets on a mostly sunny 27-degree day.",
           "who": "Everyone",
           "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
         }
@@ -348,6 +325,35 @@
           "why": "Final day of the kids' musical (ages 3+), indoors.",
           "who": "Both kids",
           "url": "https://sydneyexpert.com/school-holidays-in-sydney"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "picks": [
+        {
+          "title": "The World's Biggest Dinosaur: Dinosaurs of Patagonia",
+          "time": "10am-4pm",
+          "where": "Australian Museum, near Museum station",
+          "why": "Indoor option for a drizzly 22-degree Christmas Eve.",
+          "who": "Both kids",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        },
+        {
+          "title": "Martin Place Christmas Markets",
+          "time": "11am-9:15pm",
+          "where": "Martin Place, near Martin Place station",
+          "why": "Last day of the free markets; go between showers.",
+          "who": "Everyone",
+          "url": "https://www.timeout.com/sydney/things-to-do-in-sydney-this-weekend"
+        },
+        {
+          "title": "Christmas Carol Goes Wrong",
+          "time": "Evening (check session times)",
+          "where": "Concert Hall, Sydney Opera House, near Circular Quay station",
+          "why": "Festive slapstick comedy for Christmas Eve.",
+          "who": "You",
+          "url": "https://www.sydneyoperahouse.com/whats-on"
         }
       ]
     }
@@ -903,6 +909,21 @@
       "cost": null,
       "summary": "Afternoon BBL game, good for kids. The Sixers' page lists no prices.",
       "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
+    },
+    {
+      "title": "Sydney Sixers v Sydney Thunder (BBL Sydney Smash)",
+      "category": "Cricket",
+      "start": "2027-01-15T19:15:00+11:00",
+      "end": null,
+      "when": "Fri 15 Jan, 7:15pm",
+      "venue": "Sydney Cricket Ground",
+      "suburb": "Moore Park",
+      "transport": "light rail",
+      "nearest_station": "Moore Park",
+      "trip": "about 30 min from home via Central (estimate)",
+      "cost": null,
+      "summary": "The Sydney derby of the BBL. The Sixers' page lists no prices.",
+      "url": "https://www.sydneysixers.com.au/news/4534497/boxing-day-bash-community-round-return-as-sixers-confirm-historic-home-season"
     }
   ],
   "son": [
@@ -1151,6 +1172,54 @@
       "cost": "$29 (RRP $70)",
       "summary": "Board game down from $70; $9 delivery, or free click and collect.",
       "url": "https://www.ozbargain.com.au/node/989271"
+    },
+    {
+      "title": "Hogwarts Legacy for Switch $8.99 (90% off)",
+      "kind": "event",
+      "category": "Gaming",
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "when": "Until 31 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$8.99 (was $89.95)",
+      "summary": "Digital download on the Nintendo eShop; commenters say it runs far better on Switch 2.",
+      "url": "https://www.ozbargain.com.au/node/989711"
+    },
+    {
+      "title": "Half-price HOYTS popcorn and drink combo",
+      "kind": "event",
+      "category": "Ticket deal",
+      "start": "2026-12-21",
+      "end": "2027-01-13",
+      "when": "Until 13 Jan 2027",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "$11.30",
+      "summary": "Needs an eligible personal NAB Visa card and the NAB Goodies offer; limit one transaction a day.",
+      "url": "https://www.ozbargain.com.au/node/989717"
+    },
+    {
+      "title": "Win 1 of 8 pairs of ASICS shoes",
+      "kind": "event",
+      "category": "Freebie",
+      "start": "2026-12-21",
+      "end": "2026-12-21T10:00:00+11:00",
+      "when": "Entries close 10am Mon 21 Dec",
+      "venue": "Online",
+      "suburb": null,
+      "transport": null,
+      "nearest_station": null,
+      "trip": null,
+      "cost": "Free",
+      "summary": "Instagram lucky-draw competition via OzBargain; entries close this morning.",
+      "url": "https://www.ozbargain.com.au/node/989431"
     }
   ],
   "groceries": [
@@ -1200,8 +1269,8 @@
       "price": "$12.00",
       "was": "$24.00",
       "saving": "Half price",
-      "note": "NSW catalogue; the post shows the Coles end date as 22 or 24 Dec.",
-      "ends": "2026-12-22",
+      "note": "NSW catalogue, valid 16-24 Dec.",
+      "ends": "2026-12-24",
       "url": "https://www.ozbargain.com.au/node/988877"
     },
     {
@@ -1211,7 +1280,7 @@
       "was": "$10.00",
       "saving": "Half price",
       "note": "Thawed, so eat within a day or two.",
-      "ends": "2026-12-22",
+      "ends": "2026-12-24",
       "url": "https://www.ozbargain.com.au/node/988877"
     },
     {
@@ -1221,7 +1290,7 @@
       "was": "$30.00",
       "saving": "Half price",
       "note": null,
-      "ends": "2026-12-22",
+      "ends": "2026-12-24",
       "url": "https://www.ozbargain.com.au/node/988877"
     },
     {
@@ -1231,7 +1300,27 @@
       "was": "$26.00",
       "saving": "Half price",
       "note": null,
-      "ends": "2026-12-22",
+      "ends": "2026-12-24",
+      "url": "https://www.ozbargain.com.au/node/988877"
+    },
+    {
+      "item": "Cocobella Coconut Water 1L",
+      "store": "Coles",
+      "price": "$2.75",
+      "was": "$5.50",
+      "saving": "Half price",
+      "note": "Check the pack for added sugar.",
+      "ends": "2026-12-24",
+      "url": "https://www.ozbargain.com.au/node/988877"
+    },
+    {
+      "item": "Sunrice Premium Jasmine Rice 5kg",
+      "store": "Coles",
+      "price": "$17.50",
+      "was": "$35.00",
+      "saving": "Half price",
+      "note": "Pantry staple.",
+      "ends": "2026-12-24",
       "url": "https://www.ozbargain.com.au/node/988877"
     }
   ],
@@ -1542,14 +1631,14 @@
     }
   ],
   "notes": [
-    "Search and fetch tools were thin this run: manutd.com, Woolworths, Coles and grocery trackers returned 403, and a shell step was blocked, so edits were made by hand. Most sections were only date-checked (finished items removed) and spot-updated, not fully re-researched.",
-    "Sydney FC v Perth (18 Dec) has finished; I couldn't verify the score from a reliable source, so it isn't stated. The Melbourne Victory (26 Jan) time, venue and broadcaster are unconfirmed; Sydney v Macarthur has only a preview as I found no team news.",
-    "Man Utd v Arsenal: I found no confirmed team news; Cunha and de Ligt remain doubtful. Big matches and later fixture times come from the Premier League festive schedule as checked previously.",
-    "Sydney FC: I found no team news for Perth. The Adelaide (9 Jan) and Newcastle (16 Jan) kick-off times are unconfirmed, so 12:00 local is a placeholder.",
-    "Groceries: this week's healthy specials are thin. Woolworths' 88 half-price items include only frozen fish, and Coles' list has only prawns and olive oil. The Coles end date shows as 22 or 24 Dec, so I used 22 Dec. Aldi prices weren't found.",
-    "Deals: no sports-gear, book, craft or matcha-pop-up deals found; Rebel's Boxing Day sale hasn't been announced yet.",
-    "Local: the school calendar shows nothing after the last day of term (Thu 17 Dec), and the newsletter page only links to Term 4 Week 10 updates. I found no school events for the holidays.",
-    "Holidays: NSW public school holidays run 18 Dec to 27 Jan per Sydney.com (interests.md says 2 Feb for some schools). Taronga's 18, 21 and 22 Dec Zoo Adventures days were sold out when last checked. Several City of Sydney workshop prices are from the previous run.",
-    "Arts: sydneymusic.net only loaded gigs up to 19 Dec, so later gigs are missing, and most shows show no price. Horizon entries are mostly carried over from the previous run; check each ticketing page before acting."
+    "Search and fetch tools were thin and slow this run, and I could not run scripts, so edits were made by hand. Arts, son, daughter, family_fun, local, holidays (except new library items) and horizon entries are carried over from the previous run and were not re-checked; confirm each ticketing page before acting.",
+    "Man Utd v Arsenal kicked off at 3:30am Mon 21 Dec Sydney time and was still being played when this was written, so I have no result. Team news is from previews: Cunha, De Ligt and Martinez were doubts, and I saw no confirmed line-up.",
+    "Stan Sport as the Premier League broadcaster comes from a guide saying Stan shows all 380 matches in 2026/27; the Premier League page lists UK broadcasters only. Fixture dates and times are from premierleague.com.",
+    "Sydney FC: the Perth win (2-1) and the Allianz comment come from the club's news page. I found no confirmed team news for Macarthur, and the Adelaide (9 Jan), Newcastle (16 Jan) and Melbourne Victory (26 Jan) times are unconfirmed, so 12:00 local is a placeholder.",
+    "Groceries: Woolworths specials end Tue 22 Dec and Coles' catalogue is listed as valid to Thu 24 Dec (OzBargain). Healthy items are thin and Aldi prices weren't found. New specials start Wed 23 Dec.",
+    "Deals: no sports-gear, boots, book, craft or matcha deals found, and Rebel's Boxing Day sale isn't confirmed for Australia. The Show Film First, JB Hi-Fi controller and Catan deals are carried over and not re-checked.",
+    "Local: the school calendar and weekly updates show nothing after the last day of term (Thu 17 Dec), so I found no school events for the holidays.",
+    "Holidays: NSW public school holidays run to 27 Jan per Sydney.com (interests.md says 2 Feb for some schools). City of Sydney's pages show no prices for most Pine Street workshops, so prices shown come from the previous run.",
+    "Arts: sydneymusic.net only loaded gigs up to 19 Dec, so later gigs are missing, and most shows show no price."
   ]
 }
